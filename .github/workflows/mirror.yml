@@ -1,0 +1,21 @@
+name: Copy available account galleries once
+on:
+  push:
+    branches: [import-idsell-859a673]
+    paths: ['.github/workflows/mirror.yml']
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          /usr/bin/python3 -c 'import PIL' || (sudo apt-get update -qq && sudo apt-get install -y python3-pil)
+          /usr/bin/python3 mirror.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/assets/store/accounts public/assets/store/account-covers src/data/idsell.json
+          git commit -m "Copy available account screenshots and record local filenames"
+          git push origin HEAD:import-idsell-859a673
