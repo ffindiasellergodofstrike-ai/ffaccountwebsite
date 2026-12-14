@@ -17,6 +17,7 @@ const contentTypes: Record<string, string> = {
   '.jpg': 'image/jpeg',
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.mp4': 'video/mp4',
   '.png': 'image/png',
   '.svg': 'image/svg+xml',
   '.webp': 'image/webp',
@@ -57,7 +58,25 @@ async function serveFile(pathname: string, req: IncomingMessage, res: ServerResp
 
   const type = contentTypes[extname(file).toLowerCase()];
   if (type) res.setHeader('Content-Type', type);
-  res.setHeader('Content-Length', info.size);
+  let segment: { start: number; end: number } | undefined;
+  if (type === 'video/mp4') {
+    res.setHeader('Accept-Ranges', 'bytes');
+    const match = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range ?? '');
+    if (req.method === 'GET' && match && (match[1] || match[2])) {
+      const size = info.size;
+      const start = match[1] ? Number(match[1]) : Math.max(0, size - Number(match[2]));
+      const end = match[1] && match[2] ? Math.min(size - 1, Number(match[2])) : size - 1;
+      if (start > end || start >= size || !Number.isSafeInteger(start)) {
+        res.writeHead(416, { 'Content-Range': 'bytes */' + size });
+        res.end();
+        return;
+      }
+      segment = { start, end };
+      res.statusCode = 206;
+      res.setHeader('Content-Range', `bytes ${start}-${end}/${size}`);
+    }
+  }
+  res.setHeader('Content-Length', segment ? segment.end - segment.start + 1 : info.size);
   res.setHeader(
     'Cache-Control',
     pathname.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'no-cache',
@@ -67,7 +86,7 @@ async function serveFile(pathname: string, req: IncomingMessage, res: ServerResp
     return;
   }
 
-  createReadStream(file).on('error', () => {
+  createReadStream(file, segment).on('error', () => {
     if (!res.headersSent) res.statusCode = 500;
     res.end();
   }).pipe(res);

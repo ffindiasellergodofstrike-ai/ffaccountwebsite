@@ -19,7 +19,16 @@ export function ProductDetailView({item, saved, toggle}: Props) {
     <div className="detail-grid">
       <div className="min-w-0">
         {item.imageGallery.length > 0 && <AccountPhotoGallery key={item.id} photos={item.imageGallery} name={item.name}/>}
-        {item.videoUrl && <a href={item.videoUrl} target="_blank" rel="noreferrer"
+        {item.videoUrl?.startsWith('/assets/store/account-videos/') ? (
+          <video
+            controls playsInline preload="none"
+            aria-label={'Account video for ' + item.name}
+            className={'aspect-video w-full rounded-2xl bg-black' + (item.imageGallery.length ? ' mt-4' : '')}
+            src={item.videoUrl}
+          >
+            <a href={item.videoUrl}>Open account video</a>
+          </video>
+        ) : item.videoUrl && <a href={item.videoUrl} target="_blank" rel="noreferrer"
           className={item.imageGallery.length ? 'checkout-back mt-4' : 'flex aspect-video flex-col items-center justify-center gap-3 rounded-2xl bg-ink text-white font-bold'}>
           <CirclePlay size={item.imageGallery.length ? 20 : 50}/>Watch account video
         </a>}

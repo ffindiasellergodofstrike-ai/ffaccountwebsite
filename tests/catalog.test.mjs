@@ -39,7 +39,10 @@ test('additional listings have unique IDs, valid media and no duplicate UIDs', (
     assert.ok(!entry.code || /^\d{6,14}$/.test(entry.code));
     assert.ok(entry.priceInr > 0 && entry.level > 0);
     assert.ok(entry.images.length || entry.videoUrl);
-    if (entry.videoUrl) assert.match(entry.videoUrl, /^https:\/\/(?:youtu\.be|media\.idsell\.store)\//);
+    if (entry.videoUrl?.startsWith('/')) {
+      assert.equal(entry.videoUrl, '/assets/store/account-videos/' + entry.id + '.mp4');
+      assert.ok(existsSync('public' + entry.videoUrl));
+    } else if (entry.videoUrl) assert.match(entry.videoUrl, /^https:\/\/(?:youtu\.be|media\.idsell\.store)\//);
     for (const file of entry.images) assert.match(file, /^\d+\.(?:jpg|png)$/);
   }
 });
