@@ -2,11 +2,14 @@ import type { ShopItem } from '../types';
 import inventory from './accountInventory.json';
 import { ACCOUNT_PHOTO_FILES } from './accountPhotos';
 
+// The production server caches static images as immutable for one year.
+const photoVersion = '?v=2';
+
 export type Account = ShopItem & { code: string | null; level: number | null; imageGallery: string[] };
 
 export const ACCOUNT_ITEMS: Account[] = inventory.map((entry) => {
   const files = ACCOUNT_PHOTO_FILES[entry.id] ?? [];
-  const photos = files.map((file) => `/assets/store/accounts/${entry.id}/${file}`);
+  const photos = files.map((file) => `/assets/store/accounts/${entry.id}/${file}${photoVersion}`);
   const photoCount = photos.length;
   const name = entry.code ? `Free Fire Account ${entry.code}` : 'Free Fire Account Stock Lot';
   const description = entry.level
@@ -25,7 +28,7 @@ export const ACCOUNT_ITEMS: Account[] = inventory.map((entry) => {
     name,
     subtitle: entry.level ? `Level ${entry.level} · Facebook login · No email bound` : 'Facebook login · No email bound',
     priceInr: entry.priceInr,
-    thumbnailUrl: photos.length ? `/assets/store/account-covers/${entry.id}.webp` : undefined,
+    thumbnailUrl: photos.length ? `/assets/store/account-covers/${entry.id}.webp${photoVersion}` : undefined,
     imageUrl: photos[0],
     imageGallery: photos,
     deliveryType: 'Seller account handover',
