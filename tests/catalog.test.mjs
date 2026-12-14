@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import additions from '../src/data/idsell.json' with { type: 'json' };
 import inventory from '../src/data/accountInventory.json' with { type: 'json' };
 import { ACCOUNT_PHOTO_FILES } from '../src/data/accountPhotos.ts';
 
@@ -17,7 +18,7 @@ test('all listing IDs have covers and complete galleries', () => {
 });
 
 test('the built homepage, product pages and feed contain only account listings', {skip: !existsSync('dist/index.html')}, () => {
-  const ids = inventory.map(i => 'free-fire-'+i.id);
+  const ids = [...additions, ...inventory].map(i => 'free-fire-'+i.id);
   const html = readFileSync('dist/index.html','utf8');
   const links = [...html.matchAll(/href="\/product\/([^"]+)"/g)].map(m => m[1]);
   assert.deepEqual(links, ids);
@@ -26,4 +27,28 @@ test('the built homepage, product pages and feed contain only account listings',
   assert.deepEqual(feed.map(i => i.id), ids);
   assert.deepEqual(readdirSync('dist/product').sort(), [...ids].sort());
   assert.equal(existsSync('dist/shop'), false);
+});
+
+test('additional listings have unique IDs, valid media and no duplicate UIDs', () => {
+  const all = [...additions, ...inventory];
+  assert.equal(new Set(all.map(i=>i.id)).size, all.length);
+  const known = all.map(i=>i.code).filter(Boolean);
+  assert.equal(new Set(known).size, known.length);
+  for (const entry of additions) {
+    assert.match(entry.id, /^[a-z0-9]{6}$/);
+    assert.ok(!entry.code || /^\d{6,14}$/.test(entry.code));
+    assert.ok(entry.priceInr > 0 && entry.level > 0);
+    assert.ok(entry.images.length || entry.videoUrl);
+    if (entry.videoUrl) assert.match(entry.videoUrl, /^https:\/\/(?:youtu\.be|media\.idsell\.store)\//);
+    for (const file of entry.images) assert.match(file, /^\d+\.(?:jpg|png)$/);
+  }
+});
+
+test('all imported photos are present in the repository', () => {
+  for (const entry of additions) {
+    if (!entry.images.length) continue;
+    assert.ok(existsSync('public/assets/store/account-covers/'+entry.id+'.webp'));
+    const folder = 'public/assets/store/accounts/'+entry.id;
+    assert.deepEqual(readdirSync(folder).sort(), [...entry.images].sort(), entry.id);
+  }
 });

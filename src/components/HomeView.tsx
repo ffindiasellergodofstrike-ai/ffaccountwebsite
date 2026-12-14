@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { ArrowRight, ArrowUpDown, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Star, Badge, Boxes } from 'lucide-react';
+import { ArrowRight, ArrowUpDown, CirclePlay, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Star, Badge, Boxes } from 'lucide-react';
 import { ACCOUNT_ITEMS, type Account } from '../data/accountItems';
 
 type Props = { saved: string[]; savedOnly: boolean; toggle: (id: string) => void; search: string };
@@ -15,7 +15,7 @@ export function SaveButton({ item, active, toggle }: { item: Account; active: bo
 }
 
 export function Tier({ name }: { name: string }) {
-  const Icon = name === 'Collector' ? Crown : name === 'Rare' ? Star : name === 'Starter' ? Badge : Boxes;
+  const Icon = name === 'Collector' || name.startsWith('Prime ') ? Crown : name === 'Rare' ? Star : name === 'Starter' ? Badge : Boxes;
   return <span className="tier" data-tier={name}><Icon size={14}/>{name}</span>;
 }
 
@@ -27,15 +27,16 @@ function Card({item, active, toggle, eager}: {item: Account; active: boolean; to
   return <article className="listing">
     <a href={'/product/' + item.id} aria-label={'View ' + item.name + ', ' + price(item.priceInr)}>
       <div className="cover">
-        <img width="360" height="203" loading={eager ? 'eager' : 'lazy'} alt={item.name} src={item.thumbnailUrl || item.imageUrl}/>
-        <span><Images size={14}/>{item.imageGallery.length}</span>
+        {item.imageGallery.length ? <><img referrerPolicy="no-referrer" width="360" height="203" loading={eager ? 'eager' : 'lazy'} alt={item.name} src={item.thumbnailUrl || item.imageUrl}/>
+        <span><Images size={14}/>{item.imageGallery.length}</span></> :
+          <div className="grid h-full place-content-center justify-items-center gap-2 font-bold text-white"><CirclePlay size={40}/>Account video</div>}
       </div>
       <div className="listing-body">
         <div className="pair">
           <h3>{item.level ? 'Level ' + item.level : 'Stock lot'}</h3>
           {item.level && <Tier name={item.rarityLabel}/>}
         </div>
-        <p className="uid">{item.code ? 'UID ' + item.code : 'Multiple accounts'}</p>
+        <p className="uid">{item.code ? 'UID ' + item.code : item.level ? 'Ref ' + item.id.replace('free-fire-', '').toUpperCase() : 'Multiple accounts'}</p>
         <div className="traits">
           {item.highlights.length ? <>
             {chips.map((trait,i) => <span key={i}>{trait}</span>)}
@@ -71,7 +72,7 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
     (!tier || item.rarityLabel === tier) &&
     (!max || item.priceInr <= Number(max)) &&
     (!level || (item.level ?? 0) >= Number(level)) &&
-    (!query || [item.id, item.name, item.subtitle, item.rarityLabel, ...item.highlights].some(
+    (!query || [item.id, item.name, item.subtitle, item.rarityLabel, item.description, ...item.highlights].some(
       value => value.toLowerCase().includes(query)
     )));
   switch (get('sort')) {

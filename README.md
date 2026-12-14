@@ -19,3 +19,7 @@ Edit `src/data/accountInventory.json` and `src/data/accountPhotos.ts`. Use a uni
 - Before publishing, check the support mailbox support@kpindiashop.games and the assumed hostname ffaccountwebsite.vercel.app in src/data/policies.ts, index.html and public/robots.txt. Review the seller policies and publisher restrictions.
 
 Legacy player and payment service handlers remain separate from browsing. The account pages do not call them. New UID purchases are disabled. Keep any future gateway credentials on the server.
+
+## Additional listings
+
+The IDSell import in `src/data/idsell.json` is a snapshot. It includes accounts marked in stock at import time and excludes sold and booked listings. Update availability in this file when stock changes. Each listing has a short ID for its local gallery. A listing without a public numeric UID uses a reference. Videos open on their original hosts. One entry has a video only.

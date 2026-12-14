@@ -1,13 +1,14 @@
 import type { ShopItem } from '../types';
+import imported from './idsell.json';
 import inventory from './accountInventory.json';
 import { ACCOUNT_PHOTO_FILES } from './accountPhotos';
 
 // The production server caches static images as immutable for one year.
 const photoVersion = '?v=2';
 
-export type Account = ShopItem & { code: string | null; level: number | null; imageGallery: string[] };
+export type Account = ShopItem & { code: string | null; level: number | null; imageGallery: string[]; videoUrl?: string };
 
-export const ACCOUNT_ITEMS: Account[] = inventory.map((entry) => {
+const original: Account[] = inventory.map((entry) => {
   const files = ACCOUNT_PHOTO_FILES[entry.id] ?? [];
   const photos = files.map((file) => `/assets/store/accounts/${entry.id}/${file}${photoVersion}`);
   const photoCount = photos.length;
@@ -46,3 +47,37 @@ export const ACCOUNT_ITEMS: Account[] = inventory.map((entry) => {
     ],
   };
 });
+
+// Source profiles don't advertise login or binding details. Keep those fields
+// out of the imported listings.
+const additions: Account[] = imported.map(entry => {
+  const photos = entry.images.map(file => `/assets/store/accounts/${entry.id}/${file}`);
+  const label = entry.code || entry.id.toUpperCase();
+  return {
+    id: 'free-fire-' + entry.id,
+    categoryId: 'rare-accounts',
+    code: entry.code,
+    level: entry.level,
+    name: 'Free Fire Account ' + label,
+    subtitle: `Level ${entry.level} · ${entry.tier} · ${entry.rank}`,
+    priceInr: entry.priceInr,
+    thumbnailUrl: photos.length ? `/assets/store/account-covers/${entry.id}.webp` : undefined,
+    imageUrl: photos[0],
+    imageGallery: photos,
+    videoUrl: entry.videoUrl || undefined,
+    rarityLabel: entry.tier,
+    region: 'India Server',
+    requiresUid: false,
+    description: entry.description,
+    highlights: entry.highlights,
+    specs: [
+      { label: entry.code ? 'Account ID' : 'Listing reference', value: label },
+      { label: 'Account level', value: String(entry.level) },
+      { label: 'Prime', value: entry.tier.slice(6) },
+      { label: 'Rank', value: entry.rank },
+      { label: 'Server', value: 'India' },
+    ],
+  };
+});
+
+export const ACCOUNT_ITEMS = [...additions, ...original];

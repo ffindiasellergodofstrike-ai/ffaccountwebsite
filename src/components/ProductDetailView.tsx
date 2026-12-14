@@ -1,4 +1,4 @@
-import { ArrowLeft, Mail, ShieldAlert } from 'lucide-react';
+import { ArrowLeft, CirclePlay, Mail, ShieldAlert } from 'lucide-react';
 import { AccountPhotoGallery } from './AccountPhotoGallery';
 import { price, SaveButton, Tier } from './HomeView';
 import type { Account } from '../data/accountItems';
@@ -18,8 +18,12 @@ export function ProductDetailView({item, saved, toggle}: Props) {
     }}><ArrowLeft size={17}/>Back to accounts</a>
     <div className="detail-grid">
       <div className="min-w-0">
-        <AccountPhotoGallery key={item.id} photos={item.imageGallery} name={item.name}/>
-        <section className="panel">
+        {item.imageGallery.length > 0 && <AccountPhotoGallery key={item.id} photos={item.imageGallery} name={item.name}/>}
+        {item.videoUrl && <a href={item.videoUrl} target="_blank" rel="noreferrer"
+          className={item.imageGallery.length ? 'checkout-back mt-4' : 'flex aspect-video flex-col items-center justify-center gap-3 rounded-2xl bg-ink text-white font-bold'}>
+          <CirclePlay size={item.imageGallery.length ? 20 : 50}/>Watch account video
+        </a>}
+        <section className="panel mt-5">
           <h2>Inventory highlights</h2>
           {item.highlights.length ? <ul className="highlights">
             {item.highlights.map((value,i) => <li key={i}>{value}</li>)}
