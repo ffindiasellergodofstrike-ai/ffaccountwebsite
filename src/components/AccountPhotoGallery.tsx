@@ -1,0 +1,121 @@
+import { useEffect, useState } from 'react';
+import { ChevronLeft, ChevronRight, ImageOff, Maximize2 } from 'lucide-react';
+
+interface AccountPhotoGalleryProps {
+  photos: string[];
+  name: string;
+  labels?: string[];
+}
+
+export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGalleryProps) {
+  const [index, setIndex] = useState(0);
+  const [failedUrls, setFailedUrls] = useState<Record<string, true>>({});
+  const total = photos.length;
+  const current = photos[index];
+  const number = index + 1;
+  const label = labels?.[index];
+  const hasFailed = !current || Boolean(failedUrls[current]);
+
+  const showPrev = () => {
+    if (total <= 1) return;
+    setIndex((prev) => (prev - 1 + total) % total);
+  };
+
+  const showNext = () => {
+    if (total <= 1) return;
+    setIndex((prev) => (prev + 1) % total);
+  };
+
+  useEffect(() => {
+    if (total <= 1) return;
+    const offsets = [1, -1, 2, 3, -2];
+    const preloaded: HTMLImageElement[] = [];
+    for (const offset of offsets) {
+      const targetIndex = (index + offset + total) % total;
+      const src = photos[targetIndex];
+      if (!src || failedUrls[src]) continue;
+      const img = new Image();
+      img.referrerPolicy = 'no-referrer';
+      img.src = src;
+      preloaded.push(img);
+    }
+    return () => {
+      preloaded.length = 0;
+    };
+  }, [index, photos, total, failedUrls]);
+
+  return (
+    <section
+      aria-label={labels ? `${name} artwork` : "Account photo gallery"}
+      tabIndex={total > 1 ? 0 : undefined}
+      onKeyDown={(event) => {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          showPrev();
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          showNext();
+        }
+      }}
+      className="relative aspect-video w-full bg-raised overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+    >
+      {hasFailed ? (
+        <div className="h-full w-full flex flex-col items-center justify-center gap-2 px-4 text-center">
+          <ImageOff size={32} className="text-accent" aria-hidden="true" />
+          <p className="text-sm font-medium text-ink">Photo {number} unavailable</p>
+          {total > 1 && (
+            <p className="text-xs text-subtle">Use the arrows to view another photo.</p>
+          )}
+        </div>
+      ) : (
+        <a
+          href={current}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`Open photo ${number} of ${name} in a new tab`}
+          className="group block h-full w-full"
+        >
+          <img
+            src={current}
+            alt={label ?? `${name} — photo ${number}`}
+            className="h-full w-full object-contain select-none"
+            loading="eager"
+            decoding="sync"
+            referrerPolicy="no-referrer"
+            onError={() => setFailedUrls((prev) => ({ ...prev, [current]: true }))}
+          />
+          <span className="absolute bottom-3 right-3 rounded-lg border border-line bg-surface/95 px-2.5 py-2 text-ink shadow-xs group-hover:text-accent transition-colors">
+            <Maximize2 size={16} aria-hidden="true" />
+          </span>
+        </a>
+      )}
+
+      {label && (
+        <span className="absolute bottom-3 left-3 max-w-[calc(100%-5rem)] rounded-lg border border-line bg-surface/95 px-2.5 py-1.5 text-xs text-ink">
+          {label} {total > 1 && `· ${number} / ${total}`}
+        </span>
+      )}
+
+      {total > 1 && (
+        <>
+          <button
+            type="button"
+            onClick={showPrev}
+            aria-label="Previous photo"
+            className="absolute left-3 top-1/2 -translate-y-1/2 grid place-items-center w-11 h-11 rounded-full bg-black/65 text-white border border-white/15 hover:bg-black/85 transition-colors cursor-pointer"
+          >
+            <ChevronLeft size={22} aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            onClick={showNext}
+            aria-label="Next photo"
+            className="absolute right-3 top-1/2 -translate-y-1/2 grid place-items-center w-11 h-11 rounded-full bg-black/65 text-white border border-white/15 hover:bg-black/85 transition-colors cursor-pointer"
+          >
+            <ChevronRight size={22} aria-hidden="true" />
+          </button>
+        </>
+      )}
+    </section>
+  );
+}
