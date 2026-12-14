@@ -2,7 +2,9 @@ import type { ShopItem } from '../types';
 import inventory from './accountInventory.json';
 import { ACCOUNT_PHOTO_FILES } from './accountPhotos';
 
-const mappedAccounts: ShopItem[] = inventory.map((entry) => {
+export type Account = ShopItem & { code: string | null; level: number | null; imageGallery: string[] };
+
+export const ACCOUNT_ITEMS: Account[] = inventory.map((entry) => {
   const files = ACCOUNT_PHOTO_FILES[entry.id] ?? [];
   const photos = files.map((file) => `/assets/store/accounts/${entry.id}/${file}`);
   const photoCount = photos.length;
@@ -17,6 +19,8 @@ const mappedAccounts: ShopItem[] = inventory.map((entry) => {
 
   return {
     id: `free-fire-${entry.id}`,
+    code: entry.code,
+    level: entry.level,
     categoryId: 'rare-accounts',
     name,
     subtitle: entry.level ? `Level ${entry.level} · Facebook login · No email bound` : 'Facebook login · No email bound',
@@ -39,9 +43,3 @@ const mappedAccounts: ShopItem[] = inventory.map((entry) => {
     ],
   };
 });
-
-// Prioritize accounts with verified on-disk screenshot galleries first
-export const ACCOUNT_ITEMS: ShopItem[] = [
-  ...mappedAccounts.filter((item) => (item.imageGallery?.length ?? 0) > 0),
-  ...mappedAccounts.filter((item) => (item.imageGallery?.length ?? 0) === 0),
-];

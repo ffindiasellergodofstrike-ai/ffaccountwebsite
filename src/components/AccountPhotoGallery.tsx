@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { ChevronLeft, ChevronRight, ImageOff, Maximize2 } from 'lucide-react';
 
 interface AccountPhotoGalleryProps {
@@ -10,6 +10,7 @@ interface AccountPhotoGalleryProps {
 export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGalleryProps) {
   const [index, setIndex] = useState(0);
   const [failedUrls, setFailedUrls] = useState<Record<string, true>>({});
+  const touch = useRef<[number, number] | null>(null);
   const total = photos.length;
   const current = photos[index];
   const number = index + 1;
@@ -57,7 +58,18 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
           showNext();
         }
       }}
-      className="relative aspect-video w-full bg-raised overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      onTouchStart={e => {
+        const t = e.touches[0];
+        touch.current = e.touches.length === 1 ? [t.clientX, t.clientY] : null;
+      }}
+      onTouchEnd={e => {
+        if (!touch.current) return;
+        const t = e.changedTouches[0];
+        const dx = t.clientX - touch.current[0], dy = t.clientY - touch.current[1];
+        touch.current = null;
+        if (Math.abs(dx) > Math.max(48, Math.abs(dy)*1.5)) dx > 0 ? showPrev() : showNext();
+      }}
+      className="relative aspect-video w-full bg-black overflow-hidden rounded-2xl"
     >
       {hasFailed ? (
         <div className="h-full w-full flex flex-col items-center justify-center gap-2 px-4 text-center">
@@ -90,6 +102,7 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
         </a>
       )}
 
+      {!label && <span className="absolute bottom-3 left-3 rounded-lg bg-black/75 text-white text-sm px-3 py-1.5" aria-live="polite">{number} / {total}</span>}
       {label && (
         <span className="absolute bottom-3 left-3 max-w-[calc(100%-5rem)] rounded-lg border border-line bg-surface/95 px-2.5 py-1.5 text-xs text-ink">
           {label} {total > 1 && `· ${number} / ${total}`}

@@ -16,6 +16,16 @@ export default defineConfig(({ mode }) => {
           }
           server.middlewares.use(async (req, res, next) => {
             const route = req.url?.split('?')[0];
+            if (route === '/accounts.json') {
+              try {
+                const { ACCOUNT_ITEMS } = await server.ssrLoadModule('/src/data/accountItems.ts');
+                res.setHeader('Content-Type', 'application/json; charset=utf-8');
+                res.end(JSON.stringify(ACCOUNT_ITEMS));
+              } catch (error) {
+                next(error);
+              }
+              return;
+            }
             if (route !== '/api/player' && route !== '/api/player-image' && route !== '/api/checkout') return next();
             try {
               const { default: handler } = await server.ssrLoadModule(route + '.ts');

@@ -1,10 +1,11 @@
 import { api, clientIp, HttpError, jsonBody } from '../server/http.ts';
 import { digest, playerSession, readSigned, sign } from '../server/session.ts';
-import { UID_ITEMS } from '../src/data/uidItems.ts';
+import type { ShopItem } from '../src/types.ts';
 import type { CheckoutOrder, VerifiedPlayer, ReceiptProduct } from '../src/paymentTypes.ts';
 import { receiptPlayer, receiptProduct, receiptSnapshot, type ReceiptSnapshot } from '../server/payment-receipt.ts';
 
-const uidProducts = new Map(UID_ITEMS.filter(item => item.requiresUid).map(item => [item.id, item]));
+// This storefront lists accounts only. Keep the gateway available for legacy order status.
+const uidProducts = new Map<string, ShopItem>();
 const orderPattern = /^ORDNUM\d{20}$/;
 const tokenPattern = /^[a-f0-9]{64}$/;
 type OrderAccess = { orderId: string; gatewayToken: string; checkoutKey: string; amount: string; player?: ReceiptSnapshot; product?: ReceiptProduct };
@@ -127,6 +128,7 @@ export default api(async req => {
   if (req.method !== 'POST') throw new HttpError(405, 'Method not allowed.');
   const body = await jsonBody(req);
   if (body.action === 'create') {
+    if (!uidProducts.size) throw new HttpError(410, 'This market accepts account enquiries by email only.');
     const session = playerSession(req);
     if (!session) throw new HttpError(401, 'Verify your Player UID before checking out.');
     if (body.uid !== session.player.uid) throw new HttpError(409, 'The verified Player UID changed. Check the player shown on this package before paying.');

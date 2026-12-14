@@ -1,7 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { receiptProduct,receiptPlayer,receiptSnapshot } from '../server/payment-receipt.ts';
-import { UID_ITEMS } from '../src/data/uidItems.ts';
+// Historic order snapshots, separate from the current account catalog.
+const UID_ITEMS = [
+ {id:'dia-1', categoryId:'diamonds', diamondPack:{baseDiamonds:320,firstTimeBonus:320}},
+ {id:'pass-weekly', categoryId:'passes', imageUrl:'/assets/store/passes/weekly.webp'},
+ {id:'emo-lol', categoryId:'emotes', imageUrl:'/assets/store/emotes/909000002.webp'},
+ {id:'bun-red-criminal', categoryId:'rare-bundles', thumbnailUrl:'/assets/store/bundles/cards/203000348.webp'},
+].map(item => ({...item, requiresUid:true}));
 import { sign,readSigned } from '../server/session.ts';
 test('receipt art and quantities reflect purchased SKU, not a fixed diamond icon',()=>{
  const find=id=>UID_ITEMS.find(i=>i.id===id);

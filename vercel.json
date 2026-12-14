@@ -6,28 +6,12 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/shop/:category",
-      "destination": "/shop/:category/index.html"
-    },
-    {
       "source": "/product/:id",
       "destination": "/product/:id/index.html"
     },
     {
       "source": "/policy/:id",
       "destination": "/policy/:id/index.html"
-    },
-    {
-      "source": "/checkout/:id",
-      "destination": "/app.html"
-    },
-    {
-      "source": "/profile",
-      "destination": "/app.html"
-    },
-    {
-      "source": "/verify-uid",
-      "destination": "/app.html"
     },
     {
       "source": "/faq",
@@ -43,45 +27,13 @@
           "value": "img-src 'self' data:"
         }
       ]
-    },
+    }
+  ],
+  "redirects": [
     {
-      "source": "/checkout/:id",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "no-referrer"
-        }
-      ]
-    },
-    {
-      "source": "/profile",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "no-referrer"
-        }
-      ]
-    },
-    {
-      "source": "/verify-uid",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "no-referrer"
-        }
-      ]
+      "source": "/shop/rare-accounts",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }

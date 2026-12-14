@@ -108,6 +108,11 @@ const server = createServer(async (req, res) => {
     return;
   }
 
+  if (pathname.replace(/\/+$/, '') === '/shop/rare-accounts') {
+    res.writeHead(308, { Location: '/' });
+    res.end();
+    return;
+  }
   const requestedFile = resolve(distDirectory, '.' + pathname);
   try {
     const info = await stat(requestedFile);
@@ -120,13 +125,9 @@ const server = createServer(async (req, res) => {
       return;
     }
   } catch {
-    // Client-side routes are served by the SPA entry point.
+    // The requested page was not generated.
   }
-  if (extname(pathname)) {
-    sendNotFound(res);
-    return;
-  }
-  await serveFile('/app.html', req, res);
+  sendNotFound(res);
 });
 
 server.listen(port, host, () => {

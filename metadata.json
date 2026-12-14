@@ -1,6 +1,8 @@
 {
   "name": "Free Fire Account Market",
-  "description": "Trusted India-based independent gaming storefront for Free Fire Diamonds, Passes, Rare Bundles, Emotes, and Verified Rare Accounts.",
+  "description": "Free Fire India account listings with level, price, inventory photos and seller contact.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

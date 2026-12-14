@@ -1,26 +1,24 @@
-import { isUidCategory } from '../data/catalog';
 import { FAQ_DESCRIPTION, FAQ_GROUPS, FAQ_PATH, FAQ_TITLE } from '../data/faq';
 import { STORE_URL } from '../data/policies';
-import type { CategoryMeta, PolicyDocument, ShopItem } from '../types';
+import type { PolicyDocument, ShopItem } from '../types';
 
 const DEFAULT_TITLE = 'Free Fire Account Market | India Server Listings';
 const DEFAULT_DESCRIPTION =
-  'Free Fire Account Market is an independent Free Fire India store for Diamond top-ups, memberships, rare bundles, emotes, and account listings.';
+  'Browse Free Fire accounts on the India server. Compare levels, inventory screenshots and prices in rupees.';
 const DEFAULT_IMAGE = `${STORE_URL}/assets/store/hero.webp`;
-const DEFAULT_IMAGE_ALT = 'Free Fire Account Market Free Fire digital store banner';
+const DEFAULT_IMAGE_ALT = 'Free Fire Account Market';
 
 type RouteOptions = {
   pathname: string;
-  category?: CategoryMeta | false;
   product?: ShopItem | false;
   policy?: PolicyDocument | false;
 };
 
-export function getRouteSeo({ pathname, category, product, policy }: RouteOptions) {
+export function getRouteSeo({ pathname, product, policy }: RouteOptions) {
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
   const canonicalUrl = STORE_URL + cleanPath;
   const indexable = cleanPath === '/' || cleanPath === FAQ_PATH || Boolean(
-    policy || (category && !isUidCategory(category.id)) || (product && !product.requiresUid),
+    policy || product,
   );
 
   let title = DEFAULT_TITLE;
@@ -44,15 +42,6 @@ export function getRouteSeo({ pathname, category, product, policy }: RouteOption
         acceptedAnswer: { '@type': 'Answer', text: answer },
       }))),
     };
-  } else if (cleanPath === '/verify-uid') {
-    title = 'Verify your UID | Free Fire Account Market';
-    description = 'Verify your Free Fire UID for the India server.';
-  } else if (cleanPath === '/profile') {
-    title = 'Player profile | Free Fire Account Market';
-    description = 'View your verified Free Fire player profile.';
-  } else if (cleanPath.startsWith('/checkout/')) {
-    title = 'UPI checkout | Free Fire Account Market';
-    description = 'Review the payment status of your Free Fire Account Market order.';
   } else if (product) {
     title = `${product.name} (₹${product.priceInr.toLocaleString('en-IN')}) | Free Fire Account Market`;
     description = `${product.name}. ${product.subtitle}. ${product.description}`.slice(0, 158);
@@ -71,14 +60,6 @@ export function getRouteSeo({ pathname, category, product, policy }: RouteOption
         ...(art ? { image: imageUrl } : {}),
       };
     }
-  } else if (category) {
-    title = `${category.name} – Free Fire India Store | Free Fire Account Market`;
-    description = `${category.tagline}. ${category.description}`.slice(0, 158);
-    if (category.imageUrl) {
-      imageUrl = new URL(category.imageUrl, STORE_URL).href;
-      imageAlt = category.imageAlt;
-    }
-    if (indexable) schema = { ...schemaContext, '@type': 'CollectionPage', name: category.name, description };
   } else if (policy) {
     title = `${policy.title} | Free Fire Account Market`;
     description = policy.summary.slice(0, 158);

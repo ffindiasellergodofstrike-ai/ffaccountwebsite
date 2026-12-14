@@ -9,11 +9,13 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
     "start": "node server/runtime.ts",
-    "build": "node --test tests/checkout-lifecycle.test.mjs && vite build && node scripts/build-storefront.mjs",
+    "build": "vite build && node scripts/build-storefront.mjs && npm test",
     "preview": "vite preview",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
     "lucide-react": "^0.546.0",
     "react": "^19.0.1",
     "react-dom": "^19.0.1"

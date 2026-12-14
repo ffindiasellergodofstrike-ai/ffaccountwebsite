@@ -1,81 +1,136 @@
-import {
-  ArrowDown, ArrowRight, ArrowUpRight, Gamepad2,
-} from 'lucide-react';
-import { CATEGORIES } from '../data/catalog';
-import { CategoryId } from '../types';
-import { CategoryVisual } from './CategoryVisual';
-import { StoreLink } from './StoreLink';
+import { useState, useRef } from 'react';
+import { ArrowRight, ArrowUpDown, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Star, Badge, Boxes } from 'lucide-react';
+import { ACCOUNT_ITEMS, type Account } from '../data/accountItems';
 
-interface HomeViewProps {
-  onSelectCategory?: (categoryId: CategoryId) => void;
+type Props = { saved: string[]; savedOnly: boolean; toggle: (id: string) => void; search: string };
+const tiers = Array.from(new Set(ACCOUNT_ITEMS.map(i => i.rarityLabel)));
+const prices = Array.from(new Set(ACCOUNT_ITEMS.map(i => i.priceInr))).sort((a,b) => a-b);
+export const price = (n: number) => '₹' + n.toLocaleString('en-IN');
+
+export function SaveButton({ item, active, toggle }: { item: Account; active: boolean; toggle: Props['toggle'] }) {
+  return <button type="button" className="save" aria-pressed={active}
+    aria-label={'Save ' + item.name} onClick={() => toggle(item.id)}>
+    <Heart size={18} fill={active ? 'currentColor' : 'none'}/>
+  </button>;
 }
 
-const categoryArtClass: Partial<Record<CategoryId, string>> = {
-  passes: 'home-pass-art',
-  'rare-accounts': 'home-account-art',
-};
+export function Tier({ name }: { name: string }) {
+  const Icon = name === 'Collector' ? Crown : name === 'Rare' ? Star : name === 'Starter' ? Badge : Boxes;
+  return <span className="tier" data-tier={name}><Icon size={14}/>{name}</span>;
+}
 
-export function HomeView({ onSelectCategory }: HomeViewProps) {
-
-  return (
-    <main id="main-content" className="pb-16">
-      <div className="store-shell">
-        <section className="home-hero" aria-labelledby="home-title">
-          <img
-            className="home-hero-art"
-            src="/assets/store/hero-1280.webp"
-            srcSet="/assets/store/hero-760.webp 760w, /assets/store/hero-1280.webp 1280w, /assets/store/hero.webp 1840w"
-            sizes="(max-width: 680px) calc(100vw - 30px), (max-width: 1360px) calc(100vw - 48px), 1280px"
-            alt=""
-            fetchPriority="high"
-            width="1840"
-            height="799"
-          />
-          <div className="home-hero-content">
-            <p className="hero-kicker"><Gamepad2 size={16} aria-hidden="true" /> India server</p>
-            <h1 id="home-title">Free Fire<br /><span>Accounts</span></h1>
-            <p className="home-hero-copy">
-              Compare levels, prices and inventory screenshots. Ask the seller to confirm availability before you buy.
-            </p>
-            <div className="hero-actions">
-              <StoreLink className="store-button store-button-primary" href="/shop/rare-accounts"
-                onNavigate={onSelectCategory && (() => onSelectCategory('rare-accounts'))}>
-                <span>Browse accounts</span>
-                <ArrowRight size={16} aria-hidden="true" />
-              </StoreLink>
-              <a className="store-button hero-category-link" href="#categories">
-                Browse categories <ArrowDown size={16} aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-        </section>
-
-        <section id="categories" className="home-section" aria-labelledby="category-title">
-          <div className="section-title">
-            <h2 id="category-title">Shop by category</h2>
-            <p>Free Fire items for every loadout.</p>
-          </div>
-          <div className="home-category-grid">
-            {CATEGORIES.slice().sort((a,b) => Number(b.id === "rare-accounts") - Number(a.id === "rare-accounts")).map((category) => {
-              const { id } = category;
-              return (
-                <StoreLink key={id} className="home-category group" href={`/shop/${id}`}
-                  onNavigate={onSelectCategory && (() => onSelectCategory(id))}>
-                  <CategoryVisual
-                    category={category}
-                    className={`home-category-art ${categoryArtClass[id] ?? ''}`}
-                    decorative
-                  />
-                  <span className="home-category-copy">
-                    <span><strong>{category.shortLabel}</strong><small>{category.tagline}</small></span>
-                    <span className="category-arrow"><ArrowUpRight size={18} aria-hidden="true" /></span>
-                  </span>
-                </StoreLink>
-              );
-            })}
-          </div>
-        </section>
+function Card({item, active, toggle, eager}: {item: Account; active: boolean; toggle: Props['toggle']; eager: boolean}) {
+  // Keep card labels readable. The detail page retains the complete inventory.
+  const chips = item.highlights.filter(value => value.length <= 21).slice(0,2);
+  if (chips.length === 2 && chips.join('').length > 22) chips.pop();
+  if (!chips.length && item.highlights.length) chips.push(item.highlights[0]);
+  return <article className="listing">
+    <a href={'/product/' + item.id} aria-label={'View ' + item.name + ', ' + price(item.priceInr)}>
+      <div className="cover">
+        <img width="360" height="203" loading={eager ? 'eager' : 'lazy'} alt={item.name} src={item.thumbnailUrl || item.imageUrl}/>
+        <span><Images size={14}/>{item.imageGallery.length}</span>
       </div>
-    </main>
-  );
+      <div className="listing-body">
+        <div className="pair">
+          <h3>{item.level ? 'Level ' + item.level : 'Stock lot'}</h3>
+          {item.level && <Tier name={item.rarityLabel}/>}
+        </div>
+        <p className="uid">{item.code ? 'UID ' + item.code : 'Multiple accounts'}</p>
+        <div className="traits">
+          {item.highlights.length ? <>
+            {chips.map((trait,i) => <span key={i}>{trait}</span>)}
+            {item.highlights.length > chips.length && <strong>+{item.highlights.length-chips.length}</strong>}
+          </> : <span>View inventory photos</span>}
+        </div>
+        <div className="pair listing-bottom">
+          <b>{price(item.priceInr)}</b>
+          <span className="action">View details <ArrowRight size={16}/></span>
+        </div>
+      </div>
+    </a>
+    <SaveButton item={item} active={active} toggle={toggle}/>
+  </article>;
+}
+
+export function HomeView({ saved, savedOnly, toggle, search }: Props) {
+  const [params, setParams] = useState(() => new URLSearchParams(search));
+  const filters = useRef<HTMLDialogElement>(null);
+  const get = (key: string) => params.get(key) || '';
+  function update(values: Record<string, string>) {
+    const next = new URLSearchParams(params);
+    for (const [k,v] of Object.entries(values)) v ? next.set(k,v) : next.delete(k);
+    setParams(next);
+    history.replaceState(null, '', '/' + (next.size ? '?' + next : ''));
+  }
+  const query = get('q').trim().toLowerCase();
+  const tier = get('tier'), max = get('max'), level = get('level');
+  const count = [tier,max,level].filter(Boolean).length;
+  const clear = { tier: '', max: '', level: '' };
+  const items = ACCOUNT_ITEMS.filter(item =>
+    (!savedOnly || saved.includes(item.id)) &&
+    (!tier || item.rarityLabel === tier) &&
+    (!max || item.priceInr <= Number(max)) &&
+    (!level || (item.level ?? 0) >= Number(level)) &&
+    (!query || [item.id, item.name, item.subtitle, item.rarityLabel, ...item.highlights].some(
+      value => value.toLowerCase().includes(query)
+    )));
+  switch (get('sort')) {
+    case 'asc': items.sort((a,b) => a.priceInr - b.priceInr); break;
+    case 'desc': items.sort((a,b) => b.priceInr - a.priceInr); break;
+    case 'level': items.sort((a,b) => (b.level ?? 0) - (a.level ?? 0)); break;
+  }
+  return <main>
+    {!savedOnly && <section className="banner">
+      <div className="store-shell">
+        <div className="country"><img src="/assets/store/flag-in.png" alt=""/>India server</div>
+        <h1>Free Fire <em>Accounts</em></h1>
+        <p>Find your next account by level, price and inventory.</p>
+      </div>
+    </section>}
+    <section className="store-shell catalog" aria-label="Account listings">
+      <div className="toolbar">
+        <div className="section-heading">
+          {savedOnly ? <h1>Saved accounts</h1> : <h2>All accounts</h2>}
+          <span aria-live="polite">{items.length}</span>
+        </div>
+        <label className="field search">
+          <Search size={18}/>
+          <input type="search" value={get('q')} placeholder="Search UID, level or item" aria-label="Search UID, level or item" onChange={e => update({q:e.target.value})}/>
+        </label>
+        <button className="field" type="button" onClick={() => { filters.current?.querySelector("form")?.reset(); filters.current?.showModal(); }}>
+          <SlidersHorizontal size={17}/>Filters{count > 0 && ' (' + count + ')'}
+        </button>
+        <label className="field sort" data-sorted={!!get('sort')}>
+          <ArrowUpDown size={16}/>
+          <select aria-label="Sort accounts" value={get('sort')} onChange={e => update({sort:e.target.value})}>
+            <option value="">Featured</option><option value="asc">Price low to high</option>
+            <option value="desc">Price high to low</option><option value="level">Highest level</option>
+          </select>
+          <ChevronDown size={16}/>
+        </label>
+      </div>
+      <dialog ref={filters} className="filters" aria-labelledby="filter-title">
+        <form key={params.toString()} onSubmit={e => {
+          e.preventDefault();
+          const data = new FormData(e.currentTarget);
+          update({tier:String(data.get('tier')), level:String(data.get('level')), max:String(data.get('max'))});
+          filters.current?.close();
+        }}>
+          <div className="pair"><h2 id="filter-title">Filter accounts</h2><button aria-label="Close filters" type="button" onClick={()=>filters.current?.close()}><X/></button></div>
+          <label>Maximum price<select name="max" defaultValue={max}><option value="">Any price</option>{prices.map(p => <option key={p} value={p}>{price(p)}</option>)}</select></label>
+          <label>Minimum level<select name="level" defaultValue={level}><option value="">Any level</option>{[50,60,70,75,80,85].map(l => <option key={l} value={l}>{l}+</option>)}</select></label>
+          <label>Account tier<select name="tier" defaultValue={tier}><option value="">All tiers</option>{tiers.map(t => <option key={t}>{t}</option>)}</select></label>
+          <div className="pair"><button type="reset" onClick={()=>{update(clear);filters.current?.close()}}>Clear filters</button><button className="action">Apply filters</button></div>
+        </form>
+      </dialog>
+      {count > 0 && <button className="applied" onClick={()=>update(clear)}>{[tier, max && 'Up to '+price(+max), level && 'Level '+level+'+'].filter(Boolean).join(' · ')} <X size={15}/></button>}
+      <div className="listings">
+        {items.map((item,i) => <Card key={item.id} item={item} active={saved.includes(item.id)} toggle={toggle} eager={i<4}/>)}
+      </div>
+      {!items.length && <div className="empty">
+        {savedOnly && !saved.length ? <><Heart/><h2>No saved accounts yet</h2><p>Tap the heart on an account to save it on this device.</p><a className="action" href="/">All accounts</a></>
+          : <><Search/><h2>No matching accounts</h2><button className="action" onClick={() => update({...clear,q:''})}>Clear search and filters</button></>}
+      </div>}
+    </section>
+  </main>;
 }

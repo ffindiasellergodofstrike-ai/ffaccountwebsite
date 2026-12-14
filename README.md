@@ -1,38 +1,21 @@
 # Free Fire Account Market
 
-Free Fire Account Market is a React and Vite storefront for Free Fire items on the India server.
+[Desktop preview](docs/desktop.png) · [Mobile preview](docs/mobile.png)
 
-## Local development
+The homepage lists India-server accounts directly. Search by UID, level or item. Saved listings use browser storage. Each account has its own gallery and an email enquiry link. The storefront does not take payments.
 
-Use Node.js 24 and install the locked dependencies.
+## Run locally
 
-```sh
-npm ci
-npm run dev
-```
+Use Node.js 24. Run `npm ci` then `npm run dev`. For a production check, run `npm run lint`, `npm test`, `npm run build` and `npm start`. The last command serves the built site on port 8080 by default.
 
-Run `npm run lint` for the TypeScript check and `npm run build` to generate the production site. Run `npm run preview` to serve that build locally.
+## Inventory
 
-## Vercel
+Edit `src/data/accountInventory.json` and `src/data/accountPhotos.ts`. Use a unique listing ID, a cover in `public/assets/store/account-covers/<id>.webp` and gallery files in `public/assets/store/accounts/<id>/`. Rebuild after changes. The read-only feed at `/accounts.json` contains public listing details and photo paths. Keep credentials and personal contact information out of the feed.
 
-Import this repository into Vercel and use the repository root. The Vite preset, locked install, build command, and `dist` output are configured in `vercel.json`. The configuration also supports direct links to category and product pages. The current storefront requires no environment variables.
+## Hosting
 
-## Google AI Studio and Cloud Run
+- **Vercel** uses the repository root, Vite, npm ci, npm run build and dist. See vercel.json for direct page links.
+- **Google AI Studio / Cloud Run** can use the React/Vite source and the included Dockerfile. The Node server listens on 0.0.0.0 using the platform PORT. Browsing requires no Gemini key.
+- Before publishing, check the support mailbox support@kpindiashop.games and the assumed hostname ffaccountwebsite.vercel.app in src/data/policies.ts, index.html and public/robots.txt. Review the seller policies and publisher restrictions.
 
-Google AI Studio Build mode can import this repository from GitHub. To publish it from AI Studio, import the project, review the files, then use its Cloud Run publish flow. The project is a React/Vite storefront and does not require a Gemini API key.
-
-The Cloud Run runtime is provided by `server/runtime.ts`; it serves the production Vite build and routes `/api/player`, `/api/player-image`, and `/api/checkout` to the same handlers used by Vercel. `npm start` listens on `0.0.0.0` and uses the platform-provided `PORT`. The included Dockerfile builds the frontend and runs the Node 24 server for direct Cloud Run deployments.
-
-Set the server-side variables from `.env.example` in the Cloud Run service before enabling UID verification or live UPI checkout. Never put gateway secrets in frontend variables. If the private payment gateway sends order notifications to Telegram, its notification template must render the optional `shopOrder.customerIp` and `shopOrder.customerLocation` fields for those values to appear there.
-
-## Order requests
-
-Account enquiries open an email draft to support@kpindiashop.games. Confirm this mailbox and replace ffaccountwebsite.vercel.app with the assigned hostname before launch. Inventory lives in src/data/accountInventory.json and accountPhotos.ts. Run node --test tests/*.test.mjs for the full suite.
-
-### UID verification and UPI checkout
-
-Copy fields from `.env.example` into `.env.local` for development or the Vercel project environment for production. Keep all credentials server-side. The shop merchant key must match the gateway's `SHOP_MERCHANT_API_KEY`. Set both `PRIVATE_GATEWAY_URL` and `GATEWAY_SHARED_SECRET` for the authorized private player-profile gateway; the direct `UID_PROFILE_URL` fallback has been removed. Use the same gateway secret only through server-side environment configuration. Preview must have these variables before a live lookup. Equipped outfit and avatar images are proxied only for items present in the verified player session.
-
-The storefront verifies India UIDs before showing UID products, prices orders from the server catalog, and reads confirmed payment status from the gateway. Staff can find the verified UID, items and confirmed bank reference in the gateway dashboard. Rare Account listings continue through the existing availability-request flow.
-
-The production build exports GET /accounts.json with public listing details and gallery paths. Rebuild after inventory edits.
+Legacy player and payment service handlers remain separate from browsing. The account pages do not call them. New UID purchases are disabled. Keep any future gateway credentials on the server.
