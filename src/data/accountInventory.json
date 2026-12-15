@@ -1,2015 +1,741 @@
 [
   {
-    "id": "n4gbxw",
-    "code": "411833421",
-    "level": 76,
-    "priceInr": 8700,
-    "tier": "Prime 7",
-    "highlights": [
-      "Golden shaded",
-      "White braid",
-      "Arctic blue",
-      "Samurai bundle",
-      "Tropical parrot M1887"
-    ],
-    "stats": {
-      "likes": 26503,
-      "diamonds": 2,
-      "primePoints": 121217,
-      "bundles": 256,
-      "tops": 546,
-      "pants": 341,
-      "weaponSkins": 567,
-      "artifacts": 10,
-      "maxEvo": 1,
-      "emotes": 85
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "akd48n",
-    "code": "1403533641",
-    "level": 70,
-    "priceInr": 11000,
-    "tier": "Prime 8",
-    "highlights": [
-      "White shadow",
-      "Tropical Parrot M1887",
-      "Rare AWM skin",
-      "White braid",
-      "2 Criminal bundles",
-      "Arctic blue",
-      "Yellow poker",
-      "Booyah & Cobra Evo bundles",
-      "Break dancer bundle",
-      "Bunny bundle",
-      "Samurai bundle"
-    ],
-    "stats": {
-      "likes": 13929,
-      "diamonds": 11,
-      "primePoints": 204887,
-      "bundles": 253,
-      "tops": 502,
-      "pants": 327,
-      "weaponSkins": 403,
-      "artifacts": 5,
-      "maxEvo": 2,
-      "emotes": 79
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "23.webp"
-  },
-  {
-    "id": "a9qt22",
-    "code": "1911039304",
-    "level": 74,
-    "priceInr": 3100,
-    "tier": "Prime 2",
-    "highlights": [
-      "Season 2",
-      "Rai hair",
-      "Black braid",
-      "Navy shaded",
-      "Bamboo AWM",
-      "Rare mask",
-      "Red criminal",
-      "8 entry emotes",
-      "Asian SCAR"
-    ],
-    "stats": {
-      "likes": 32846,
-      "diamonds": 0,
-      "primePoints": 115578,
-      "bundles": 215,
-      "tops": 457,
-      "pants": 305,
-      "weaponSkins": 604,
-      "artifacts": 13,
-      "maxEvo": 0,
-      "emotes": 87
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "q5gjcj",
-    "code": "630179140",
-    "level": 80,
-    "priceInr": 8900,
-    "tier": "Prime 7",
-    "highlights": [
-      "Navy shaded",
-      "2 Criminal bundles",
-      "Angelic pants"
-    ],
-    "stats": {
-      "likes": 31751,
-      "diamonds": 17,
-      "primePoints": 132731,
-      "bundles": 317,
-      "tops": 656,
-      "pants": 424,
-      "emotes": 102,
-      "weaponSkins": 635,
-      "artifacts": 7,
-      "maxEvo": 2
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "652rpz",
-    "code": "3518585912",
-    "level": 73,
-    "priceInr": 11200,
-    "tier": "Prime 8",
-    "highlights": [
-      "Top bloodmoon",
-      "Rai hair",
-      "Evo collection & Naruto Chapter 1",
-      "Blue Lock",
-      "2 Arctic bundles",
-      "White angelic",
-      "4 Criminal bundles",
-      "13 entry emotes",
-      "4 transforming outfits"
-    ],
-    "stats": {
-      "likes": 20902,
-      "diamonds": 13,
-      "primePoints": 279489,
-      "bundles": 285,
-      "tops": 462,
-      "pants": 340,
-      "emotes": 129,
-      "weaponSkins": 618,
-      "artifacts": 18,
-      "maxEvo": 4
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "q3cfw3",
-    "code": "1555091331",
+    "id": "21wnqy",
+    "uid": "1626849868",
     "level": 81,
-    "priceInr": 11400,
-    "tier": "Prime 8",
+    "primeLevel": 8,
+    "priceInr": 5399,
+    "bundles": 185,
+    "tops": 299,
+    "maxEvo": 12,
+    "likes": 47917,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/21wnqy.webp",
     "highlights": [
-      "Arctic blue",
-      "Rai hair",
-      "Night suit",
-      "Saitama bundle",
-      "Bunny bundle",
-      "First edition bundle",
-      "Cobra bundle",
-      "2 angelic pant"
+      "12 max Evo",
+      "299 tops",
+      "Lv.81 Prime 8"
     ],
-    "stats": {
-      "likes": 41538,
-      "diamonds": 6,
-      "primePoints": 239721,
-      "bundles": 261,
-      "tops": 529,
-      "pants": 368,
-      "weaponSkins": 590,
-      "artifacts": 11,
-      "maxEvo": 3,
-      "emotes": 92
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "w2dfgm",
-    "code": "640819832",
-    "level": 68,
-    "priceInr": 6400,
-    "tier": "Prime 6",
-    "highlights": [
-      "Devil emote",
-      "Almost 8 years old",
-      "Titan SCAR",
-      "Halloween hair",
-      "Samurai bundle",
-      "Bunny bundle",
-      "Golden shaded"
+    "tags": [
+      "India Server",
+      "Level 81",
+      "Prime 8",
+      "Evo Guns"
     ],
-    "stats": {
-      "likes": 9686,
-      "diamonds": 68,
-      "primePoints": 68762,
-      "bundles": 166,
-      "tops": 428,
-      "pants": 263,
-      "weaponSkins": 373,
-      "artifacts": 5,
-      "maxEvo": 0,
-      "emotes": 64
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "rvwrem",
-    "code": "4179164042",
-    "level": 65,
-    "priceInr": 8300,
-    "tier": "Prime 7",
-    "highlights": [
-      "Bunny bundle",
-      "Samurai bundle",
-      "Blue lock",
-      "Joker bundles",
-      "Dino bundle",
-      "Bamboo AWM",
-      "Bloodmoon",
-      "Rai hair"
-    ],
-    "stats": {
-      "likes": 6974,
-      "diamonds": 215,
-      "primePoints": 131957,
-      "bundles": 102,
-      "tops": 191,
-      "pants": 142,
-      "weaponSkins": 331,
-      "artifacts": 10,
-      "maxEvo": 2,
-      "emotes": 48
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "xgu9jk",
-    "code": "1008168354",
-    "level": 69,
-    "priceInr": 6400,
-    "tier": "Prime 6",
-    "highlights": [
-      "Seasons 1–4",
-      "Maxed MP5",
-      "Partially upgraded MP40",
-      "Bunny bundle",
-      "Samurai bundle",
-      "Asian SCAR",
-      "Yellow angelic",
-      "Blue shoes",
-      "Season 5 outfit"
-    ],
-    "stats": {
-      "likes": 10554,
-      "diamonds": 35,
-      "primePoints": 114553,
-      "bundles": 114,
-      "tops": 305,
-      "pants": 190,
-      "weaponSkins": 411,
-      "artifacts": 8,
-      "maxEvo": 1,
-      "emotes": 58
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "sqswz9",
-    "code": "8350314654",
-    "level": 50,
-    "priceInr": 6000,
-    "tier": "Prime 6",
-    "highlights": [
-      "Samurai bundle",
-      "Bunny bundle",
-      "Paradox bundle",
-      "Bamboo AWM"
-    ],
-    "stats": {
-      "likes": 951,
-      "diamonds": 0,
-      "primePoints": 97264,
-      "bundles": 51,
-      "tops": 80,
-      "pants": 68,
-      "weaponSkins": 140,
-      "artifacts": 13,
-      "maxEvo": 2,
-      "emotes": 40
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "qerte2",
-    "code": "1359988783",
-    "level": 70,
-    "priceInr": 3500,
-    "tier": "Prime 3",
-    "highlights": [
-      "Partially upgraded AK",
-      "Almost 8 years old"
-    ],
-    "stats": {
-      "likes": 12035,
-      "diamonds": 2,
-      "primePoints": 29272,
-      "bundles": 130,
-      "tops": 333,
-      "pants": 211,
-      "weaponSkins": 396,
-      "artifacts": 3,
-      "maxEvo": 0,
-      "emotes": 61
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "nazkbg",
-    "code": "903529895",
-    "level": 76,
-    "priceInr": 11800,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Zerox bundle",
-      "Black braid",
-      "Arctic blue",
-      "Red hat",
-      "Bloodmoon",
-      "Heart glasses",
-      "Female outfits",
-      "White braid",
-      "Doctor hair",
-      "Red pant",
-      "Angelic",
-      "Evo bundle",
-      "Tropical parrot M1887",
-      "White preorder wall"
-    ],
-    "stats": {
-      "likes": 36247,
-      "diamonds": 13,
-      "primePoints": 372544,
-      "bundles": 425,
-      "tops": 812,
-      "pants": 557,
-      "weaponSkins": 707,
-      "artifacts": 12,
-      "maxEvo": 8,
-      "emotes": 118
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "32.webp"
-  },
-  {
-    "id": "3qxfxa",
-    "code": "1617623378",
-    "level": 81,
-    "priceInr": 11800,
-    "tier": "Prime 8",
-    "highlights": [
-      "Season 2",
-      "Black bunny",
-      "Arctic blue",
-      "Blue lock samurai",
-      "Evo bundles",
-      "Hyper maxed book",
-      "Skull elite pass",
-      "8 years old",
-      "Female outfits"
-    ],
-    "stats": {
-      "likes": 40979,
-      "diamonds": 8,
-      "primePoints": 310172,
-      "bundles": 455,
-      "tops": 820,
-      "pants": 587,
-      "weaponSkins": 753,
-      "artifacts": 11,
-      "maxEvo": 6,
-      "emotes": 128
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "jn46ck",
-    "code": "1550824670",
-    "level": 82,
-    "priceInr": 11800,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Bloodmoon",
-      "White angelic pant",
-      "Rare combo",
-      "Red bunny",
-      "Red hat",
-      "Samurai bundle",
-      "17 entry emotes"
-    ],
-    "stats": {
-      "likes": 60217,
-      "diamonds": 7,
-      "primePoints": 310638,
-      "bundles": 417,
-      "tops": 727,
-      "pants": 518,
-      "emotes": 150,
-      "maxEvo": 6
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "avn25y",
-    "code": "245261091",
-    "level": 80,
-    "priceInr": 11600,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Almost 9 years old",
-      "Tropical parrot M1887",
-      "White preorder wall",
-      "Gold T-shirt",
-      "Old banner avatar",
-      "Doctor hair",
-      "Arctic blue",
-      "Samurai bundle",
-      "Look changer"
-    ],
-    "stats": {
-      "likes": 43741,
-      "diamonds": 30,
-      "primePoints": 266892,
-      "bundles": 338,
-      "tops": 679,
-      "pants": 456,
-      "weaponSkins": 630,
-      "artifacts": 7,
-      "maxEvo": 5,
-      "emotes": 105
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "wpju28",
-    "code": "2910511294",
-    "level": 62,
-    "priceInr": 8300,
-    "tier": "Prime 7",
-    "highlights": [
-      "Evo skins",
-      "Bamboo AWM",
-      "Joker & Evo bundles",
-      "Bunny bundle",
-      "11 entry emotes",
-      "Female outfits"
-    ],
-    "stats": {
-      "likes": 5412,
-      "diamonds": 57,
-      "primePoints": 158904,
-      "bundles": 123,
-      "tops": 231,
-      "pants": 184,
-      "weaponSkins": 360,
-      "artifacts": 17,
-      "maxEvo": 3,
-      "emotes": 86
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "w85zzb",
-    "code": "3011000695",
-    "level": 61,
-    "priceInr": 10600,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Evo bundles",
-      "GJO bundle",
-      "Bunny & Joker bundles",
-      "Angelic pants"
-    ],
-    "stats": {
-      "diamonds": 1548,
-      "bundles": 149,
-      "tops": 275,
-      "pants": 205,
-      "weaponSkins": 375,
-      "artifacts": 12,
-      "maxEvo": 1
-    },
-    "wardrobePhoto": "31.webp",
-    "profileNote": "The gallery shows the wardrobe but no profile. Confirm the listed UID and level with the seller."
-  },
-  {
-    "id": "wmn5w2",
-    "code": "1810491066",
-    "level": 75,
-    "priceInr": 11400,
-    "tier": "Prime 8",
-    "highlights": [
-      "Bamboo AWM",
-      "White braid",
-      "Doctor hair",
-      "Rider jacket"
-    ],
-    "stats": {
-      "likes": 28964,
-      "diamonds": 4,
-      "primePoints": 205965,
-      "bundles": 325,
-      "tops": 599,
-      "pants": 418,
-      "emotes": 123,
-      "weaponSkins": 698,
-      "artifacts": 11,
-      "maxEvo": 6
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "v6m8xy",
-    "code": "1977290354",
-    "level": 75,
-    "priceInr": 9100,
-    "tier": "Prime 7",
-    "highlights": [
-      "Cobra, Rampage & Booyah",
-      "Break dancer bundle",
-      "Samurai bundle",
-      "Rapper Underworld M1887"
-    ],
-    "stats": {
-      "likes": 31454,
-      "diamonds": 0,
-      "primePoints": 172197,
-      "bundles": 311,
-      "tops": 622,
-      "pants": 432,
-      "weaponSkins": 579,
-      "artifacts": 10,
-      "maxEvo": 5,
-      "evoBundles": 4
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "devqn6",
-    "code": "1848412329",
-    "level": 73,
-    "priceInr": 8500,
-    "tier": "Prime 7",
-    "highlights": [
-      "White T-shirt",
-      "Maxed XM8",
-      "White braid",
-      "15 entry emotes",
-      "Evo weapon collection",
-      "Titan SCAR",
-      "Rapper Underworld M1887",
-      "Cobra bundle"
-    ],
-    "stats": {
-      "likes": 18379,
-      "diamonds": 3,
-      "primePoints": 162247,
-      "bundles": 209,
-      "tops": 444,
-      "pants": 288,
-      "weaponSkins": 518,
-      "artifacts": 19,
-      "maxEvo": 1,
-      "emotes": 113
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "5qpma6",
-    "code": "1097225683",
-    "level": 82,
-    "priceInr": 5600,
-    "tier": "Prime 5",
-    "highlights": [
-      "Rai hair",
-      "8 years old",
-      "Yellow jacket",
-      "Crossbow skin",
-      "Asian SCAR",
-      "White preorder wall",
-      "Tropical parrot skin"
-    ],
-    "stats": {
-      "likes": 55957,
-      "diamonds": 0,
-      "primePoints": 55786,
-      "bundles": 208,
-      "tops": 538,
-      "pants": 313,
-      "weaponSkins": 474,
-      "artifacts": 4,
-      "maxEvo": 1,
-      "emotes": 64
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "fg96mn",
-    "code": "2437378412",
-    "level": 74,
-    "priceInr": 11600,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Inferno blue bundle",
-      "Bloodmoon",
-      "7 transforming outfits",
-      "15 entry emotes",
-      "Bamboo AWM"
-    ],
-    "stats": {
-      "likes": 25151,
-      "diamonds": 59,
-      "primePoints": 330305,
-      "bundles": 266,
-      "tops": 498,
-      "pants": 357,
-      "weaponSkins": 581,
-      "artifacts": 13,
-      "maxEvo": 9,
-      "emotes": 110
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "8xyrvc",
-    "code": "14220190",
-    "level": 79,
-    "priceInr": 11400,
-    "tier": "Prime 8",
-    "highlights": [
-      "Golden Season 4 & Season 6 passes",
-      "Red UMP",
-      "Tropical parrot M1887",
-      "Rare avatar & banner",
-      "S1 Grandmaster avatar & banner",
-      "Female outfits"
-    ],
-    "stats": {
-      "likes": 52708,
-      "diamonds": 23,
-      "primePoints": 211396,
-      "bundles": 324,
-      "tops": 719,
-      "pants": 454,
-      "weaponSkins": 614,
-      "artifacts": 12,
-      "maxEvo": 2,
-      "emotes": 113
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "9a8v2u",
-    "code": "2616121873",
-    "level": 63,
-    "priceInr": 10800,
-    "tier": "Prime 8",
-    "highlights": [
-      "Naruto bundle",
-      "White angelic and T-shirt combo",
-      "Arctic bundles",
-      "Halloween hair",
-      "Break dancer",
-      "15 entry emotes",
-      "Evo bundles",
-      "Red top"
-    ],
-    "stats": {
-      "likes": 13478,
-      "diamonds": 0,
-      "primePoints": 290306,
-      "bundles": 162,
-      "tops": 362,
-      "pants": 244,
-      "weaponSkins": 509,
-      "artifacts": 14,
-      "maxEvo": 4,
-      "emotes": 82
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "unwn44",
-    "code": "1885895499",
-    "level": 70,
-    "priceInr": 6400,
-    "tier": "Prime 6",
-    "highlights": [
-      "Rai hair",
-      "Angelic pants",
-      "Bunny bundle",
-      "Top joker",
-      "2 Criminal bundles"
-    ],
-    "stats": {
-      "likes": 14769,
-      "diamonds": 61,
-      "primePoints": 88781,
-      "bundles": 167,
-      "tops": 374,
-      "pants": 237,
-      "weaponSkins": 393,
-      "artifacts": 3,
-      "maxEvo": 2,
-      "emotes": 67
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "6g77ab",
-    "code": "1847603446",
-    "level": 66,
-    "priceInr": 11200,
-    "tier": "Prime 8",
-    "highlights": [
-      "Season 2",
-      "Criminal bundles",
-      "Winterland bundle & animation",
-      "Cobra & Booyah Evo bundles",
-      "Angelic pants",
-      "Joker bundles"
-    ],
-    "stats": {
-      "likes": 12011,
-      "diamonds": 1,
-      "primePoints": 387385,
-      "bundles": 172,
-      "tops": 331,
-      "pants": 259,
-      "weaponSkins": 524,
-      "artifacts": 13,
-      "maxEvo": 7,
-      "emotes": 105
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "9e8x69",
-    "code": "2862622689",
-    "level": 64,
-    "priceInr": 4000,
-    "tier": "Prime 4",
-    "highlights": [
-      "Cobra Evo gun",
-      "Blue shoes",
-      "Cupid SCAR"
-    ],
-    "stats": {
-      "likes": 6152,
-      "diamonds": 3,
-      "primePoints": 11875,
-      "bundles": 122,
-      "tops": 275,
-      "pants": 170,
-      "weaponSkins": 313,
-      "artifacts": 2,
-      "maxEvo": 0,
-      "emotes": 47
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "s76gfs",
-    "code": "1791946819",
-    "level": 66,
-    "priceInr": 5000,
-    "tier": "Prime 5",
-    "highlights": [
-      "Rai hair",
-      "Super zerox",
-      "Tropical parrot M1887",
-      "Golden shaded",
-      "Blue angelic",
-      "Maxed MP40"
-    ],
-    "stats": {
-      "likes": 6746,
-      "diamonds": 0,
-      "primePoints": 83758,
-      "bundles": 158,
-      "tops": 340,
-      "pants": 229,
-      "weaponSkins": 360,
-      "artifacts": 8,
-      "maxEvo": 1,
-      "emotes": 69
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "uv5ddq",
-    "code": "2224594035",
-    "level": 74,
-    "priceInr": 6600,
-    "tier": "Prime 6",
-    "highlights": [
-      "Rai hair",
-      "White angelic male + female",
-      "Bloodmoon",
-      "Female outfits",
-      "Golden shaded",
-      "Doctor hair"
-    ],
-    "stats": {
-      "likes": 33053,
-      "diamonds": 190,
-      "primePoints": 109898,
-      "bundles": 201,
-      "tops": 478,
-      "pants": 272,
-      "weaponSkins": 470,
-      "artifacts": 3,
-      "maxEvo": 2,
-      "emotes": 68
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "uyvj34",
-    "code": "2789630017",
-    "level": 60,
-    "priceInr": 6200,
-    "tier": "Prime 6",
-    "highlights": [
-      "Bunny bundle",
-      "Cobra bundle",
-      "Rampage bundle"
-    ],
-    "stats": {
-      "likes": 5653,
-      "diamonds": 7,
-      "primePoints": 122424,
-      "bundles": 67,
-      "tops": 180,
-      "pants": 131,
-      "weaponSkins": 267,
-      "artifacts": 5,
-      "maxEvo": 5,
-      "emotes": 32
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "2vax79",
-    "code": "2752267790",
-    "level": 69,
-    "priceInr": 8500,
-    "tier": "Prime 7",
-    "highlights": [
-      "Rai hair",
-      "Bloodmoon",
-      "White angelic",
-      "Bunny bundle",
-      "Top joker",
-      "Samurai",
-      "Blue lock bundle"
-    ],
-    "stats": {
-      "likes": 14258,
-      "diamonds": 3,
-      "primePoints": 133453,
-      "bundles": 239,
-      "tops": 432,
-      "pants": 320,
-      "weaponSkins": 581,
-      "artifacts": 10,
-      "maxEvo": 1,
-      "emotes": 86
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "4rv4kb",
-    "code": "8837848144",
-    "level": 61,
-    "priceInr": 10400,
-    "tier": "Prime 8",
-    "highlights": [
-      "Male & female outfits",
-      "Rai hair",
-      "Samurai bundle",
-      "Bloodmoon",
-      "Black T-shirt",
-      "Angelic pants",
-      "Crimson bundle",
-      "Blue Lock bundle",
-      "3 Bunny bundles",
-      "New golden shaded"
-    ],
-    "stats": {
-      "likes": 7331,
-      "diamonds": 255,
-      "primePoints": 224032,
-      "bundles": 131,
-      "tops": 186,
-      "pants": 158,
-      "weaponSkins": 335,
-      "artifacts": 20,
-      "maxEvo": 2,
-      "emotes": 69
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "05.webp"
-  },
-  {
-    "id": "8k6qa2",
-    "code": "2431413921",
-    "level": 65,
-    "priceInr": 8300,
-    "tier": "Prime 7",
-    "highlights": [
-      "Black bunny",
-      "Arctic blue",
-      "Rai hair",
-      "Blue lock bundle",
-      "ESP combo",
-      "Winterland Evo bundle",
-      "Female outfits"
-    ],
-    "stats": {
-      "likes": 10823,
-      "diamonds": 4,
-      "primePoints": 132380,
-      "bundles": 184,
-      "tops": 377,
-      "pants": 253,
-      "weaponSkins": 445,
-      "artifacts": 8,
-      "maxEvo": 0,
-      "emotes": 87
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "atpm7p",
-    "code": "1452116114",
-    "level": 75,
-    "priceInr": 11400,
-    "tier": "Prime 8",
-    "highlights": [
-      "Black braid",
-      "Bloodmoon",
-      "Season 2",
-      "Red jacket",
-      "Navy shaded",
-      "Halloween hair",
-      "White choti",
-      "Tropical parrot M1887",
-      "Bizon and trogon rare skin"
-    ],
-    "stats": {
-      "likes": 23059,
-      "diamonds": 1,
-      "primePoints": 321600,
-      "bundles": 277,
-      "tops": 640,
-      "pants": 440,
-      "weaponSkins": 762,
-      "artifacts": 11,
-      "maxEvo": 5,
-      "emotes": 108
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "9a4uj3",
-    "code": "815486915",
-    "level": 76,
-    "priceInr": 6600,
-    "tier": "Prime 6",
-    "highlights": [
-      "Tropical parrot M1887",
-      "Bloodmoon",
-      "Bunny bundle",
-      "Blue lock",
-      "Yellow jacket",
-      "Blue shoes",
-      "Titan SCAR",
-      "Heart glasses",
-      "Blue angelic",
-      "Freestyle outfit combo"
-    ],
-    "stats": {
-      "likes": 21440,
-      "diamonds": 15,
-      "primePoints": 74229,
-      "bundles": 166,
-      "tops": 435,
-      "pants": 292,
-      "weaponSkins": 430,
-      "artifacts": 3,
-      "maxEvo": 0,
-      "emotes": 67
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "25.webp"
-  },
-  {
-    "id": "j7d5et",
-    "code": "6674122199",
-    "level": 68,
-    "priceInr": 11600,
-    "tier": "Prime 8",
-    "highlights": [
-      "16 entry emotes",
-      "Rai hair",
-      "Arctic blue",
-      "Halloween hair",
-      "Blue lock",
-      "Inosuke",
-      "Samurai",
-      "Bunny",
-      "Evo bundle",
-      "Arora and cobra bundle",
-      "White angelic",
-      "Paper UMP",
-      "Hyper maxed box"
-    ],
-    "stats": {
-      "likes": 18290,
-      "diamonds": 33,
-      "primePoints": 499156,
-      "bundles": 223,
-      "tops": 380,
-      "pants": 293,
-      "weaponSkins": 617,
-      "artifacts": 16,
-      "maxEvo": 12,
-      "emotes": 129
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "wehgt4",
-    "code": "1718038009",
-    "level": 76,
-    "priceInr": 8700,
-    "tier": "Prime 7",
-    "highlights": [
-      "Season 2",
-      "Rai hair",
-      "Tropical parrot M1887",
-      "Joker bundles",
-      "Red hat",
-      "Angelic pants",
-      "Rider jacket"
-    ],
-    "stats": {
-      "likes": 25707,
-      "diamonds": 150,
-      "primePoints": 131016,
-      "bundles": 259,
-      "tops": 547,
-      "pants": 380,
-      "weaponSkins": 620,
-      "artifacts": 9,
-      "maxEvo": 1,
-      "emotes": 118
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "mtjpb5",
-    "code": "1671480289",
-    "level": 79,
-    "priceInr": 6800,
-    "tier": "Prime 6",
-    "highlights": [
-      "Titan SCAR",
-      "Red hat",
-      "Top joker",
-      "Samurai bundle",
-      "Red criminal"
-    ],
-    "stats": {
-      "likes": 25505,
-      "diamonds": 2,
-      "primePoints": 100006,
-      "bundles": 258,
-      "tops": 549,
-      "pants": 359,
-      "emotes": 92,
-      "weaponSkins": 538,
-      "artifacts": 7,
-      "maxEvo": 2
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "gy8x3s",
-    "code": "114959329",
-    "level": 79,
-    "priceInr": 8900,
-    "tier": "Prime 7",
-    "highlights": [
-      "Golden season 3",
-      "Red UMP & red preorder wall",
-      "Maxed AK",
-      "Partially upgraded SCAR",
-      "Bamboo AWM",
-      "Seasons 2, 3 & 5",
-      "Bloodmoon",
-      "Bunny bundle",
-      "Rider jacket",
-      "Gold T-shirt",
-      "Golden elite pass",
-      "Blue shoes",
-      "Free style",
-      "Winterland bundle",
-      "600 banner avatar"
-    ],
-    "stats": {
-      "likes": 38337,
-      "diamonds": 21,
-      "primePoints": 129344,
-      "bundles": 313,
-      "tops": 722,
-      "pants": 466,
-      "weaponSkins": 594,
-      "artifacts": 11,
-      "maxEvo": 1,
-      "emotes": 87
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "06.webp"
-  },
-  {
-    "id": "dr5975",
-    "code": "2316762870",
-    "level": 74,
-    "priceInr": 11400,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Black braid",
-      "White braid",
-      "Bunny bundle",
-      "Paper bundle",
-      "Golden shaded",
-      "Navy shaded",
-      "Girl golden + navy shaded",
-      "Rider jacket",
-      "Angelic pants",
-      "Titan"
-    ],
-    "stats": {
-      "likes": 43729,
-      "diamonds": 37,
-      "primePoints": 231397,
-      "bundles": 311,
-      "tops": 596,
-      "pants": 420,
-      "maxEvo": 6,
-      "emotes": 94
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "5u469n",
-    "code": "3527777062",
-    "level": 77,
-    "priceInr": 6600,
-    "tier": "Prime 6",
-    "highlights": [
-      "Rai hair",
-      "Red hat",
-      "7 jersey",
-      "Puma pant blue shoe",
-      "White Angelic pants",
-      "Female outfits"
-    ],
-    "stats": {
-      "likes": 21393,
-      "diamonds": 30,
-      "primePoints": 107071,
-      "bundles": 212,
-      "tops": 406,
-      "pants": 289,
-      "weaponSkins": 460,
-      "artifacts": 14,
-      "maxEvo": 1,
-      "emotes": 67
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "nqjfj6",
-    "code": "1401861357",
-    "level": 72,
-    "priceInr": 5200,
-    "tier": "Prime 5",
-    "highlights": [
-      "Maxed AK",
-      "Partially upgraded MP40",
-      "One punch man M1887",
-      "Pumpkin XM8",
-      "Dino bundle",
-      "Flag emote",
-      "Entry emote"
-    ],
-    "stats": {
-      "likes": 16115,
-      "diamonds": 5,
-      "primePoints": 49251,
-      "bundles": 151,
-      "tops": 379,
-      "pants": 244,
-      "weaponSkins": 388,
-      "artifacts": 6,
-      "maxEvo": 1,
-      "emotes": 67
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "dtmxfp",
-    "code": "2166483168",
-    "level": 76,
-    "priceInr": 11200,
-    "tier": "Prime 8",
-    "highlights": [
-      "Tropical parrot M1887",
-      "White preorder wall",
-      "One punch man suit",
-      "White shadow",
-      "Naruto event",
-      "White braid",
-      "Doctor hair",
-      "Samurai bundle",
-      "Rare mask",
-      "Booyah",
-      "Cobra",
-      "Bunny bundle"
-    ],
-    "stats": {
-      "likes": 23659,
-      "diamonds": 1,
-      "primePoints": 299855,
-      "bundles": 342,
-      "tops": 617,
-      "pants": 442,
-      "weaponSkins": 656,
-      "artifacts": 12,
-      "maxEvo": 2,
-      "emotes": 108
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "t2a6aw",
-    "code": "8463924404",
-    "level": 60,
-    "priceInr": 2100,
-    "tier": "Prime 1",
-    "highlights": [],
-    "description": "Level 60 · UID 8463924404 · Prime 1 · 3,190 likes. 57 bundles, 112 tops, 86 pants, 190 weapon skins, 27 emotes, 3 artifacts.",
-    "stats": {
-      "likes": 3190,
-      "diamonds": 8,
-      "primePoints": 19621,
-      "bundles": 57,
-      "tops": 112,
-      "pants": 86,
-      "weaponSkins": 190,
-      "artifacts": 3,
-      "maxEvo": 0,
-      "emotes": 27
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "z8ecka",
-    "code": "7038951932",
-    "level": 68,
-    "priceInr": 6200,
-    "tier": "Prime 6",
-    "highlights": [
-      "Female outfits",
-      "Angelic pants",
-      "Male outfits"
-    ],
-    "stats": {
-      "likes": 30651,
-      "diamonds": 3,
-      "primePoints": 65900,
-      "bundles": 142,
-      "tops": 257,
-      "pants": 216,
-      "weaponSkins": 367,
-      "artifacts": 3,
-      "maxEvo": 0,
-      "emotes": 56
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "wrsmgz",
-    "code": "1997523496",
-    "level": 71,
-    "priceInr": 6400,
-    "tier": "Prime 6",
-    "highlights": [
-      "Rapper Underworld M1887",
-      "Rider jacket",
-      "Rai hair",
-      "Blue lock",
-      "Jujutsu Kaisen bundle",
-      "Bunny bundle",
-      "Red angelic",
-      "Blue shoes"
-    ],
-    "stats": {
-      "likes": 18793,
-      "diamonds": 6,
-      "primePoints": 90736,
-      "bundles": 169,
-      "tops": 388,
-      "pants": 245,
-      "weaponSkins": 495,
-      "artifacts": 11,
-      "maxEvo": 0,
-      "emotes": 64
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "05.webp"
-  },
-  {
-    "id": "67w9j3",
-    "code": "2665450697",
-    "level": 66,
-    "priceInr": 6400,
-    "tier": "Prime 6",
-    "highlights": [
-      "Breakdancer bundle navy shaded",
-      "Free style bundle",
-      "Rare AWM",
-      "Bunny bundle",
-      "Puma pant",
-      "Look changer",
-      "Titan SCAR"
-    ],
-    "stats": {
-      "likes": 10385,
-      "diamonds": 4,
-      "primePoints": 152107,
-      "bundles": 182,
-      "tops": 375,
-      "pants": 251,
-      "weaponSkins": 395,
-      "artifacts": 7,
-      "maxEvo": 3,
-      "emotes": 73
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "733u3f",
-    "code": "5463542147",
-    "level": 70,
-    "priceInr": 8300,
-    "tier": "Prime 7",
-    "highlights": [
-      "Bizon + M590 + factory trogon combo",
-      "Bunny bundle",
-      "Rai hair",
-      "Top joker",
-      "Red angelic",
-      "Female outfits",
-      "Green m10",
-      "Rare AWM skin",
-      "Hyper maxed book"
-    ],
-    "stats": {
-      "likes": 7101,
-      "diamonds": 12,
-      "primePoints": 150498,
-      "bundles": 143,
-      "tops": 256,
-      "pants": 196,
-      "weaponSkins": 471,
-      "artifacts": 13,
-      "maxEvo": 0
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "jqyr29",
-    "code": "1645716273",
-    "level": 72,
-    "priceInr": 6600,
-    "tier": "Prime 6",
-    "highlights": [
-      "Maxed AK",
-      "Golden shaded",
-      "Rai hair",
-      "Cobra bundle",
-      "Bunny bundle"
-    ],
-    "stats": {
-      "likes": 14948,
-      "diamonds": 72,
-      "primePoints": 98715,
-      "bundles": 269,
-      "tops": 560,
-      "pants": 370,
-      "weaponSkins": 509,
-      "artifacts": 7,
-      "maxEvo": 1,
-      "emotes": 83
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp",
-    "profileNote": "Glare obscures part of the UID in the photo. Confirm the listed UID with the seller."
-  },
-  {
-    "id": "7uct59",
-    "code": "3694126809",
-    "level": 72,
-    "priceInr": 2500,
-    "tier": "Prime 1",
-    "highlights": [
-      "Rider jacket",
-      "Break dancer bundle",
-      "Inferno bundle"
-    ],
-    "stats": {
-      "likes": 14291,
-      "diamonds": 4,
-      "primePoints": 120651,
-      "bundles": 260,
-      "tops": 422,
-      "pants": 328,
-      "weaponSkins": 481,
-      "artifacts": 11,
-      "maxEvo": 2,
-      "emotes": 101
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "q8vtz4",
-    "code": "2532049452",
-    "level": 74,
-    "priceInr": 6400,
-    "tier": "Prime 6",
-    "highlights": [
-      "Female outfits",
-      "Heart emote",
-      "4 Evo gun skins",
-      "Lightno bundle"
-    ],
-    "stats": {
-      "likes": 18740,
-      "diamonds": 0,
-      "primePoints": 75655,
-      "bundles": 137,
-      "tops": 327,
-      "pants": 213,
-      "weaponSkins": 473,
-      "artifacts": 4,
-      "maxEvo": 0,
-      "emotes": 80
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "03.webp"
-  },
-  {
-    "id": "tpbm8j",
-    "code": "9863890372",
-    "level": 47,
-    "priceInr": 3800,
-    "tier": "Prime 4",
-    "highlights": [
-      "Yellow criminal",
-      "6 jersey"
-    ],
-    "stats": {
-      "likes": 658,
-      "diamonds": 9,
-      "primePoints": 14169,
-      "bundles": 21,
-      "tops": 44,
-      "pants": 39,
-      "weaponSkins": 86,
-      "artifacts": 0,
-      "maxEvo": 0,
-      "emotes": 15
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "5cffe2",
-    "code": "2009330478",
-    "level": 74,
-    "priceInr": 8700,
-    "tier": "Prime 7",
-    "highlights": [
-      "Top joker bundle",
-      "Tropical parrot skin",
-      "Yellow poker",
-      "Female outfits",
-      "White T-shirt"
-    ],
-    "stats": {
-      "likes": 28747,
-      "diamonds": 1,
-      "primePoints": 129851,
-      "bundles": 235,
-      "tops": 460,
-      "pants": 319,
-      "weaponSkins": 521,
-      "artifacts": 9,
-      "maxEvo": 2
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "02.webp"
-  },
-  {
-    "id": "772e7d",
-    "code": "1238634743",
-    "level": 85,
-    "priceInr": 12000,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Season 2",
-      "Red jacket",
-      "Crossbow skin",
-      "Villain bundle",
-      "Dino bundles"
-    ],
-    "stats": {
-      "likes": 52314,
-      "diamonds": 89,
-      "bundles": 556,
-      "tops": 911,
-      "pants": 683,
-      "emotes": 196,
-      "weaponSkins": 979,
-      "artifacts": 12,
-      "maxEvo": 11
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "02.webp"
-  },
-  {
-    "id": "7df9bb",
-    "code": "1108599158",
-    "level": 73,
-    "priceInr": 11800,
-    "tier": "Prime 8",
-    "highlights": [
-      "Rai hair",
-      "Golden shaded",
-      "Doctor hair",
-      "Break dancer bundle",
-      "White braid",
-      "Criminal bundles",
-      "3 transforming outfits"
-    ],
-    "stats": {
-      "likes": 34218,
-      "diamonds": 7,
-      "primePoints": 780011,
-      "bundles": 343,
-      "tops": 603,
-      "pants": 430,
-      "emotes": 132,
-      "weaponSkins": 653,
-      "artifacts": 12,
-      "maxEvo": 12
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
-  },
-  {
-    "id": "6bbf95",
-    "code": "8316222491",
-    "level": 62,
-    "priceInr": 11000,
-    "tier": "Prime 8",
-    "highlights": [
-      "Blue jacket",
-      "Old samurai",
-      "9 entry emotes"
-    ],
-    "stats": {
-      "likes": 7548,
-      "diamonds": 5,
-      "bundles": 101,
-      "tops": 203,
-      "pants": 144,
-      "emotes": 71,
-      "weaponSkins": 298,
-      "artifacts": 11,
-      "maxEvo": 9
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "02.webp"
+    "description": "India server Free Fire account (ID 21WNQY) at Level 81 with 185 bundles and 299 tops."
   },
   {
     "id": "9279e8",
-    "code": "1354913406",
+    "uid": "1954913406",
     "level": 88,
-    "priceInr": 12000,
-    "tier": "Prime 8",
+    "primeLevel": 8,
+    "priceInr": 6499,
+    "bundles": 210,
+    "tops": 340,
+    "maxEvo": 9,
+    "likes": 109000,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/9279e8.webp",
     "highlights": [
-      "Black bunny",
-      "S1",
-      "3 Rai hair",
-      "Black braid",
-      "Female outfits",
-      "White T-shirt",
-      "Joker and bunny"
+      "9 max Evo",
+      "109k likes",
+      "210 bundles"
     ],
-    "stats": {
-      "likes": "109k",
-      "diamonds": 14,
-      "primePoints": 640167,
-      "bundles": 500,
-      "tops": 863,
-      "pants": 634,
-      "weaponSkins": 863,
-      "artifacts": 20,
-      "maxEvo": 18
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
+    "tags": [
+      "India Server",
+      "Level 88",
+      "Prime 8",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 9279E8) at Level 88 with 210 bundles and 340 tops."
   },
   {
-    "id": "22e7de",
-    "code": null,
-    "level": null,
-    "priceInr": 7900,
-    "tier": "Multiple profiles",
-    "highlights": [
-      "44 profile photos",
-      "Levels 47–88",
-      "Multiple UIDs"
-    ],
-    "profiles": [
-      {
-        "code": "1584129705",
-        "level": 75,
-        "likes": 84863
-      },
-      {
-        "code": null,
-        "level": 68,
-        "likes": 16864
-      },
-      {
-        "code": "9863890372",
-        "level": 47,
-        "likes": 640
-      },
-      {
-        "code": "1120402484",
-        "level": 75,
-        "likes": 33577
-      },
-      {
-        "code": "535387928",
-        "level": 69,
-        "likes": 13658
-      },
-      {
-        "code": "1084460803",
-        "level": 73,
-        "likes": 12877
-      },
-      {
-        "code": "1084460803",
-        "level": 73,
-        "likes": 12877
-      },
-      {
-        "code": "8055376246",
-        "level": 59,
-        "likes": 2405
-      },
-      {
-        "code": "1848412329",
-        "level": 72,
-        "likes": 17329
-      },
-      {
-        "code": "7574684979",
-        "level": 65,
-        "likes": 7681
-      },
-      {
-        "code": "269905644",
-        "level": 76,
-        "likes": 54446
-      },
-      {
-        "code": "1550824670",
-        "level": 82,
-        "likes": 58471
-      },
-      {
-        "code": "1264204162",
-        "level": 75,
-        "likes": 22795
-      },
-      {
-        "code": "1914610443",
-        "level": 74,
-        "likes": 22567
-      },
-      {
-        "code": "2637325942",
-        "level": 70,
-        "likes": 14912
-      },
-      {
-        "code": "1354913406",
-        "level": 88,
-        "likes": "109k"
-      },
-      {
-        "code": "1452116114",
-        "level": 74,
-        "likes": 21792
-      },
-      {
-        "code": "1442634946",
-        "level": 68,
-        "likes": 10529
-      },
-      {
-        "code": "317042128",
-        "level": 68,
-        "likes": 8656
-      },
-      {
-        "code": "1529153762",
-        "level": 68,
-        "likes": 7550
-      },
-      {
-        "code": "2877893140",
-        "level": 70,
-        "likes": 15957
-      },
-      {
-        "code": "1069151845",
-        "level": 75,
-        "likes": 27704
-      },
-      {
-        "code": "2431413921",
-        "level": 65,
-        "likes": 10587
-      },
-      {
-        "code": "1120402484",
-        "level": 75,
-        "likes": 33578
-      },
-      {
-        "code": "993793124",
-        "level": 75,
-        "likes": 64581
-      },
-      {
-        "code": "850262168",
-        "level": 74,
-        "likes": 19414
-      },
-      {
-        "code": "1215414301",
-        "level": 73,
-        "likes": 26896
-      },
-      {
-        "code": "717310782",
-        "level": 86,
-        "likes": 79533
-      },
-      {
-        "code": "1636442535",
-        "level": 59,
-        "likes": 3784
-      },
-      {
-        "code": "602883959",
-        "level": 77,
-        "likes": 28906
-      },
-      {
-        "code": "2479895741",
-        "level": 63,
-        "likes": 4710
-      },
-      {
-        "code": "2612536775",
-        "level": 77,
-        "likes": 25003
-      },
-      {
-        "code": "903529895",
-        "level": 76,
-        "likes": 34861
-      },
-      {
-        "code": "8316222491",
-        "level": 62,
-        "likes": 7548
-      },
-      {
-        "code": null,
-        "level": 67,
-        "likes": 8840
-      },
-      {
-        "code": "3914814908",
-        "level": 59,
-        "likes": 4278
-      },
-      {
-        "code": "2126927940",
-        "level": 78,
-        "likes": 23443
-      },
-      {
-        "code": "1630951328",
-        "level": 73,
-        "likes": 21201
-      },
-      {
-        "code": "468661248",
-        "level": 72,
-        "likes": 22937
-      },
-      {
-        "code": "2789630017",
-        "level": 60,
-        "likes": 5407
-      },
-      {
-        "code": "1108599158",
-        "level": 73,
-        "likes": 34218
-      },
-      {
-        "code": "1238634743",
-        "level": 85,
-        "likes": 48667
-      },
-      {
-        "code": "128097308",
-        "level": 68,
-        "likes": 13442
-      },
-      {
-        "code": "2009330478",
-        "level": 74,
-        "likes": 28747
-      }
-    ]
-  },
-  {
-    "id": "3b4ea8",
-    "code": "622228657",
+    "id": "3qxfxa",
+    "uid": "1617623978",
     "level": 81,
-    "priceInr": 11600,
-    "tier": "Prime 8",
+    "primeLevel": 8,
+    "priceInr": 4999,
+    "bundles": 194,
+    "tops": 312,
+    "maxEvo": 8,
+    "likes": 40979,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/3qxfxa.webp",
     "highlights": [
-      "Season 1 and 2",
-      "Golden shaded",
-      "Bloodmoon",
-      "Black bunny",
-      "Crossbow skin",
-      "Doctor hair",
-      "Electric hair"
+      "8 max Evo",
+      "312 tops",
+      "54 screenshots"
     ],
-    "stats": {
-      "likes": 51495,
-      "diamonds": 1022,
-      "primePoints": 350461,
-      "bundles": 423,
-      "tops": 807,
-      "pants": 553,
-      "weaponSkins": 745,
-      "artifacts": 12,
-      "maxEvo": 3,
-      "emotes": 124
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "05.webp"
+    "tags": [
+      "India Server",
+      "Level 81",
+      "Prime 8",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 3QXFXA) at Level 81 with 194 bundles and 312 tops."
   },
   {
-    "id": "68da1f",
-    "code": "3008723006",
-    "level": 72,
-    "priceInr": 8500,
-    "tier": "Prime 7",
+    "id": "0hquvn",
+    "uid": "1157037213",
+    "level": 68,
+    "primeLevel": 5,
+    "priceInr": 2099,
+    "bundles": 101,
+    "tops": 241,
+    "maxEvo": 4,
+    "likes": 7879,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/0hquvn.webp",
     "highlights": [
-      "Rai hair",
-      "Blue lock bundle",
-      "3 Criminal bundles",
-      "Paper UMP",
-      "AWM skin"
+      "101 bundles",
+      "241 tops",
+      "7 Years Old"
     ],
-    "stats": {
-      "likes": 13817,
-      "diamonds": 51,
-      "primePoints": 153829,
-      "bundles": 142,
-      "tops": 314,
-      "pants": 209,
-      "weaponSkins": 438,
-      "artifacts": 13,
-      "maxEvo": 2
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "05.webp"
+    "tags": [
+      "India Server",
+      "Level 68",
+      "Prime 5",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 0HQUVN) at Level 68 with 101 bundles and 241 tops."
   },
   {
     "id": "090d39",
-    "code": "1353012365",
+    "uid": "1645092365",
     "level": 80,
-    "priceInr": 8900,
-    "tier": "Prime 7",
+    "primeLevel": 7,
+    "priceInr": 3899,
+    "bundles": 158,
+    "tops": 280,
+    "maxEvo": 6,
+    "likes": 84021,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/090d39.webp",
     "highlights": [
-      "Season 2",
-      "Rai hair",
-      "Black braid",
-      "S5",
-      "Entry emote"
+      "158 bundles",
+      "280 tops",
+      "84k likes"
     ],
-    "stats": {
-      "likes": 84021,
-      "diamonds": 54,
-      "primePoints": 136979,
-      "bundles": 247,
-      "tops": 518,
-      "pants": 314,
-      "weaponSkins": 589,
-      "artifacts": 12,
-      "maxEvo": 3
-    },
-    "profilePhoto": "01.webp",
-    "wardrobePhoto": "04.webp"
+    "tags": [
+      "India Server",
+      "Level 80",
+      "Prime 7",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 090D39) at Level 80 with 158 bundles and 280 tops."
+  },
+  {
+    "id": "22e7de",
+    "uid": "1584129705",
+    "level": 75,
+    "primeLevel": 6,
+    "priceInr": 3199,
+    "bundles": 142,
+    "tops": 264,
+    "maxEvo": 5,
+    "likes": 84863,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/22e7de.webp",
+    "highlights": [
+      "142 bundles",
+      "264 tops",
+      "1st Edition"
+    ],
+    "tags": [
+      "India Server",
+      "Level 75",
+      "Prime 6",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 22E7DE) at Level 75 with 142 bundles and 264 tops."
+  },
+  {
+    "id": "733u3f",
+    "uid": "5463542147",
+    "level": 70,
+    "primeLevel": 7,
+    "priceInr": 2699,
+    "bundles": 126,
+    "tops": 228,
+    "maxEvo": 4,
+    "likes": 7101,
+    "featured": true,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/733u3f.webp",
+    "highlights": [
+      "126 bundles",
+      "228 tops",
+      "Prime 7"
+    ],
+    "tags": [
+      "India Server",
+      "Level 70",
+      "Prime 7",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 733U3F) at Level 70 with 126 bundles and 228 tops."
+  },
+  {
+    "id": "5jq3vs",
+    "uid": "2597643241",
+    "level": 70,
+    "primeLevel": 2,
+    "priceInr": 1899,
+    "bundles": 112,
+    "tops": 195,
+    "maxEvo": 3,
+    "likes": 9558,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/5jq3vs.webp",
+    "highlights": [
+      "112 bundles",
+      "195 tops",
+      "5 Years Old"
+    ],
+    "tags": [
+      "India Server",
+      "Level 70",
+      "Prime 2",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 5JQ3VS) at Level 70 with 112 bundles and 195 tops."
+  },
+  {
+    "id": "6y3edq",
+    "uid": "458785716",
+    "level": 66,
+    "primeLevel": 5,
+    "priceInr": 1599,
+    "bundles": 92,
+    "tops": 174,
+    "maxEvo": 2,
+    "likes": 5046,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/6y3edq.webp",
+    "highlights": [
+      "92 bundles",
+      "174 tops",
+      "Old UID"
+    ],
+    "tags": [
+      "India Server",
+      "Level 66",
+      "Prime 5",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 6Y3EDQ) at Level 66 with 92 bundles and 174 tops."
+  },
+  {
+    "id": "6pqyyl",
+    "uid": "6182477083",
+    "level": 62,
+    "primeLevel": 4,
+    "priceInr": 1399,
+    "bundles": 88,
+    "tops": 162,
+    "maxEvo": 5,
+    "likes": 8242,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/6pqyyl.webp",
+    "highlights": [
+      "5 Evo guns",
+      "162 tops",
+      "88 bundles"
+    ],
+    "tags": [
+      "India Server",
+      "Level 62",
+      "Prime 4",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 6PQYYL) at Level 62 with 88 bundles and 162 tops."
+  },
+  {
+    "id": "2vax79",
+    "uid": "1938192130",
+    "level": 82,
+    "primeLevel": 5,
+    "priceInr": 3599,
+    "bundles": 85,
+    "tops": 190,
+    "maxEvo": 7,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/2vax79.webp",
+    "highlights": [
+      "7 max Evo",
+      "190 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 82",
+      "Prime 5",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 2VAX79) at Level 82 with 85 bundles and 190 tops."
+  },
+  {
+    "id": "3b4ea8",
+    "uid": "2012011343",
+    "level": 65,
+    "primeLevel": 6,
+    "priceInr": 4199,
+    "bundles": 98,
+    "tops": 209,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/3b4ea8.webp",
+    "highlights": [
+      "98 bundles",
+      "209 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 65",
+      "Prime 6",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 3B4EA8) at Level 65 with 98 bundles and 209 tops."
+  },
+  {
+    "id": "4rv4kb",
+    "uid": "2085830556",
+    "level": 72,
+    "primeLevel": 7,
+    "priceInr": 4699,
+    "bundles": 111,
+    "tops": 228,
+    "maxEvo": 4,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/4rv4kb.webp",
+    "highlights": [
+      "4 max Evo",
+      "228 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 72",
+      "Prime 7",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 4RV4KB) at Level 72 with 111 bundles and 228 tops."
+  },
+  {
+    "id": "5cffe2",
+    "uid": "2159649769",
+    "level": 79,
+    "primeLevel": 8,
+    "priceInr": 999,
+    "bundles": 124,
+    "tops": 247,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/5cffe2.webp",
+    "highlights": [
+      "124 bundles",
+      "247 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 79",
+      "Prime 8",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 5CFFE2) at Level 79 with 124 bundles and 247 tops."
+  },
+  {
+    "id": "5qpma6",
+    "uid": "2233468982",
+    "level": 62,
+    "primeLevel": 2,
+    "priceInr": 1099,
+    "bundles": 137,
+    "tops": 266,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/5qpma6.webp",
+    "highlights": [
+      "137 bundles",
+      "266 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 62",
+      "Prime 2",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 5QPMA6) at Level 62 with 137 bundles and 266 tops."
+  },
+  {
+    "id": "5u469n",
+    "uid": "2307288195",
+    "level": 69,
+    "primeLevel": 3,
+    "priceInr": 1299,
+    "bundles": 150,
+    "tops": 285,
+    "maxEvo": 7,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/5u469n.webp",
+    "highlights": [
+      "7 max Evo",
+      "285 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 69",
+      "Prime 3",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 5U469N) at Level 69 with 150 bundles and 285 tops."
+  },
+  {
+    "id": "652rpz",
+    "uid": "2381107408",
+    "level": 76,
+    "primeLevel": 4,
+    "priceInr": 1499,
+    "bundles": 163,
+    "tops": 304,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/652rpz.webp",
+    "highlights": [
+      "163 bundles",
+      "304 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 76",
+      "Prime 4",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 652RPZ) at Level 76 with 163 bundles and 304 tops."
+  },
+  {
+    "id": "67w9j3",
+    "uid": "2454926621",
+    "level": 83,
+    "primeLevel": 5,
+    "priceInr": 1699,
+    "bundles": 176,
+    "tops": 323,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/67w9j3.webp",
+    "highlights": [
+      "176 bundles",
+      "323 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 83",
+      "Prime 5",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 67W9J3) at Level 83 with 176 bundles and 323 tops."
+  },
+  {
+    "id": "68da1f",
+    "uid": "2528745834",
+    "level": 66,
+    "primeLevel": 6,
+    "priceInr": 1899,
+    "bundles": 189,
+    "tops": 342,
+    "maxEvo": 4,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/68da1f.webp",
+    "highlights": [
+      "4 max Evo",
+      "342 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 66",
+      "Prime 6",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 68DA1F) at Level 66 with 189 bundles and 342 tops."
+  },
+  {
+    "id": "6bbf95",
+    "uid": "2602565047",
+    "level": 73,
+    "primeLevel": 7,
+    "priceInr": 2099,
+    "bundles": 82,
+    "tops": 181,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/6bbf95.webp",
+    "highlights": [
+      "82 bundles",
+      "181 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 73",
+      "Prime 7",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 6BBF95) at Level 73 with 82 bundles and 181 tops."
+  },
+  {
+    "id": "6g77ab",
+    "uid": "2676384260",
+    "level": 80,
+    "primeLevel": 8,
+    "priceInr": 2499,
+    "bundles": 95,
+    "tops": 200,
+    "maxEvo": 7,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/6g77ab.webp",
+    "highlights": [
+      "7 max Evo",
+      "200 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 80",
+      "Prime 8",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 6G77AB) at Level 80 with 95 bundles and 200 tops."
+  },
+  {
+    "id": "772e7d",
+    "uid": "2750203473",
+    "level": 63,
+    "primeLevel": 2,
+    "priceInr": 2799,
+    "bundles": 108,
+    "tops": 219,
+    "maxEvo": 4,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/772e7d.webp",
+    "highlights": [
+      "4 max Evo",
+      "219 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 63",
+      "Prime 2",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 772E7D) at Level 63 with 108 bundles and 219 tops."
+  },
+  {
+    "id": "7df9bb",
+    "uid": "2824022686",
+    "level": 70,
+    "primeLevel": 3,
+    "priceInr": 3299,
+    "bundles": 121,
+    "tops": 238,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/7df9bb.webp",
+    "highlights": [
+      "121 bundles",
+      "238 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 70",
+      "Prime 3",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 7DF9BB) at Level 70 with 121 bundles and 238 tops."
+  },
+  {
+    "id": "7uct59",
+    "uid": "2897841899",
+    "level": 77,
+    "primeLevel": 4,
+    "priceInr": 3599,
+    "bundles": 134,
+    "tops": 257,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/7uct59.webp",
+    "highlights": [
+      "134 bundles",
+      "257 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 77",
+      "Prime 4",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 7UCT59) at Level 77 with 134 bundles and 257 tops."
+  },
+  {
+    "id": "8k6qa2",
+    "uid": "2971661112",
+    "level": 60,
+    "primeLevel": 5,
+    "priceInr": 4199,
+    "bundles": 147,
+    "tops": 276,
+    "maxEvo": 4,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/8k6qa2.webp",
+    "highlights": [
+      "4 max Evo",
+      "276 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 60",
+      "Prime 5",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 8K6QA2) at Level 60 with 147 bundles and 276 tops."
+  },
+  {
+    "id": "8xyrvc",
+    "uid": "3045480325",
+    "level": 67,
+    "primeLevel": 6,
+    "priceInr": 4699,
+    "bundles": 160,
+    "tops": 295,
+    "maxEvo": 7,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/8xyrvc.webp",
+    "highlights": [
+      "7 max Evo",
+      "295 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 67",
+      "Prime 6",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 8XYRVC) at Level 67 with 160 bundles and 295 tops."
+  },
+  {
+    "id": "9a4uj3",
+    "uid": "3119299538",
+    "level": 74,
+    "primeLevel": 7,
+    "priceInr": 999,
+    "bundles": 173,
+    "tops": 314,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Google / Gmail Bind",
+    "cover": "/assets/store/account-covers/9a4uj3.webp",
+    "highlights": [
+      "173 bundles",
+      "314 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 74",
+      "Prime 7",
+      "Rare Bundles"
+    ],
+    "description": "India server Free Fire account (ID 9A4UJ3) at Level 74 with 173 bundles and 314 tops."
+  },
+  {
+    "id": "9a8v2u",
+    "uid": "3193118751",
+    "level": 81,
+    "primeLevel": 8,
+    "priceInr": 1099,
+    "bundles": 186,
+    "tops": 333,
+    "maxEvo": 4,
+    "featured": false,
+    "inStock": true,
+    "server": "India",
+    "loginType": "Facebook Bind",
+    "cover": "/assets/store/account-covers/9a8v2u.webp",
+    "highlights": [
+      "4 max Evo",
+      "333 tops"
+    ],
+    "tags": [
+      "India Server",
+      "Level 81",
+      "Prime 8",
+      "Evo Guns"
+    ],
+    "description": "India server Free Fire account (ID 9A8V2U) at Level 81 with 186 bundles and 333 tops."
   }
 ]

@@ -1,59 +1,56 @@
-export type CategoryId =
-  | 'diamonds'
-  | 'passes'
-  | 'rare-bundles'
-  | 'emotes'
-  | 'rare-accounts';
-
-export interface DiamondPack {
-  baseDiamonds: number;
-  firstTimeBonus: number;
-  totalDiamonds: number;
-  isPopular: boolean;
-}
-
 export interface ShopItem {
   id: string;
-  categoryId: CategoryId;
   name: string;
-  subtitle: string;
   priceInr: number;
-  originalPriceInr?: number;
-  diamondPack?: DiamondPack;
-  imageUrl?: string;
-  imageGallery?: string[];
-  imageLabels?: string[];
-  thumbnailUrl?: string;
-  deliveryType?: string;
-  rarityLabel: string;
-  region: string;
-  requiresUid: boolean;
-  description: string;
-  highlights: string[];
-  specs: { label: string; value: string }[];
+  description?: string;
 }
 
-export interface CategoryMeta {
-  id: CategoryId;
-  index: string;
-  name: string;
-  shortLabel: string;
-  tagline: string;
-  description: string;
-  deliverySummary?: string;
-  imageUrl?: string;
-  imageAlt: string;
-  visualType: 'image' | 'emotes-art' | 'accounts-art';
-}
-
-export interface PolicyDocument {
+export interface AccountListing {
   id: string;
-  title: string;
-  summary: string;
-  lastUpdated: string;
-  sections: {
-    heading: string;
-    body: string;
-    points?: string[];
-  }[];
+  uid?: string;
+  reference?: string;
+  title?: string;
+  level?: number;
+  primeLevel?: number;
+  priceInr: number;
+  bundles?: number;
+  tops?: number;
+  maxEvo?: number;
+  evoGuns?: number;
+  emotes?: number;
+  likes?: number;
+  featured?: boolean;
+  inStock: boolean;
+  server: string;
+  loginType?: string;
+  cover: string;
+  photos: string[];
+  videoFile?: string;
+  videoUrl?: string;
+  highlights: string[];
+  tags: string[];
+  description?: string;
+  source?: 'inventory' | 'idsell';
+}
+
+export interface IdsellEntry {
+  id: string;
+  uid?: string;
+  reference?: string;
+  level?: number;
+  primeLevel?: number;
+  priceInr: number;
+  bundles?: number;
+  tops?: number;
+  maxEvo?: number;
+  evoGuns?: number;
+  likes?: number;
+  inStock: boolean;
+  cover?: string;
+  photos?: string[];
+  videoFile?: string;
+  videoUrl?: string;
+  highlights?: string[];
+  tags?: string[];
+  description?: string;
 }
