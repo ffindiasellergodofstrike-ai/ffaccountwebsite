@@ -26,6 +26,7 @@ test('the built homepage, product pages and feed contain only account listings',
   assert.doesNotMatch(html, /href="\/(shop|checkout|profile|verify-uid)/);
   const feed = JSON.parse(readFileSync('dist/accounts.json','utf8'));
   assert.deepEqual(feed.map(i => i.id), ids);
+  assert.deepEqual(feed.map(i => i.priceInr), [...additions, ...inventory].map(i => i.priceInr));
   assert.deepEqual(readdirSync('dist/product').sort(), [...ids].sort());
   assert.equal(existsSync('dist/shop'), false);
 });
@@ -71,15 +72,19 @@ test('uploaded clips have unique sources and survive the build byte for byte', {
 });
 
 test('individual listings show inventory and use Prime-based prices', () => {
-  for (const item of [...inventory, ...additions]) {
-    assert.ok(item.priceInr >= 699 && item.priceInr <= 5499, item.id);
+  const listings = [...inventory, ...additions];
+  const prices = listings.map(item => item.priceInr);
+  assert.equal(Math.min(...prices), 2100);
+  assert.equal(Math.max(...prices), 12000);
+  for (const item of listings) {
+    assert.ok(Number.isInteger(item.priceInr), item.id);
     if (!item.level) {
       assert.equal(item.tier, 'Multiple profiles');
       continue;
     }
     assert.match(item.tier, /^Prime [1-8]$/);
-    if (item.tier === 'Prime 8') assert.ok(item.priceInr >= 4499);
-    else assert.ok(item.priceInr < 4499);
+    if (item.tier === 'Prime 8') assert.ok(item.priceInr >= 10000);
+    else assert.ok(item.priceInr < 10000);
     for (const key of ['tops', 'pants', 'bundles']) assert.ok(Number.isInteger(item.stats[key]), item.id + ' ' + key);
   }
 });
@@ -93,6 +98,20 @@ test('every listing includes the purchase form, with video only on a separate pa
     assert.equal(html.includes('Watch Video'), !!item.videoUrl);
     assert.match(html, /Inventory Highlights/);
     assert.match(html, /Buy Now/);
+    assert.match(html, /₹5,000 security deposit/);
+    assert.match(html, /href="\/policy\/refund-policy"/);
+    assert.ok(html.includes('<b>₹' + item.priceInr.toLocaleString('en-IN') + '</b>'), item.id);
     for (const field of ['name','email','mobile','address','city','pin']) assert.ok(html.includes('name="' + field + '"'));
+  }
+});
+
+test('escrow deposit and refund deadline are disclosed before purchase', {skip: !existsSync('dist/index.html')}, () => {
+  const home = readFileSync('dist/index.html', 'utf8');
+  assert.match(home, /₹5,000 security deposit/);
+  for (const path of ['policy/terms-conditions', 'policy/refund-policy', 'faq']) {
+    const html = readFileSync('dist/' + path + '/index.html', 'utf8');
+    assert.match(html, /₹5,000 security deposit is due after you log in/);
+    assert.match(html, /automatically refund the full deposit/);
+    assert.match(html, /24 hours after the sale becomes final/);
   }
 });

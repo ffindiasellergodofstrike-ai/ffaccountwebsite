@@ -2,6 +2,7 @@ import { ArrowLeft, CirclePlay, ExternalLink, ShieldAlert } from 'lucide-react';
 import { AccountPhotoGallery } from './AccountPhotoGallery';
 import { price, SaveButton, Tier } from './HomeView';
 import type { Account } from '../data/accountItems';
+import { DEPOSIT_TERMS } from '../data/policies';
 import { BuyForm } from './BuyForm';
 
 interface Props { item: Account; saved: boolean; toggle: (id: string) => void }
@@ -32,8 +33,9 @@ export function ProductDetailView({item, saved, toggle}: Props) {
           {item.specs.map(({label,value})=><div key={label} className="pair"><dt>{label}</dt><dd>{value}</dd></div>)}
         </dl>
         <div className="pair"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
+        <p>{DEPOSIT_TERMS} <a className="underline" href="/policy/refund-policy">Escrow and 24-hour refund policy</a></p>
         <BuyForm item={item}/>
-        <p>Send your purchase request on WhatsApp. Confirm the account and price before paying.</p>
+        <p>Confirm the account, price and escrow terms before paying.</p>
         <p className="notice"><ShieldAlert size={18}/>Garena prohibits account trading. You could lose access to the account or face a ban.</p>
       </section>
       <section className="panel inventory">

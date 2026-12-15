@@ -4,6 +4,17 @@ export const STORE_DOMAIN = 'ffaccountwebsite.vercel.app';
 export const STORE_URL = 'https://' + STORE_DOMAIN;
 export const STORE_SUPPORT_EMAIL = 'support@kpindiashop.games';
 
+export const DEPOSIT_TERMS = 'A refundable ₹5,000 security deposit is due after you log in to the account. It is separate from the listed price.';
+export const DEPOSIT_RETURN = 'Under our escrow terms, the provider must automatically refund the full deposit to your original payment method once the sale is final.';
+export const REFUND_WINDOW = 'You can request a refund of the account price within 24 hours after the sale becomes final. After 24 hours, the account price is non-refundable unless required by law.';
+const escrowTerms = {
+  heading: 'Escrow and security deposit',
+  body: DEPOSIT_TERMS + ' ' + DEPOSIT_RETURN,
+};
+const refundTerms = {
+  heading: 'Account price refunds',
+  body: REFUND_WINDOW + ' This deadline does not apply to the return of your deposit.',
+};
 const lastUpdated = 'December 2026';
 export const POLICY_DOCUMENTS: PolicyDocument[] = [
   {
@@ -26,19 +37,24 @@ export const POLICY_DOCUMENTS: PolicyDocument[] = [
   },
   {
     id: 'terms-conditions', title: 'Terms & conditions', lastUpdated,
-    summary: 'Review the risks and listing details before contacting the seller.',
+    summary: 'We require escrow for account sales. Review the deposit, refund deadline and account risks before paying.',
     sections: [
       {heading:'Account restrictions', body:'Garena prohibits trading accounts. An account may be banned or recovered by another person. This marketplace cannot guarantee continued access or override game rules.'},
       {heading:'Listings', body:'Screenshots and descriptions reflect the information provided for the listing. Confirm the current account ID, inventory, price and availability with the seller. A stock lot may include multiple accounts.'},
+      escrowTerms,
+      refundTerms,
       {heading:'Enquiries', body:'A WhatsApp or email enquiry does not create an order or take payment. Confirm any terms in writing. Do not impersonate another person or share private login information.'},
       {heading:'Consumer rights', body:'These terms do not limit rights that apply under consumer protection law.'}
     ],
   },
   {
     id: 'refund-policy', title: 'Refunds', lastUpdated,
-    summary: 'The account catalog does not collect payments.',
+    summary: 'We require escrow for account sales. The ₹5,000 security deposit is separate from the account price.',
     sections: [
-      {heading:'Cancellation', body:'To withdraw a purchase request, contact the seller on WhatsApp or by email. Check the seller’s cancellation and refund terms before making any payment.'},
+      escrowTerms,
+      {heading:'Before paying', body:'This website opens WhatsApp for enquiries and does not process payments. Verify the escrow provider independently and confirm the deposit return terms and the time the sale becomes final in writing. Never share a PIN or OTP to receive a refund.'},
+      refundTerms,
+      {heading:'Cancellations and refund requests', body:'To cancel an enquiry, request a refund or report a missing deposit return, contact the seller on WhatsApp or email '+STORE_SUPPORT_EMAIL+' with the listing ID and transaction date.'},
       {heading:'Payment disputes', body:'For missing delivery, duplicate payments or a listing mismatch, email '+STORE_SUPPORT_EMAIL+' with the listing ID, date, amount and a redacted receipt. Contact your payment provider promptly about unauthorized charges. Applicable consumer protections still apply.'}
     ],
   },

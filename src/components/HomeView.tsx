@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react';
 import { ArrowRight, ArrowUpDown, CirclePlay, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Boxes } from 'lucide-react';
+import { DEPOSIT_TERMS } from '../data/policies';
 import { ACCOUNT_ITEMS, type Account } from '../data/accountItems';
 
 type Props = { saved: string[]; savedOnly: boolean; toggle: (id: string) => void; search: string };
@@ -123,6 +124,10 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
         </form>
       </dialog>
       {count > 0 && <button className="applied" onClick={()=>update(clear)}>{[tier, max && 'Up to '+price(+max), level && 'Level '+level+'+'].filter(Boolean).join(' · ')} <X size={15}/></button>}
+      <p className="mb-4 text-sm text-muted">
+        {DEPOSIT_TERMS}{' '}
+        <a className="text-accent underline" href="/policy/refund-policy">Escrow and refund terms</a>
+      </p>
       <div className="listings">
         {items.map((item,i) => <Card key={item.id} item={item} active={saved.includes(item.id)} toggle={toggle} eager={i<4}/>)}
       </div>
