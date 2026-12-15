@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import { ArrowRight, MessageCircle, ShoppingBag, X } from 'lucide-react';
 import type { Account } from '../data/accountItems';
-import { DEPOSIT_TERMS } from '../data/policies';
 import { price } from './HomeView';
 
 export function BuyForm({item}: {item: Account}) {
@@ -23,7 +22,7 @@ export function BuyForm({item}: {item: Account}) {
           '', 'Here are my details.',
           'Name: ' + get('name'), 'Email: ' + get('email'), 'Mobile: ' + get('mobile'),
           'Address: ' + get('address'), 'City / locality: ' + get('city'),
-          'PIN code: ' + get('pin'), '', 'Please confirm the payment gateway, deposit return and refund terms in writing.',
+          'PIN code: ' + get('pin'), '', 'I am ready for payment.',
         ].join('\n');
         const url = new URL('https://wa.me/919793970031');
         url.searchParams.set('text', text);
@@ -34,7 +33,6 @@ export function BuyForm({item}: {item: Account}) {
           <button type="button" aria-label="Close form" onClick={() => dialog.current?.close()}><X/></button>
         </div>
         <div className="pair summary"><span>{ref}</span><b>{price(item.priceInr)}</b></div>
-        <p>{DEPOSIT_TERMS} <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener noreferrer">Escrow and 24-hour refund policy (opens in a new tab)</a></p>
         <label>Full name<input name="name" autoComplete="name" required maxLength={80} pattern=".*\S.*"/></label>
         <div className="contacts contact-fields">
           <label>Email address<input name="email" type="email" autoComplete="email" maxLength={120} required/></label>

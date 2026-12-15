@@ -98,20 +98,21 @@ test('every listing includes the purchase form, with video only on a separate pa
     assert.equal(html.includes('Watch Video'), !!item.videoUrl);
     assert.match(html, /Inventory Highlights/);
     assert.match(html, /Buy Now/);
-    assert.match(html, /₹5,000 security deposit is due only after you receive the account ID and password/);
-    assert.match(html, /href="\/policy\/refund-policy"/);
+    assert.doesNotMatch(html, /security deposit|escrow|payment gateway|24-hour refund/i);
     assert.ok(html.includes('<b>₹' + item.priceInr.toLocaleString('en-IN') + '</b>'), item.id);
     for (const field of ['name','email','mobile','address','city','pin']) assert.ok(html.includes('name="' + field + '"'));
   }
 });
 
-test('escrow deposit and refund deadline are disclosed before purchase', {skip: !existsSync('dist/index.html')}, () => {
-  const home = readFileSync('dist/index.html', 'utf8');
-  assert.match(home, /₹5,000 security deposit/);
+test('escrow and deposit details appear only in store policies', {skip: !existsSync('dist/index.html')}, () => {
+  for (const path of ['index.html', 'faq/index.html']) {
+    const html = readFileSync('dist/' + path, 'utf8');
+    assert.doesNotMatch(html, /security deposit|escrow|payment gateway|24-hour refund/i);
+  }
   const refunds = readFileSync('dist/policy/refund-policy/index.html', 'utf8');
   assert.match(refunds, /Cashfree Payments, Razorpay or Pine Labs/);
-  for (const path of ['policy/terms-conditions', 'policy/refund-policy', 'faq']) {
-    const html = readFileSync('dist/' + path + '/index.html', 'utf8');
+  for (const path of ['terms-conditions', 'refund-policy']) {
+    const html = readFileSync('dist/policy/' + path + '/index.html', 'utf8');
     assert.match(html, /We manage escrow ourselves at no charge/);
     assert.match(html, /₹5,000 security deposit is due only after you receive the account ID and password/);
     assert.match(html, /automatically initiate a full refund of the deposit through the payment gateway/);

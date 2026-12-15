@@ -4,9 +4,9 @@ export const STORE_DOMAIN = 'ffaccountwebsite.vercel.app';
 export const STORE_URL = 'https://' + STORE_DOMAIN;
 export const STORE_SUPPORT_EMAIL = 'support@kpindiashop.games';
 
-export const DEPOSIT_TERMS = 'We manage escrow ourselves at no charge. A refundable ₹5,000 security deposit is due only after you receive the account ID and password. It is separate from the listed price.';
-export const DEPOSIT_RETURN = 'Once the sale is final, we automatically initiate a full refund of the deposit through the payment gateway. The money goes back to your original payment method. Processing time depends on the gateway and your bank.';
-export const REFUND_WINDOW = 'You can request a refund of the account price within 24 hours after the sale becomes final. After 24 hours, the account price is non-refundable unless required by law.';
+const DEPOSIT_TERMS = 'We manage escrow ourselves at no charge. A refundable ₹5,000 security deposit is due only after you receive the account ID and password. It is separate from the listed price.';
+const DEPOSIT_RETURN = 'Once the sale is final, we automatically initiate a full refund of the deposit through the payment gateway. The money goes back to your original payment method. Processing time depends on the gateway and your bank.';
+const REFUND_WINDOW = 'You can request a refund of the account price within 24 hours after the sale becomes final. After 24 hours, the account price is non-refundable unless required by law.';
 const escrowTerms = {
   heading: 'Escrow and security deposit',
   body: DEPOSIT_TERMS + ' ' + DEPOSIT_RETURN,
