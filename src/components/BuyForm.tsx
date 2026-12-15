@@ -23,7 +23,7 @@ export function BuyForm({item}: {item: Account}) {
           '', 'Here are my details.',
           'Name: ' + get('name'), 'Email: ' + get('email'), 'Mobile: ' + get('mobile'),
           'Address: ' + get('address'), 'City / locality: ' + get('city'),
-          'PIN code: ' + get('pin'), '', 'Please confirm the escrow provider, deposit return and refund terms in writing.',
+          'PIN code: ' + get('pin'), '', 'Please confirm the payment gateway, deposit return and refund terms in writing.',
         ].join('\n');
         const url = new URL('https://wa.me/919793970031');
         url.searchParams.set('text', text);
