@@ -16,7 +16,7 @@ Edit `src/data/accountInventory.json` and `src/data/accountPhotos.ts`. Use a uni
 
 - **Vercel** uses the repository root, Vite, npm ci, npm run build and dist. See vercel.json for direct page links.
 - **Google AI Studio / Cloud Run** can use the React/Vite source and the included Dockerfile. The Node server listens on 0.0.0.0 using the platform PORT. Browsing requires no Gemini key.
-- Before publishing, check the support mailbox support@kpindiashop.games and the assumed hostname ffaccountwebsite.vercel.app in src/data/policies.ts, index.html and public/robots.txt. Review the seller policies and publisher restrictions.
+- Before publishing, check the support mailbox contactgarenaffmax@gmail.com, the phone number and the assumed hostname ffaccountwebsite.vercel.app in src/data/policies.ts, index.html and public/robots.txt. Review the seller policies and publisher restrictions.
 
 Legacy player and payment service handlers remain separate from browsing. The account pages do not call them. New UID purchases are disabled. Keep any future gateway credentials on the server.
 

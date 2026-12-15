@@ -35,7 +35,7 @@ export function itemId(value: unknown): string | undefined {
 
 export function normalizeProfile(uid: string, data: any): VerifiedPlayer {
   const info = data?.basicInfo;
-  if (info?.region && String(info.region).toUpperCase() !== 'IND') throw new HttpError(404, wrongUidMessage);
+  if (String(info?.region ?? '').toUpperCase() !== 'IND') throw new HttpError(404, wrongUidMessage);
   const nickname = boundedText(info?.nickname, 160);
   if (String(info?.accountId) !== uid || !nickname || info.level == null ||
       !Number.isSafeInteger(Number(info.level)) || Number(info.level) < 1) {

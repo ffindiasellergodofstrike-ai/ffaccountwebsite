@@ -5,10 +5,19 @@ import type { Account } from '../data/accountItems';
 
 interface Props { item: Account; saved: boolean; toggle: (id: string) => void }
 
+function cameFromHome() {
+  try {
+    const referrer = new URL(document.referrer);
+    return referrer.origin === location.origin && referrer.pathname === '/';
+  } catch {
+    return false;
+  }
+}
+
 export function ProductDetailView({item, saved, toggle}: Props) {
   return <main className="store-shell detail">
     <a className="checkout-back" href="/" onClick={e=>{
-      if (!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && document.referrer && new URL(document.referrer).origin === location.origin && new URL(document.referrer).pathname === '/' && history.length > 1) {
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && cameFromHome() && history.length > 1) {
         e.preventDefault();
         history.back();
       }

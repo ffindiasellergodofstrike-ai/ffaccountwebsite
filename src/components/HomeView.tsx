@@ -65,13 +65,15 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
   }
   const query = get('q').trim().toLowerCase();
   const tier = get('tier'), max = get('max'), level = get('level');
-  const count = [tier,max,level].filter(Boolean).length;
+  const maxPrice = max && Number.isFinite(Number(max)) ? Number(max) : null;
+  const minLevel = level && Number.isFinite(Number(level)) ? Number(level) : null;
+  const count = [tier, maxPrice, minLevel].filter(Boolean).length;
   const clear = { tier: '', max: '', level: '' };
   const items = ACCOUNT_ITEMS.filter(item =>
     (!savedOnly || saved.includes(item.id)) &&
     (!tier || item.rarityLabel === tier) &&
-    (!max || item.priceInr <= Number(max)) &&
-    (!level || (item.level ?? 0) >= Number(level) || item.profiles?.some(p => p.level >= Number(level))) &&
+    (maxPrice === null || item.priceInr <= maxPrice) &&
+    (minLevel === null || (item.level ?? 0) >= minLevel || item.profiles?.some(p => p.level >= minLevel)) &&
     (!query || item.profiles?.some(p => p.code?.includes(query)) || [item.id, item.name, item.subtitle, item.rarityLabel, item.description, ...item.highlights, ...item.inventory.map(metric => metric.value + " " + metric.label)].some(
       value => value.toLowerCase().includes(query)
     )));
@@ -124,7 +126,7 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
           <div className="pair"><button type="reset" onClick={()=>{update(clear);filters.current?.close()}}>Clear filters</button><button className="action">Apply filters</button></div>
         </form>
       </dialog>
-      {count > 0 && <button className="applied" onClick={()=>update(clear)}>{[tier, max && 'Up to '+price(+max), level && 'Level '+level+'+'].filter(Boolean).join(' · ')} <X size={15}/></button>}
+      {count > 0 && <button className="applied" onClick={()=>update(clear)}>{[tier, maxPrice !== null && 'Up to '+price(maxPrice), minLevel !== null && 'Level '+minLevel+'+'].filter(Boolean).join(' · ')} <X size={15}/></button>}
       <div className="listings">
         {items.map((item,i) => <Card key={item.id} item={item} active={saved.includes(item.id)} toggle={toggle} eager={i<4}/>)}
       </div>

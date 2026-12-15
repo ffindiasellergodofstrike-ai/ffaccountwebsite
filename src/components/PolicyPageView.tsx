@@ -1,29 +1,27 @@
 import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
-import { STORE_DOMAIN, STORE_SUPPORT_EMAIL } from '../data/policies';
+import {
+  STORE_ADDRESS,
+  STORE_DOMAIN,
+  STORE_GSTIN,
+  STORE_LEGAL_NAME,
+  STORE_SUPPORT_EMAIL,
+  STORE_SUPPORT_PHONE,
+} from '../data/policies';
 import { PolicyDocument } from '../types';
-import { StoreLink } from './StoreLink';
 
 interface PolicyPageViewProps {
   policy: PolicyDocument;
-  onBackHome?: () => void;
 }
 
-export const PolicyPageView: React.FC<PolicyPageViewProps> = ({
-  policy,
-  onBackHome,
-}) => {
+export const PolicyPageView: React.FC<PolicyPageViewProps> = ({ policy }) => {
   return (
     <main id="main-content" className="bg-canvas min-h-[75vh] pb-16">
       <div className="bg-surface border-b border-line">
         <div className="store-shell py-3.5 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-subtle">
-          <StoreLink
-            href="/"
-            onNavigate={onBackHome}
-            className="hover:text-accent transition-colors cursor-pointer"
-          >
+          <a href="/" className="hover:text-accent transition-colors cursor-pointer">
             Home
-          </StoreLink>
+          </a>
           <span aria-hidden="true">/</span>
           <span>Store Policies</span>
           <span aria-hidden="true">/</span>
@@ -78,14 +76,19 @@ export const PolicyPageView: React.FC<PolicyPageViewProps> = ({
             ))}
           </div>
 
-          <footer className="px-6 py-4 sm:px-8 border-t border-line bg-raised flex flex-wrap items-center justify-between gap-3 text-xs text-subtle">
-            <span>Independent Seller · {STORE_DOMAIN} · Not affiliated with Garena</span>
-            <a
-              href={`mailto:${STORE_SUPPORT_EMAIL}`}
-              className="text-accent font-medium hover:underline"
-            >
-              {STORE_SUPPORT_EMAIL}
-            </a>
+          <footer className="px-6 py-4 sm:px-8 border-t border-line bg-raised space-y-2 text-xs text-subtle">
+            <p className="font-medium text-ink">{STORE_LEGAL_NAME}</p>
+            <p>{STORE_ADDRESS}</p>
+            <p>GSTIN {STORE_GSTIN}</p>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <a href={`mailto:${STORE_SUPPORT_EMAIL}`} className="text-accent font-medium hover:underline">
+                {STORE_SUPPORT_EMAIL}
+              </a>
+              <a href={`tel:${STORE_SUPPORT_PHONE.replace(/\s/g, '')}`} className="text-accent font-medium hover:underline">
+                {STORE_SUPPORT_PHONE}
+              </a>
+            </div>
+            <p>Independent Seller · {STORE_DOMAIN} · Not affiliated with Garena</p>
           </footer>
         </article>
       </div>

@@ -5,7 +5,7 @@ const labels:Record<string,string>={createAt:'Account created',lastLoginAt:'Last
 // Only suppress technical identifiers, never numeric stats, dates, or readable names.
 const technicalIdentifier=(k:string)=>/(?:ids?|uids?)$/i.test(k)||/^(?:headPic|avatarFrame|title|gameBagShow|weaponSkinShows|selectedItemSlots|clothes)$/i.test(k);
 const human=(k:string)=>labels[k]||k.replace(/_/g,' ').replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/^./,c=>c.toUpperCase());
-const ranks:Record<number,string>={201:'Bronze I',202:'Bronze II',203:'Bronze III',204:'Silver I',205:'Silver II',206:'Silver III',207:'Gold I',208:'Gold II',209:'Gold III'};
+const ranks:Record<number,string>={201:'Bronze I',202:'Bronze II',203:'Bronze III',204:'Silver I',205:'Silver II',206:'Silver III',207:'Gold I',208:'Gold II',209:'Gold III',210:'Platinum I',211:'Platinum II',212:'Platinum III',213:'Diamond I',214:'Diamond II',215:'Diamond III',216:'Heroic',217:'Master',218:'Grandmaster'};
 const rankKeys=new Set(['rank','maxRank','csRank','csMaxRank','periodicRank','hippoRank','hippoMaxRank']);
 const dates=new Set(['createAt','lastLoginAt','returnAt','createTime','endTime','expireTime','veteranExpireTime']);
 const hidden=/(?:token|secret|password|credential|authorization|cookie|external|device|openid|session|blacklist|ipaddress|email|phone|accountprefers|abtest|signatureban)/i;

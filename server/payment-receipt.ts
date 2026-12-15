@@ -2,6 +2,7 @@ import type { ReceiptPlayer, ReceiptProduct, VerifiedPlayer } from '../src/payme
 import type { ShopItem } from '../src/types.ts';
 import { itemId } from './player-profile.ts';
 import { sign } from './session.ts';
+import { isPlayerUid } from '../src/utils/playerUid.ts';
 
 export type ReceiptSnapshot = { uid: string; nickname: string; headPic?: string };
 export function receiptSnapshot(player: VerifiedPlayer): ReceiptSnapshot {
@@ -9,7 +10,7 @@ export function receiptSnapshot(player: VerifiedPlayer): ReceiptSnapshot {
   return {uid:player.uid,nickname:player.nickname,...(headPic?{headPic}:{})};
 }
 export function receiptPlayer(uid: unknown, snapshot?: ReceiptSnapshot, current?: VerifiedPlayer): ReceiptPlayer | undefined {
-  if(typeof uid!=='string'||!/^\d{6,15}$/.test(uid))return undefined;
+  if(typeof uid!=='string'||!isPlayerUid(uid))return undefined;
   const matching=snapshot?.uid===uid?snapshot:current?.uid===uid?current:undefined;
   const id=itemId(matching?.headPic);
   const avatarUrl=id?'/api/player-image?id='+encodeURIComponent(id)+'&receipt='+encodeURIComponent(sign('receipt-avatar',{id},600)):undefined;

@@ -2,7 +2,11 @@ import type { PolicyDocument } from '../types';
 
 export const STORE_DOMAIN = 'ffaccountwebsite.vercel.app';
 export const STORE_URL = 'https://' + STORE_DOMAIN;
-export const STORE_SUPPORT_EMAIL = 'support@kpindiashop.games';
+export const STORE_LEGAL_NAME = 'Free Fire Account Selling Department';
+export const STORE_ADDRESS = 'Annaswamy Mudaliar Rd, Hermit Colony, Sivanchetti Gardens, Bengaluru, Karnataka 560042, India';
+export const STORE_GSTIN = '22AEAGYR2486E1ZD';
+export const STORE_SUPPORT_EMAIL = 'contactgarenaffmax@gmail.com';
+export const STORE_SUPPORT_PHONE = '+91 97939 70031';
 
 const DEPOSIT_TERMS = 'We manage escrow ourselves at no charge. A refundable ₹5,000 security deposit is due only after you receive the account ID and password. It is separate from the listed price.';
 const DEPOSIT_RETURN = 'Once the sale is final, we automatically initiate a full refund of the deposit through the payment gateway. The money goes back to your original payment method. Processing time depends on the gateway and your bank.';
@@ -70,8 +74,9 @@ export const POLICY_DOCUMENTS: PolicyDocument[] = [
   },
   {
     id: 'contact-support', title: 'Support', lastUpdated,
-    summary: 'Email '+STORE_SUPPORT_EMAIL+' for listing questions, complaints or privacy requests.',
+    summary: 'Email '+STORE_SUPPORT_EMAIL+' or call '+STORE_SUPPORT_PHONE+' for listing questions, complaints or privacy requests.',
     sections: [
+      {heading:'Seller details', body:STORE_LEGAL_NAME+', '+STORE_ADDRESS+'. GSTIN '+STORE_GSTIN+'. Email '+STORE_SUPPORT_EMAIL+'. Phone and WhatsApp '+STORE_SUPPORT_PHONE+'.'},
       {heading:'Account enquiries', body:'Open a listing and choose Buy Now to enter your details and open WhatsApp. Review the message and tap Send to contact the seller. You can also send the account ID or page link directly to the address below.'},
       {heading:'Protect your information', body:'Never send passwords, one-time codes, payment PINs or full card numbers. Remove private details from any screenshots you send.'}
     ],

@@ -6,7 +6,7 @@ import { ProductDetailView } from './components/ProductDetailView';
 import { PolicyPageView } from './components/PolicyPageView';
 import { FaqPage } from './components/FaqPage';
 import { ACCOUNT_ITEMS } from './data/accountItems';
-import { POLICY_DOCUMENTS, STORE_SUPPORT_EMAIL } from './data/policies';
+import { POLICY_DOCUMENTS, STORE_ADDRESS, STORE_GSTIN, STORE_LEGAL_NAME, STORE_SUPPORT_EMAIL, STORE_SUPPORT_PHONE } from './data/policies';
 import { FAQ_PATH } from './data/faq';
 import { syncRouteSeo } from './utils/seo';
 
@@ -79,6 +79,7 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
             {POLICY_DOCUMENTS.map(p => <a key={p.id} href={'/policy/' + p.id}>{p.title}</a>)}
             <a href={'mailto:' + STORE_SUPPORT_EMAIL}>{STORE_SUPPORT_EMAIL}</a>
           </div>
+          <p>{STORE_LEGAL_NAME} · {STORE_ADDRESS} · GSTIN {STORE_GSTIN} · <a href={'tel:' + STORE_SUPPORT_PHONE.replace(/\s/g, '')}>{STORE_SUPPORT_PHONE}</a></p>
           <p>© {new Date().getFullYear()} Free Fire Account Market · Independent marketplace, unaffiliated with Garena. Account trading violates Garena’s rules and may lead to a ban.</p>
         </div>
       </footer>

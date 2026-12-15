@@ -1,14 +1,13 @@
 import { ArrowLeft, ChevronDown } from 'lucide-react';
 import { FAQ_DESCRIPTION, FAQ_GROUPS, FAQ_TITLE } from '../data/faq';
-import { STORE_SUPPORT_EMAIL } from '../data/policies';
-import { StoreLink } from './StoreLink';
+import { STORE_SUPPORT_EMAIL, STORE_SUPPORT_PHONE } from '../data/policies';
 
-export function FaqPage({ onNavigate }: { onNavigate?: (path: string) => void }) {
+export function FaqPage() {
   return (
     <main id="main-content" className="store-shell faq-page">
-      <StoreLink href="/" onNavigate={onNavigate && (() => onNavigate('/'))} className="checkout-back">
+      <a href="/" className="checkout-back">
         <ArrowLeft size={17} aria-hidden="true" /> Home
-      </StoreLink>
+      </a>
 
       <header className="faq-heading">
         <h1>{FAQ_TITLE}</h1>
@@ -26,7 +25,7 @@ export function FaqPage({ onNavigate }: { onNavigate?: (path: string) => void })
               </summary>
               <div className="faq-answer">
                 <p>{answer}</p>
-                {link && <StoreLink href={link.href} onNavigate={onNavigate && (() => onNavigate(link.href))}>{link.label}</StoreLink>}
+                {link && <a href={link.href}>{link.label}</a>}
               </div>
             </details>
           ))}
@@ -36,6 +35,7 @@ export function FaqPage({ onNavigate }: { onNavigate?: (path: string) => void })
       <section className="faq-contact">
         <h2>Need help with an order?</h2>
         <a href={`mailto:${STORE_SUPPORT_EMAIL}`}>{STORE_SUPPORT_EMAIL}</a>
+        <a href={`tel:${STORE_SUPPORT_PHONE.replace(/\s/g, '')}`}>{STORE_SUPPORT_PHONE}</a>
       </section>
     </main>
   );

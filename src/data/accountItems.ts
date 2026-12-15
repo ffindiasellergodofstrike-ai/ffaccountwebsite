@@ -58,7 +58,7 @@ function account(entry: Listing): Account {
     region: 'India Server',
     deliveryType: 'Seller account handover',
     requiresUid: false,
-    description: entry.description || (entry.level ? entry.highlights.join(' · ') : 'These photos show different accounts. Confirm the specific UID and price with the seller before paying.'),
+    description: entry.description || (entry.level ? entry.highlights.join(' · ') || subtitle : 'These photos show different accounts. Confirm the specific UID and price with the seller before paying.'),
     highlights: entry.highlights,
     stats,
     inventory: metrics,

@@ -41,7 +41,7 @@ export async function jsonBody(req: ApiRequest): Promise<Record<string, unknown>
       if (value === undefined) {
         for await (const chunk of req) {
           raw += chunk.toString();
-          if (raw.length > 8192) throw new HttpError(413, 'Request is too large.');
+          if (Buffer.byteLength(raw) > 8192) throw new HttpError(413, 'Request is too large.');
         }
       }
       value = JSON.parse(raw);
@@ -50,7 +50,7 @@ export async function jsonBody(req: ApiRequest): Promise<Record<string, unknown>
     if (error instanceof HttpError) throw error;
     throw new HttpError(400, 'Invalid JSON request.');
   }
-  if (!value || typeof value !== 'object' || Array.isArray(value) || JSON.stringify(value).length > 8192) {
+  if (!value || typeof value !== 'object' || Array.isArray(value) || Buffer.byteLength(JSON.stringify(value)) > 8192) {
     throw new HttpError(400, 'Invalid request body.');
   }
   return value as Record<string, unknown>;
@@ -60,7 +60,7 @@ export function sameOrigin(req: ApiRequest) {
   const origin = req.headers.origin;
   const host = req.headers.host;
   if (req.headers['sec-fetch-site'] === 'cross-site' ||
-      (origin && origin !== `https://${host}` && !(process.env.NODE_ENV !== 'production' && origin === `http://${host}`))) {
+      (origin && origin !== `https://${host}` && !(process.env.NODE_ENV === 'development' && origin === `http://${host}`))) {
     throw new HttpError(403, 'Open checkout from Free Fire Account Market.');
   }
 }
