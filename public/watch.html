@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Account video | Free Fire Account Market</title>
+  <link rel="icon" href="/favicon.svg">
+  <style>
+    * {box-sizing:border-box}
+    body {background:#0c0e14;color:white;font: 16px system-ui,sans-serif;margin:0;display:grid;min-height:100dvh;place-items:center}
+    main {width:min(96%,1200px)}
+    header {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 4px}
+    a {color:inherit;text-decoration:none;font-size:14px}
+    a:hover {text-decoration:underline}
+    b {color:#ff586d}
+    video {display:block;background:black;border-radius:10px;width:100%;max-height:calc(100dvh - 108px)}
+    p {font-size:14px;color:#c7cbd6}
+  </style>
+</head>
+<body>
+  <main>
+    <header><strong>Free Fire <b>Account Market</b></strong><a href="/">View accounts</a></header>
+    <video controls autoplay muted playsinline aria-label="Account video"></video>
+    <p role="status">Starts muted. Use the player controls for sound or playback.</p>
+  </main>
+  <script>
+    const id = new URLSearchParams(location.search).get('id');
+    const video = document.querySelector('video');
+    const link = document.querySelector('a');
+    function unavailable() {
+      video.hidden = true;
+      video.style.display = 'none';
+      document.querySelector('p').textContent = 'Video unavailable. Return to the listing or try again later.';
+    }
+    if (/^[a-z0-9]{6}$/.test(id || '')) {
+      video.addEventListener('error', unavailable);
+      video.src = '/assets/store/account-videos/' + id + '.mp4';
+      link.href = '/product/free-fire-' + id;
+      link.textContent = 'View account ↗';
+    } else unavailable();
+  </script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { renderToStaticMarkup } from 'react-dom/server';
+import { renderToStaticMarkup, renderToString } from 'react-dom/server';
 import App from '../src/App';
 import { ACCOUNT_ITEMS } from '../src/data/accountItems';
 import { FAQ_PATH } from '../src/data/faq';
@@ -24,7 +24,7 @@ function renderPage(template: string, { pathname, seo }: Page) {
         dangerouslySetInnerHTML={{ __html: serializeRouteSchema(seo.schema) }} />}
     </>,
   );
-  const body = renderToStaticMarkup(<App pathname={pathname}/>);
+  const body = renderToString(<App pathname={pathname}/>);
   return template
     .replace(/<!-- route-meta:start -->[\s\S]*?<!-- route-meta:end -->/, () => head)
     .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`);

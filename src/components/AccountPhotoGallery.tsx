@@ -29,20 +29,16 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
 
   useEffect(() => {
     if (total <= 1) return;
-    const offsets = [1, -1, 2, 3, -2];
-    const preloaded: HTMLImageElement[] = [];
-    for (const offset of offsets) {
-      const targetIndex = (index + offset + total) % total;
-      const src = photos[targetIndex];
-      if (!src || failedUrls[src]) continue;
+    const connection = (navigator as Navigator & { connection?: {saveData?: boolean; effectiveType?: string} }).connection;
+    const src = photos[(index + 1) % total];
+    if (!src || failedUrls[src] || connection?.saveData || connection?.effectiveType?.includes('2g')) return;
+    const timer = window.setTimeout(() => {
       const img = new Image();
+      img.fetchPriority = 'low';
       img.referrerPolicy = 'no-referrer';
       img.src = src;
-      preloaded.push(img);
-    }
-    return () => {
-      preloaded.length = 0;
-    };
+    }, 750);
+    return () => window.clearTimeout(timer);
   }, [index, photos, total, failedUrls]);
 
   return (
@@ -92,7 +88,8 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
             alt={label ?? `${name} — photo ${number}`}
             className="h-full w-full object-contain select-none"
             loading="eager"
-            decoding="sync"
+            decoding="async"
+            fetchPriority="high"
             referrerPolicy="no-referrer"
             onError={() => setFailedUrls((prev) => ({ ...prev, [current]: true }))}
           />

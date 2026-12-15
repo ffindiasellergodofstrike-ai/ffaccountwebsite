@@ -1,9 +1,9 @@
 import { useState, useRef } from 'react';
-import { ArrowRight, ArrowUpDown, CirclePlay, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Star, Badge, Boxes } from 'lucide-react';
+import { ArrowRight, ArrowUpDown, CirclePlay, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Boxes } from 'lucide-react';
 import { ACCOUNT_ITEMS, type Account } from '../data/accountItems';
 
 type Props = { saved: string[]; savedOnly: boolean; toggle: (id: string) => void; search: string };
-const tiers = Array.from(new Set(ACCOUNT_ITEMS.map(i => i.rarityLabel)));
+const tiers = Array.from(new Set(ACCOUNT_ITEMS.map(i => i.rarityLabel))).sort().reverse();
 const prices = Array.from(new Set(ACCOUNT_ITEMS.map(i => i.priceInr))).sort((a,b) => a-b);
 export const price = (n: number) => '₹' + n.toLocaleString('en-IN');
 
@@ -15,19 +15,20 @@ export function SaveButton({ item, active, toggle }: { item: Account; active: bo
 }
 
 export function Tier({ name }: { name: string }) {
-  const Icon = name === 'Collector' || name.startsWith('Prime ') ? Crown : name === 'Rare' ? Star : name === 'Starter' ? Badge : Boxes;
+  const Icon = name.startsWith('Prime ') ? Crown : Boxes;
   return <span className="tier" data-tier={name}><Icon size={14}/>{name}</span>;
 }
 
 function Card({item, active, toggle, eager}: {item: Account; active: boolean; toggle: Props['toggle']; eager: boolean}) {
-  // Keep card labels readable. The detail page retains the complete inventory.
-  const chips = item.highlights.filter(value => value.length <= 21).slice(0,2);
-  if (chips.length === 2 && chips.join('').length > 22) chips.pop();
-  if (!chips.length && item.highlights.length) chips.push(item.highlights[0]);
+  const { tops, bundles, maxEvo } = item.stats;
+  const chips = item.level ? [
+    maxEvo ? maxEvo + ' max Evo' : bundles + ' bundles',
+    tops + ' tops',
+  ] : ['Multiple profiles'];
   return <article className="listing">
     <a href={'/product/' + item.id} aria-label={'View ' + item.name + ', ' + price(item.priceInr)}>
       <div className="cover">
-        {item.imageGallery.length ? <><img referrerPolicy="no-referrer" width="360" height="203" loading={eager ? 'eager' : 'lazy'} alt={item.name} src={item.thumbnailUrl || item.imageUrl}/>
+        {item.imageGallery.length ? <><img referrerPolicy="no-referrer" width="360" height="203" decoding="async" loading={eager ? 'eager' : 'lazy'} alt={item.name} src={item.thumbnailUrl || item.imageUrl}/>
         <span><Images size={14}/>{item.imageGallery.length}</span></> :
           <div className="grid h-full place-content-center justify-items-center gap-2 font-bold text-white"><CirclePlay size={40}/>Account video</div>}
       </div>
@@ -36,12 +37,9 @@ function Card({item, active, toggle, eager}: {item: Account; active: boolean; to
           <h3>{item.level ? 'Level ' + item.level : 'Stock lot'}</h3>
           {item.level && <Tier name={item.rarityLabel}/>}
         </div>
-        <p className="uid">{item.code ? 'UID ' + item.code : item.level ? 'Ref ' + item.id.replace('free-fire-', '').toUpperCase() : 'Multiple accounts'}</p>
+        <p className="uid">{item.code ? 'UID ' + item.code : item.level ? 'Ref ' + item.reference.toUpperCase() : 'Multiple accounts'}</p>
         <div className="traits">
-          {item.highlights.length ? <>
-            {chips.map((trait,i) => <span key={i}>{trait}</span>)}
-            {item.highlights.length > chips.length && <strong>+{item.highlights.length-chips.length}</strong>}
-          </> : <span>View inventory photos</span>}
+          {chips.map(trait => <span key={trait}>{trait}</span>)}
         </div>
         <div className="pair listing-bottom">
           <b>{price(item.priceInr)}</b>
@@ -72,7 +70,7 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
     (!tier || item.rarityLabel === tier) &&
     (!max || item.priceInr <= Number(max)) &&
     (!level || (item.level ?? 0) >= Number(level)) &&
-    (!query || [item.id, item.name, item.subtitle, item.rarityLabel, item.description, ...item.highlights].some(
+    (!query || [item.id, item.name, item.subtitle, item.rarityLabel, item.description, ...item.highlights, ...item.inventory.map(metric => metric.value + " " + metric.label)].some(
       value => value.toLowerCase().includes(query)
     )));
   switch (get('sort')) {
@@ -120,7 +118,7 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
           <div className="pair"><h2 id="filter-title">Filter accounts</h2><button aria-label="Close filters" type="button" onClick={()=>filters.current?.close()}><X/></button></div>
           <label>Maximum price<select name="max" defaultValue={max}><option value="">Any price</option>{prices.map(p => <option key={p} value={p}>{price(p)}</option>)}</select></label>
           <label>Minimum level<select name="level" defaultValue={level}><option value="">Any level</option>{[50,60,70,75,80,85].map(l => <option key={l} value={l}>{l}+</option>)}</select></label>
-          <label>Account tier<select name="tier" defaultValue={tier}><option value="">All tiers</option>{tiers.map(t => <option key={t}>{t}</option>)}</select></label>
+          <label>Prime level<select name="tier" defaultValue={tier}><option value="">All profiles</option>{tiers.map(t => <option key={t}>{t}</option>)}</select></label>
           <div className="pair"><button type="reset" onClick={()=>{update(clear);filters.current?.close()}}>Clear filters</button><button className="action">Apply filters</button></div>
         </form>
       </dialog>

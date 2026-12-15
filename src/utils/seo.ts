@@ -57,6 +57,7 @@ export function getRouteSeo({ pathname, product, policy }: RouteOptions) {
         name: product.name,
         description: product.description,
         sku: product.id,
+        offers: { '@type': 'Offer', priceCurrency: 'INR', price: product.priceInr, url: canonicalUrl },
         ...(art ? { image: imageUrl } : {}),
       };
     }

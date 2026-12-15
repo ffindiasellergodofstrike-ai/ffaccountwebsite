@@ -3,224 +3,323 @@
     "id": "n4gbxw",
     "code": "411833421",
     "level": 76,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 3899,
+    "tier": "Prime 7",
     "highlights": [
       "Golden shaded",
       "White braid",
       "Arctic blue",
-      "1 maxed Evo weapon",
-      "2 partially upgraded Evo weapons",
-      "Prime 7, close to prime 8",
-      "About 600 vault items",
       "Samurai bundle",
       "Tropical parrot M1887"
-    ]
+    ],
+    "stats": {
+      "likes": 26503,
+      "diamonds": 2,
+      "primePoints": 121217,
+      "bundles": 256,
+      "tops": 546,
+      "pants": 341,
+      "weaponSkins": 567,
+      "artifacts": 10,
+      "maxEvo": 1,
+      "emotes": 85
+    }
   },
   {
     "id": "akd48n",
     "code": "1403533641",
     "level": 70,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 4999,
+    "tier": "Prime 8",
     "highlights": [
       "White shadow",
-      "2 maxed Evo weapons",
-      "Tropical parrot m1187",
+      "Tropical Parrot M1887",
       "Rare AWM skin",
       "White braid",
-      "2 criminal",
+      "2 Criminal bundles",
       "Arctic blue",
       "Yellow poker",
-      "Booyah and cobra Evo bundle",
+      "Booyah & Cobra Evo bundles",
       "Break dancer bundle",
       "Bunny bundle",
       "Samurai bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 13929,
+      "diamonds": 11,
+      "primePoints": 204887,
+      "bundles": 253,
+      "tops": 502,
+      "pants": 327,
+      "weaponSkins": 403,
+      "artifacts": 5,
+      "maxEvo": 2,
+      "emotes": 79
+    }
   },
   {
     "id": "a9qt22",
     "code": "1911039304",
     "level": 74,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 1199,
+    "tier": "Prime 2",
     "highlights": [
       "Season 2",
       "Rai hair",
       "Black braid",
       "Navy shaded",
       "Bamboo AWM",
-      "Prime 6 near",
-      "Almost prime 7",
-      "About 500 vault items",
       "Rare mask",
       "Red criminal",
       "8 entry emotes",
       "Asian SCAR"
-    ]
+    ],
+    "stats": {
+      "likes": 32846,
+      "diamonds": 0,
+      "primePoints": 115578,
+      "bundles": 215,
+      "tops": 457,
+      "pants": 305,
+      "weaponSkins": 604,
+      "artifacts": 13,
+      "maxEvo": 0,
+      "emotes": 87
+    }
   },
   {
     "id": "q5gjcj",
     "code": "630179140",
     "level": 80,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 3999,
+    "tier": "Prime 7",
     "highlights": [
-      "2 maxed Evo weapons",
-      "Prime 7, close to prime 8",
-      "About 700 vault items",
       "Navy shaded",
-      "2 criminal",
-      "102 emotes",
-      "Angelic pant"
-    ]
+      "2 Criminal bundles",
+      "Angelic pants"
+    ],
+    "stats": {
+      "likes": 31751,
+      "diamonds": 17,
+      "primePoints": 132731,
+      "bundles": 317,
+      "tops": 656,
+      "pants": 424,
+      "emotes": 102,
+      "weaponSkins": 635,
+      "artifacts": 7,
+      "maxEvo": 2
+    }
   },
   {
     "id": "652rpz",
     "code": "3518585912",
     "level": 73,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5099,
+    "tier": "Prime 8",
     "highlights": [
-      "4 maxed Evo weapons",
       "Top bloodmoon",
       "Rai hair",
-      "280,000 invest",
-      "1372 weekly + monthly available",
-      "About 500 vault items",
-      "All Evo and naruto chapter 1",
-      "Blue lock available",
-      "2 arctic bundle",
+      "Evo collection & Naruto Chapter 1",
+      "Blue Lock",
+      "2 Arctic bundles",
       "White angelic",
-      "4 criminal",
-      "130 emotes",
+      "4 Criminal bundles",
       "13 entry emotes",
-      "4 lookk changer female character outfit collection"
-    ]
+      "4 transforming outfits"
+    ],
+    "stats": {
+      "likes": 20902,
+      "diamonds": 13,
+      "primePoints": 279489,
+      "bundles": 285,
+      "tops": 462,
+      "pants": 340,
+      "emotes": 129,
+      "weaponSkins": 618,
+      "artifacts": 18,
+      "maxEvo": 4
+    }
   },
   {
     "id": "q3cfw3",
     "code": "1555091331",
     "level": 81,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 5199,
+    "tier": "Prime 8",
     "highlights": [
       "Arctic blue",
       "Rai hair",
       "Night suit",
       "Saitama bundle",
-      "3 maxed Evo weapons",
-      "1 partially upgraded Evo weapon",
       "Bunny bundle",
       "First edition bundle",
       "Cobra bundle",
-      "2 angelic pant",
-      "About 550 vault items"
-    ]
+      "2 angelic pant"
+    ],
+    "stats": {
+      "likes": 41538,
+      "diamonds": 6,
+      "primePoints": 239721,
+      "bundles": 261,
+      "tops": 529,
+      "pants": 368,
+      "weaponSkins": 590,
+      "artifacts": 11,
+      "maxEvo": 3,
+      "emotes": 92
+    }
   },
   {
     "id": "w2dfgm",
     "code": "640819832",
     "level": 68,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 2799,
+    "tier": "Prime 6",
     "highlights": [
       "Devil emote",
       "Almost 8 years old",
       "Titan SCAR",
-      "113,000 weekly monthly",
-      "Prime 6, close to prime 7",
       "Halloween hair",
       "Samurai bundle",
       "Bunny bundle",
       "Golden shaded"
-    ]
+    ],
+    "stats": {
+      "likes": 9686,
+      "diamonds": 68,
+      "primePoints": 68762,
+      "bundles": 166,
+      "tops": 428,
+      "pants": 263,
+      "weaponSkins": 373,
+      "artifacts": 5,
+      "maxEvo": 0,
+      "emotes": 64
+    }
   },
   {
     "id": "rvwrem",
     "code": "4179164042",
     "level": 65,
-    "priceInr": 1099,
-    "tier": "Rare",
+    "priceInr": 3699,
+    "tier": "Prime 7",
     "highlights": [
-      "2 maxed Evo weapons",
-      "Prime 7, close to prime 8",
-      "508 monhly",
-      "Bunny bundle Rai hair",
+      "Bunny bundle",
       "Samurai bundle",
       "Blue lock",
-      "All joker bundle",
+      "Joker bundles",
       "Dino bundle",
       "Bamboo AWM",
-      "Bloodmoon"
-    ]
+      "Bloodmoon",
+      "Rai hair"
+    ],
+    "stats": {
+      "likes": 6974,
+      "diamonds": 215,
+      "primePoints": 131957,
+      "bundles": 102,
+      "tops": 191,
+      "pants": 142,
+      "weaponSkins": 331,
+      "artifacts": 10,
+      "maxEvo": 2,
+      "emotes": 48
+    }
   },
   {
     "id": "xgu9jk",
     "code": "1008168354",
     "level": 69,
-    "priceInr": 1799,
-    "tier": "Rare",
+    "priceInr": 2799,
+    "tier": "Prime 6",
     "highlights": [
       "Seasons 1–4",
-      "Prime almost 7",
       "Maxed MP5",
       "Partially upgraded MP40",
       "Bunny bundle",
       "Samurai bundle",
-      "Asian scaf",
+      "Asian SCAR",
       "Yellow angelic",
       "Blue shoes",
-      "Girl s5"
-    ]
+      "Season 5 outfit"
+    ],
+    "stats": {
+      "likes": 10554,
+      "diamonds": 35,
+      "primePoints": 114553,
+      "bundles": 114,
+      "tops": 305,
+      "pants": 190,
+      "weaponSkins": 411,
+      "artifacts": 8,
+      "maxEvo": 1,
+      "emotes": 58
+    }
   },
   {
     "id": "sqswz9",
     "code": "8350314654",
     "level": 50,
-    "priceInr": 799,
-    "tier": "Collector",
+    "priceInr": 2599,
+    "tier": "Prime 6",
     "highlights": [
-      "2 maxed Evo weapons",
       "Samurai bundle",
       "Bunny bundle",
-      "Prime 6, close to prime 7",
       "Paradox bundle",
       "Bamboo AWM"
-    ]
+    ],
+    "stats": {
+      "likes": 951,
+      "diamonds": 0,
+      "primePoints": 97264,
+      "bundles": 51,
+      "tops": 80,
+      "pants": 68,
+      "weaponSkins": 140,
+      "artifacts": 13,
+      "maxEvo": 2,
+      "emotes": 40
+    }
   },
   {
     "id": "qerte2",
     "code": "1359988783",
     "level": 70,
-    "priceInr": 799,
-    "tier": "Collector",
+    "priceInr": 1399,
+    "tier": "Prime 3",
     "highlights": [
       "Partially upgraded AK",
-      "Almost 8 years old",
-      "Prime 5",
-      "About 400 vault items"
-    ]
+      "Almost 8 years old"
+    ],
+    "stats": {
+      "likes": 12035,
+      "diamonds": 2,
+      "primePoints": 29272,
+      "bundles": 130,
+      "tops": 333,
+      "pants": 211,
+      "weaponSkins": 396,
+      "artifacts": 3,
+      "maxEvo": 0,
+      "emotes": 61
+    }
   },
   {
     "id": "nazkbg",
-    "code": "903519895…",
+    "code": "903529895",
     "level": 76,
-    "priceInr": 3499,
-    "tier": "Rare",
+    "priceInr": 5399,
+    "tier": "Prime 8",
     "highlights": [
-      "10 maxed Evo weapons",
-      "251 days monthly available",
       "Rai hair",
       "Zerox bundle",
       "Black braid",
-      "375,000 diamonds spent (reported)",
-      "About 850 vault items",
       "Arctic blue",
       "Red hat",
       "Bloodmoon",
       "Heart glasses",
-      "Female character outfit collection",
+      "Female outfits",
       "White braid",
       "Doctor hair",
       "Red pant",
@@ -228,422 +327,627 @@
       "Evo bundle",
       "Tropical parrot M1887",
       "White preorder wall"
-    ]
+    ],
+    "stats": {
+      "likes": 36247,
+      "diamonds": 13,
+      "primePoints": 372544,
+      "bundles": 425,
+      "tops": 812,
+      "pants": 557,
+      "weaponSkins": 707,
+      "artifacts": 12,
+      "maxEvo": 8,
+      "emotes": 118
+    }
   },
   {
     "id": "3qxfxa",
-    "code": "1617623378…",
+    "code": "1617623378",
     "level": 81,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5399,
+    "tier": "Prime 8",
     "highlights": [
       "Season 2",
       "Black bunny",
-      "6 maxed Evo weapons",
-      "2 partially upgraded Evo weapons",
       "Arctic blue",
-      "310,000 diamonds spent (reported)",
-      "About 850 vault items. season 3",
       "Blue lock samurai",
-      "All Evo bundle",
+      "Evo bundles",
       "Hyper maxed book",
       "Skull elite pass",
       "8 years old",
-      "Female character outfit collection"
-    ]
+      "Female outfits"
+    ],
+    "stats": {
+      "likes": 40979,
+      "diamonds": 8,
+      "primePoints": 310172,
+      "bundles": 455,
+      "tops": 820,
+      "pants": 587,
+      "weaponSkins": 753,
+      "artifacts": 11,
+      "maxEvo": 6,
+      "emotes": 128
+    }
   },
   {
     "id": "jn46ck",
     "code": "1550824670",
     "level": 82,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5399,
+    "tier": "Prime 8",
     "highlights": [
       "Rai hair",
       "Bloodmoon",
-      "309 days monthly",
-      "About 750 vault items",
       "White angelic pant",
       "Rare combo",
       "Red bunny",
       "Red hat",
       "Samurai bundle",
-      "Fully loaded account",
-      "6 maxed Evo weapons",
-      "150 emotes",
       "17 entry emotes"
-    ]
+    ],
+    "stats": {
+      "likes": 60217,
+      "diamonds": 7,
+      "primePoints": 310638,
+      "bundles": 417,
+      "tops": 727,
+      "pants": 518,
+      "emotes": 150,
+      "maxEvo": 6
+    }
   },
   {
     "id": "avn25y",
     "code": "245261091",
     "level": 80,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5299,
+    "tier": "Prime 8",
     "highlights": [
       "Rai hair",
       "Almost 9 years old",
-      "5 maxed Evo weapons",
       "Tropical parrot M1887",
-      "White preorderwall",
-      "About 700 vault items",
+      "White preorder wall",
       "Gold T-shirt",
       "Old banner avatar",
       "Doctor hair",
       "Arctic blue",
       "Samurai bundle",
       "Look changer"
-    ]
+    ],
+    "stats": {
+      "likes": 43741,
+      "diamonds": 30,
+      "primePoints": 266892,
+      "bundles": 338,
+      "tops": 679,
+      "pants": 456,
+      "weaponSkins": 630,
+      "artifacts": 7,
+      "maxEvo": 5,
+      "emotes": 105
+    }
   },
   {
     "id": "wpju28",
     "code": "2910511294",
     "level": 62,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 3699,
+    "tier": "Prime 7",
     "highlights": [
-      "3 maxed Evo weapons",
-      "All evos skin",
+      "Evo skins",
       "Bamboo AWM",
-      "Prime 7, close to prime 8",
-      "161 days monthly available",
-      "All joker and Evo bundle",
+      "Joker & Evo bundles",
       "Bunny bundle",
       "11 entry emotes",
-      "Female character outfit collection"
-    ]
+      "Female outfits"
+    ],
+    "stats": {
+      "likes": 5412,
+      "diamonds": 57,
+      "primePoints": 158904,
+      "bundles": 123,
+      "tops": 231,
+      "pants": 184,
+      "weaponSkins": 360,
+      "artifacts": 17,
+      "maxEvo": 3,
+      "emotes": 86
+    }
   },
   {
     "id": "w85zzb",
     "code": "3011000695",
     "level": 61,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 4799,
+    "tier": "Prime 8",
     "highlights": [
-      "10 year monthly available",
-      "1500+ diamond available in account",
-      "2 maxed Evo weapons",
-      "1 partially upgraded Evo weapon",
       "Rai hair",
-      "All evos bundle",
+      "Evo bundles",
       "GJO bundle",
-      "Bunny and all joker",
-      "Angelic pant"
-    ]
+      "Bunny & Joker bundles",
+      "Angelic pants"
+    ],
+    "stats": {
+      "diamonds": 1548,
+      "bundles": 149,
+      "tops": 275,
+      "pants": 205,
+      "weaponSkins": 375,
+      "artifacts": 12,
+      "maxEvo": 1
+    }
   },
   {
     "id": "wmn5w2",
     "code": "1810491066",
     "level": 75,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 5199,
+    "tier": "Prime 8",
     "highlights": [
-      "6 maxed Evo weapons",
       "Bamboo AWM",
-      "Prime 8",
-      "600 vault items",
       "White braid",
       "Doctor hair",
-      "Rider jacket",
-      "123 emotes"
-    ]
+      "Rider jacket"
+    ],
+    "stats": {
+      "likes": 28964,
+      "diamonds": 4,
+      "primePoints": 205965,
+      "bundles": 325,
+      "tops": 599,
+      "pants": 418,
+      "emotes": 123,
+      "weaponSkins": 698,
+      "artifacts": 11,
+      "maxEvo": 6
+    }
   },
   {
     "id": "v6m8xy",
     "code": "1977290354",
     "level": 75,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 4099,
+    "tier": "Prime 7",
     "highlights": [
-      "5 maxed Evo weapons",
-      "Prime 7, close to prime 8",
-      "650 near vault",
-      "Cobra rampage booyah 3",
-      "4 Evo bundle",
+      "Cobra, Rampage & Booyah",
       "Break dancer bundle",
       "Samurai bundle",
-      "Raper world M1887"
-    ]
+      "Rapper Underworld M1887"
+    ],
+    "stats": {
+      "likes": 31454,
+      "diamonds": 0,
+      "primePoints": 172197,
+      "bundles": 311,
+      "tops": 622,
+      "pants": 432,
+      "weaponSkins": 579,
+      "artifacts": 10,
+      "maxEvo": 5,
+      "evoBundles": 4
+    }
   },
   {
     "id": "devqn6",
-    "code": "1848412329…",
-    "level": 72,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "code": "1848412329",
+    "level": 73,
+    "priceInr": 3799,
+    "tier": "Prime 7",
     "highlights": [
-      "About 500 vault items",
       "White T-shirt",
       "Maxed XM8",
       "White braid",
-      "Prime 7",
       "15 entry emotes",
       "Evo weapon collection",
       "Titan SCAR",
-      "Raper M1887",
+      "Rapper Underworld M1887",
       "Cobra bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 18379,
+      "diamonds": 3,
+      "primePoints": 162247,
+      "bundles": 209,
+      "tops": 444,
+      "pants": 288,
+      "weaponSkins": 518,
+      "artifacts": 19,
+      "maxEvo": 1,
+      "emotes": 113
+    }
   },
   {
     "id": "5qpma6",
     "code": "1097225683",
     "level": 82,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 2399,
+    "tier": "Prime 5",
     "highlights": [
-      "Fully loaded account",
       "Rai hair",
       "8 years old",
-      "Prime 5, close to prime 6",
       "Yellow jacket",
       "Crossbow skin",
-      "Asian scaf",
+      "Asian SCAR",
       "White preorder wall",
       "Tropical parrot skin"
-    ]
+    ],
+    "stats": {
+      "likes": 55957,
+      "diamonds": 0,
+      "primePoints": 55786,
+      "bundles": 208,
+      "tops": 538,
+      "pants": 313,
+      "weaponSkins": 474,
+      "artifacts": 4,
+      "maxEvo": 1,
+      "emotes": 64
+    }
   },
   {
     "id": "fg96mn",
     "code": "2437378412",
     "level": 74,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5299,
+    "tier": "Prime 8",
     "highlights": [
-      "9 maxed Evo weapons",
-      "2 partially upgraded Evo weapons",
       "Rai hair",
       "Inferno blue bundle",
       "Bloodmoon",
-      "210 days weekly + monthly",
-      "500 vault items",
-      "7 look changer",
+      "7 transforming outfits",
       "15 entry emotes",
-      "Bamboo AWM",
-      "Top inv skin",
-      "340,000 diamonds spent (reported)"
-    ]
+      "Bamboo AWM"
+    ],
+    "stats": {
+      "likes": 25151,
+      "diamonds": 59,
+      "primePoints": 330305,
+      "bundles": 266,
+      "tops": 498,
+      "pants": 357,
+      "weaponSkins": 581,
+      "artifacts": 13,
+      "maxEvo": 9,
+      "emotes": 110
+    }
   },
   {
     "id": "8xyrvc",
     "code": "14220190",
     "level": 79,
-    "priceInr": 3499,
-    "tier": "Rare",
+    "priceInr": 5199,
+    "tier": "Prime 8",
     "highlights": [
-      "Golden s 4 and 6 to 6 toall 40 elite pass",
+      "Golden Season 4 & Season 6 passes",
       "Red UMP",
       "Tropical parrot M1887",
-      "Best rare avatar and banner",
-      "S1 grandmater avatar and banner",
-      "2 maxed Evo weapons",
-      "3 partially upgraded Evo weapons",
-      "Near 750 loaded vault",
-      "Fully old style dress and combo",
-      "Female character outfit collection"
-    ]
+      "Rare avatar & banner",
+      "S1 Grandmaster avatar & banner",
+      "Female outfits"
+    ],
+    "stats": {
+      "likes": 52708,
+      "diamonds": 23,
+      "primePoints": 211396,
+      "bundles": 324,
+      "tops": 719,
+      "pants": 454,
+      "weaponSkins": 614,
+      "artifacts": 12,
+      "maxEvo": 2,
+      "emotes": 113
+    }
   },
   {
     "id": "9a8v2u",
     "code": "2616121873",
     "level": 63,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 4899,
+    "tier": "Prime 8",
     "highlights": [
-      "4 maxed Evo weapons",
-      "2 partially upgraded Evo weapons",
       "Naruto bundle",
       "White angelic and T-shirt combo",
-      "All arctic bundle",
+      "Arctic bundles",
       "Halloween hair",
       "Break dancer",
-      "300,000 prime points",
       "15 entry emotes",
-      "Evos bundle",
+      "Evo bundles",
       "Red top"
-    ]
+    ],
+    "stats": {
+      "likes": 13478,
+      "diamonds": 0,
+      "primePoints": 290306,
+      "bundles": 162,
+      "tops": 362,
+      "pants": 244,
+      "weaponSkins": 509,
+      "artifacts": 14,
+      "maxEvo": 4,
+      "emotes": 82
+    }
   },
   {
     "id": "unwn44",
-    "code": "1885895499…",
+    "code": "1885895499",
     "level": 70,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 2799,
+    "tier": "Prime 6",
     "highlights": [
-      "2 maxed Evo weapons",
       "Rai hair",
-      "Angelic pant",
-      "Prime 6, close to prime 7",
-      "About 400 vault items",
+      "Angelic pants",
       "Bunny bundle",
       "Top joker",
-      "2 criminal bundle"
-    ]
+      "2 Criminal bundles"
+    ],
+    "stats": {
+      "likes": 14769,
+      "diamonds": 61,
+      "primePoints": 88781,
+      "bundles": 167,
+      "tops": 374,
+      "pants": 237,
+      "weaponSkins": 393,
+      "artifacts": 3,
+      "maxEvo": 2,
+      "emotes": 67
+    }
   },
   {
     "id": "6g77ab",
     "code": "1847603446",
     "level": 66,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 5099,
+    "tier": "Prime 8",
     "highlights": [
-      "7 maxed Evo weapons",
-      "1 partially upgraded Evo weapon",
       "Season 2",
-      "All criminal bundle",
-      "390,000 diamonds spent (reported)",
-      "Winter land rare bundle and animation",
-      "Cobra and booyah Evo bundle",
-      "Angelic pant",
-      "All joker"
-    ]
+      "Criminal bundles",
+      "Winterland bundle & animation",
+      "Cobra & Booyah Evo bundles",
+      "Angelic pants",
+      "Joker bundles"
+    ],
+    "stats": {
+      "likes": 12011,
+      "diamonds": 1,
+      "primePoints": 387385,
+      "bundles": 172,
+      "tops": 331,
+      "pants": 259,
+      "weaponSkins": 524,
+      "artifacts": 13,
+      "maxEvo": 7,
+      "emotes": 105
+    }
   },
   {
     "id": "9e8x69",
     "code": "2862622689",
     "level": 64,
-    "priceInr": 799,
-    "tier": "Starter",
+    "priceInr": 1599,
+    "tier": "Prime 4",
     "highlights": [
       "Cobra Evo gun",
-      "Prime 4, close to prime 5",
       "Blue shoes",
-      "Coupid SCAR"
-    ]
+      "Cupid SCAR"
+    ],
+    "stats": {
+      "likes": 6152,
+      "diamonds": 3,
+      "primePoints": 11875,
+      "bundles": 122,
+      "tops": 275,
+      "pants": 170,
+      "weaponSkins": 313,
+      "artifacts": 2,
+      "maxEvo": 0,
+      "emotes": 47
+    }
   },
   {
     "id": "s76gfs",
     "code": "1791946819",
     "level": 66,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 2099,
+    "tier": "Prime 5",
     "highlights": [
       "Rai hair",
       "Super zerox",
       "Tropical parrot M1887",
       "Golden shaded",
       "Blue angelic",
-      "Maxed MP40",
-      "Fully loaded combo"
-    ]
+      "Maxed MP40"
+    ],
+    "stats": {
+      "likes": 6746,
+      "diamonds": 0,
+      "primePoints": 83758,
+      "bundles": 158,
+      "tops": 340,
+      "pants": 229,
+      "weaponSkins": 360,
+      "artifacts": 8,
+      "maxEvo": 1,
+      "emotes": 69
+    }
   },
   {
     "id": "uv5ddq",
     "code": "2224594035",
     "level": 74,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 2899,
+    "tier": "Prime 6",
     "highlights": [
       "Rai hair",
       "White angelic male + female",
       "Bloodmoon",
-      "Female character outfit collection",
+      "Female outfits",
       "Golden shaded",
-      "2 maxed Evo weapons",
-      "Near prime 7",
-      "Doctor hair",
-      "Fully loaded combo"
-    ]
+      "Doctor hair"
+    ],
+    "stats": {
+      "likes": 33053,
+      "diamonds": 190,
+      "primePoints": 109898,
+      "bundles": 201,
+      "tops": 478,
+      "pants": 272,
+      "weaponSkins": 470,
+      "artifacts": 3,
+      "maxEvo": 2,
+      "emotes": 68
+    }
   },
   {
     "id": "uyvj34",
     "code": "2789630017",
     "level": 60,
-    "priceInr": 1099,
-    "tier": "Rare",
+    "priceInr": 2699,
+    "tier": "Prime 6",
     "highlights": [
-      "Prime 7",
-      "5 maxed Evo weapons",
       "Bunny bundle",
       "Cobra bundle",
       "Rampage bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 5653,
+      "diamonds": 7,
+      "primePoints": 122424,
+      "bundles": 67,
+      "tops": 180,
+      "pants": 131,
+      "weaponSkins": 267,
+      "artifacts": 5,
+      "maxEvo": 5,
+      "emotes": 32
+    }
   },
   {
     "id": "2vax79",
     "code": "2752267790",
     "level": 69,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 3799,
+    "tier": "Prime 7",
     "highlights": [
       "Rai hair",
       "Bloodmoon",
-      "Prime 7, close to prime 8",
       "White angelic",
       "Bunny bundle",
       "Top joker",
       "Samurai",
       "Blue lock bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 14258,
+      "diamonds": 3,
+      "primePoints": 133453,
+      "bundles": 239,
+      "tops": 432,
+      "pants": 320,
+      "weaponSkins": 581,
+      "artifacts": 10,
+      "maxEvo": 1,
+      "emotes": 86
+    }
   },
   {
     "id": "4rv4kb",
-    "code": "8837848144…",
-    "level": 60,
-    "priceInr": 1799,
-    "tier": "Rare",
+    "code": "8837848144",
+    "level": 61,
+    "priceInr": 4699,
+    "tier": "Prime 8",
     "highlights": [
-      "Male + female character outfit collection id",
+      "Male & female outfits",
       "Rai hair",
-      "173+ w + m",
       "Samurai bundle",
       "Bloodmoon",
       "Black T-shirt",
-      "Angelic pant",
+      "Angelic pants",
       "Crimson bundle",
-      "Blue look bundle",
-      "3 bunny bundle",
-      "New golden shaded",
-      "Fully loaded account"
-    ]
+      "Blue Lock bundle",
+      "3 Bunny bundles",
+      "New golden shaded"
+    ],
+    "stats": {
+      "likes": 7331,
+      "diamonds": 255,
+      "primePoints": 224032,
+      "bundles": 131,
+      "tops": 186,
+      "pants": 158,
+      "weaponSkins": 335,
+      "artifacts": 20,
+      "maxEvo": 2,
+      "emotes": 69
+    }
   },
   {
     "id": "8k6qa2",
-    "code": "2431413921…",
+    "code": "2431413921",
     "level": 65,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 3699,
+    "tier": "Prime 7",
     "highlights": [
       "Black bunny",
       "Arctic blue",
       "Rai hair",
       "Blue lock bundle",
-      "ESP comboo",
-      "Winterland evos bundle",
-      "Prime 7, close to prime 8",
-      "About 400 vault items",
-      "Fully loaded and rare combo",
-      "Female character outfit collection"
-    ]
+      "ESP combo",
+      "Winterland Evo bundle",
+      "Female outfits"
+    ],
+    "stats": {
+      "likes": 10823,
+      "diamonds": 4,
+      "primePoints": 132380,
+      "bundles": 184,
+      "tops": 377,
+      "pants": 253,
+      "weaponSkins": 445,
+      "artifacts": 8,
+      "maxEvo": 0,
+      "emotes": 87
+    }
   },
   {
     "id": "atpm7p",
-    "code": "1452116114…",
+    "code": "1452116114",
     "level": 75,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5199,
+    "tier": "Prime 8",
     "highlights": [
-      "640+ vault items Rai hair",
       "Black braid",
       "Bloodmoon",
       "Season 2",
       "Red jacket",
       "Navy shaded",
-      "322,000 prime points",
       "Halloween hair",
       "White choti",
-      "5 maxed Evo weapons",
       "Tropical parrot M1887",
       "Bizon and trogon rare skin"
-    ]
+    ],
+    "stats": {
+      "likes": 23059,
+      "diamonds": 1,
+      "primePoints": 321600,
+      "bundles": 277,
+      "tops": 640,
+      "pants": 440,
+      "weaponSkins": 762,
+      "artifacts": 11,
+      "maxEvo": 5,
+      "emotes": 108
+    }
   },
   {
     "id": "9a4uj3",
     "code": "815486915",
     "level": 76,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 2899,
+    "tier": "Prime 6",
     "highlights": [
-      "Prime 6, close to prime 7 free styles dress combo id",
       "Tropical parrot M1887",
       "Bloodmoon",
       "Bunny bundle",
@@ -652,23 +956,33 @@
       "Blue shoes",
       "Titan SCAR",
       "Heart glasses",
-      "Blue angelic"
-    ]
+      "Blue angelic",
+      "Freestyle outfit combo"
+    ],
+    "stats": {
+      "likes": 21440,
+      "diamonds": 15,
+      "primePoints": 74229,
+      "bundles": 166,
+      "tops": 435,
+      "pants": 292,
+      "weaponSkins": 430,
+      "artifacts": 3,
+      "maxEvo": 0,
+      "emotes": 67
+    }
   },
   {
     "id": "j7d5et",
-    "code": "6674122199…",
+    "code": "6674122199",
     "level": 68,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5299,
+    "tier": "Prime 8",
     "highlights": [
-      "15 maxed Evo weapons",
       "16 entry emotes",
       "Rai hair",
       "Arctic blue",
       "Halloween hair",
-      "46 days monthly",
-      "500,000 prime points",
       "Blue lock",
       "Inosuke",
       "Samurai",
@@ -677,61 +991,88 @@
       "Arora and cobra bundle",
       "White angelic",
       "Paper UMP",
-      "Hyber maxed box"
-    ]
+      "Hyper maxed box"
+    ],
+    "stats": {
+      "likes": 18290,
+      "diamonds": 33,
+      "primePoints": 499156,
+      "bundles": 223,
+      "tops": 380,
+      "pants": 293,
+      "weaponSkins": 617,
+      "artifacts": 16,
+      "maxEvo": 12,
+      "emotes": 129
+    }
   },
   {
     "id": "wehgt4",
     "code": "1718038009",
     "level": 76,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 3899,
+    "tier": "Prime 7",
     "highlights": [
       "Season 2",
       "Rai hair",
       "Tropical parrot M1887",
-      "Prime 7, close to prime 8",
-      "All joker",
+      "Joker bundles",
       "Red hat",
-      "Monthly available",
-      "About 600 vault items",
-      "All angelic pant",
+      "Angelic pants",
       "Rider jacket"
-    ]
+    ],
+    "stats": {
+      "likes": 25707,
+      "diamonds": 150,
+      "primePoints": 131016,
+      "bundles": 259,
+      "tops": 547,
+      "pants": 380,
+      "weaponSkins": 620,
+      "artifacts": 9,
+      "maxEvo": 1,
+      "emotes": 118
+    }
   },
   {
     "id": "mtjpb5",
     "code": "1671480289",
     "level": 79,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 2999,
+    "tier": "Prime 6",
     "highlights": [
-      "2 maxed Evo weapons",
-      "1 partially upgraded Evo weapon",
       "Titan SCAR",
-      "Prime 6, close to prime 7",
-      "550 vault items",
       "Red hat",
       "Top joker",
       "Samurai bundle",
-      "Red criminal",
-      "92 emotes"
-    ]
+      "Red criminal"
+    ],
+    "stats": {
+      "likes": 25505,
+      "diamonds": 2,
+      "primePoints": 100006,
+      "bundles": 258,
+      "tops": 549,
+      "pants": 359,
+      "emotes": 92,
+      "weaponSkins": 538,
+      "artifacts": 7,
+      "maxEvo": 2
+    }
   },
   {
     "id": "gy8x3s",
     "code": "114959329",
     "level": 79,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 3999,
+    "tier": "Prime 7",
     "highlights": [
       "Golden season 3",
-      "Red UMP. rare red preorder wall",
+      "Red UMP & red preorder wall",
       "Maxed AK",
       "Partially upgraded SCAR",
       "Bamboo AWM",
-      "About 750 vault items",
-      "Season 2 normal and 3 and 5",
+      "Seasons 2, 3 & 5",
       "Bloodmoon",
       "Bunny bundle",
       "Rider jacket",
@@ -741,80 +1082,117 @@
       "Free style",
       "Winterland bundle",
       "600 banner avatar"
-    ]
+    ],
+    "stats": {
+      "likes": 38337,
+      "diamonds": 21,
+      "primePoints": 129344,
+      "bundles": 313,
+      "tops": 722,
+      "pants": 466,
+      "weaponSkins": 594,
+      "artifacts": 11,
+      "maxEvo": 1,
+      "emotes": 87
+    }
   },
   {
     "id": "dr5975",
     "code": "2316762870",
     "level": 74,
-    "priceInr": 2699,
-    "tier": "Rare",
+    "priceInr": 5199,
+    "tier": "Prime 8",
     "highlights": [
-      "6 maxed Evo weapons",
       "Rai hair",
       "Black braid",
       "White braid",
-      "320 days monthly",
       "Bunny bundle",
       "Paper bundle",
       "Golden shaded",
       "Navy shaded",
       "Girl golden + navy shaded",
       "Rider jacket",
-      "All angelic pant",
+      "Angelic pants",
       "Titan"
-    ]
+    ],
+    "stats": {
+      "likes": 43729,
+      "diamonds": 37,
+      "primePoints": 231397,
+      "bundles": 311,
+      "tops": 596,
+      "pants": 420,
+      "maxEvo": 6,
+      "emotes": 94
+    }
   },
   {
     "id": "5u469n",
     "code": "3527777062",
     "level": 77,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 2899,
+    "tier": "Prime 6",
     "highlights": [
       "Rai hair",
-      "1 maxed Evo weapon",
-      "2 partially upgraded Evo weapons",
-      "Prime 6, close to prime 7",
       "Red hat",
       "7 jersey",
       "Puma pant blue shoe",
-      "Girl white angelic pant",
-      "Girlcollection"
-    ]
+      "White Angelic pants",
+      "Female outfits"
+    ],
+    "stats": {
+      "likes": 21393,
+      "diamonds": 30,
+      "primePoints": 107071,
+      "bundles": 212,
+      "tops": 406,
+      "pants": 289,
+      "weaponSkins": 460,
+      "artifacts": 14,
+      "maxEvo": 1,
+      "emotes": 67
+    }
   },
   {
     "id": "nqjfj6",
     "code": "1401861357",
     "level": 72,
-    "priceInr": 799,
-    "tier": "Collector",
+    "priceInr": 2199,
+    "tier": "Prime 5",
     "highlights": [
       "Maxed AK",
       "Partially upgraded MP40",
       "One punch man M1887",
       "Pumpkin XM8",
-      "67 days monthly",
       "Dino bundle",
       "Flag emote",
-      "Entry emote",
-      "Prime 6"
-    ]
+      "Entry emote"
+    ],
+    "stats": {
+      "likes": 16115,
+      "diamonds": 5,
+      "primePoints": 49251,
+      "bundles": 151,
+      "tops": 379,
+      "pants": 244,
+      "weaponSkins": 388,
+      "artifacts": 6,
+      "maxEvo": 1,
+      "emotes": 67
+    }
   },
   {
     "id": "dtmxfp",
     "code": "2166483168",
     "level": 76,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 5099,
+    "tier": "Prime 8",
     "highlights": [
       "Tropical parrot M1887",
       "White preorder wall",
-      "300,000 prime points",
-      "About 650 vault items",
       "One punch man suit",
       "White shadow",
-      "Naruto all event",
+      "Naruto event",
       "White braid",
       "Doctor hair",
       "Samurai bundle",
@@ -822,295 +1200,465 @@
       "Booyah",
       "Cobra",
       "Bunny bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 23659,
+      "diamonds": 1,
+      "primePoints": 299855,
+      "bundles": 342,
+      "tops": 617,
+      "pants": 442,
+      "weaponSkins": 656,
+      "artifacts": 12,
+      "maxEvo": 2,
+      "emotes": 108
+    }
   },
   {
     "id": "t2a6aw",
-    "code": "8463924404…",
+    "code": "8463924404",
     "level": 60,
-    "priceInr": 799,
-    "tier": "Starter",
-    "highlights": []
+    "priceInr": 699,
+    "tier": "Prime 1",
+    "highlights": [],
+    "stats": {
+      "likes": 3190,
+      "diamonds": 8,
+      "primePoints": 19621,
+      "bundles": 57,
+      "tops": 112,
+      "pants": 86,
+      "weaponSkins": 190,
+      "artifacts": 3,
+      "maxEvo": 0,
+      "emotes": 27
+    }
   },
   {
     "id": "z8ecka",
     "code": "7038951932",
     "level": 68,
-    "priceInr": 799,
-    "tier": "Collector",
+    "priceInr": 2699,
+    "tier": "Prime 6",
     "highlights": [
-      "Female character outfit collection id",
-      "All angelic pant",
-      "Male character outfit collection"
-    ]
+      "Female outfits",
+      "Angelic pants",
+      "Male outfits"
+    ],
+    "stats": {
+      "likes": 30651,
+      "diamonds": 3,
+      "primePoints": 65900,
+      "bundles": 142,
+      "tops": 257,
+      "pants": 216,
+      "weaponSkins": 367,
+      "artifacts": 3,
+      "maxEvo": 0,
+      "emotes": 56
+    }
   },
   {
     "id": "wrsmgz",
     "code": "1997523496",
     "level": 71,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 2799,
+    "tier": "Prime 6",
     "highlights": [
-      "Raper world M1887",
-      "2 partially upgraded Evo weapons",
+      "Rapper Underworld M1887",
       "Rider jacket",
       "Rai hair",
-      "Prime 6, close to prime 7",
       "Blue lock",
-      "Juju kaisen bundle",
+      "Jujutsu Kaisen bundle",
       "Bunny bundle",
       "Red angelic",
       "Blue shoes"
-    ]
+    ],
+    "stats": {
+      "likes": 18793,
+      "diamonds": 6,
+      "primePoints": 90736,
+      "bundles": 169,
+      "tops": 388,
+      "pants": 245,
+      "weaponSkins": 495,
+      "artifacts": 11,
+      "maxEvo": 0,
+      "emotes": 64
+    }
   },
   {
     "id": "67w9j3",
     "code": "2665450697",
     "level": 66,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 2799,
+    "tier": "Prime 6",
     "highlights": [
-      "3 maxed Evo weapons",
-      "Prime 7, close to prime 8",
       "Breakdancer bundle navy shaded",
-      "About 400 vault items",
       "Free style bundle",
       "Rare AWM",
       "Bunny bundle",
       "Puma pant",
       "Look changer",
       "Titan SCAR"
-    ]
+    ],
+    "stats": {
+      "likes": 10385,
+      "diamonds": 4,
+      "primePoints": 152107,
+      "bundles": 182,
+      "tops": 375,
+      "pants": 251,
+      "weaponSkins": 395,
+      "artifacts": 7,
+      "maxEvo": 3,
+      "emotes": 73
+    }
   },
   {
     "id": "733u3f",
     "code": "5463542147",
     "level": 70,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 3699,
+    "tier": "Prime 7",
     "highlights": [
-      "Prime 7, close to prime 8",
       "Bizon + M590 + factory trogon combo",
       "Bunny bundle",
       "Rai hair",
       "Top joker",
       "Red angelic",
-      "Green",
-      "Purple",
-      "Female character outfit collection",
+      "Female outfits",
       "Green m10",
-      "Awn rare skin",
+      "Rare AWM skin",
       "Hyper maxed book"
-    ]
+    ],
+    "stats": {
+      "likes": 7101,
+      "diamonds": 12,
+      "primePoints": 150498,
+      "bundles": 143,
+      "tops": 256,
+      "pants": 196,
+      "weaponSkins": 471,
+      "artifacts": 13,
+      "maxEvo": 0
+    }
   },
   {
     "id": "jqyr29",
     "code": "1645716273",
     "level": 72,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 2899,
+    "tier": "Prime 6",
     "highlights": [
       "Maxed AK",
       "Golden shaded",
       "Rai hair",
-      "Prime 6, close to prime 7",
-      "About 600 vault items",
       "Cobra bundle",
       "Bunny bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 14948,
+      "diamonds": 72,
+      "primePoints": 98715,
+      "bundles": 269,
+      "tops": 560,
+      "pants": 370,
+      "weaponSkins": 509,
+      "artifacts": 7,
+      "maxEvo": 1,
+      "emotes": 83
+    }
   },
   {
     "id": "7uct59",
     "code": "3694126809",
     "level": 72,
-    "priceInr": 1099,
-    "tier": "Collector",
+    "priceInr": 899,
+    "tier": "Prime 1",
     "highlights": [
-      "2 maxed Evo weapons",
-      "Prime 7, close to prime 8",
-      "About 500 vault items",
       "Rider jacket",
       "Break dancer bundle",
       "Inferno bundle"
-    ]
+    ],
+    "stats": {
+      "likes": 14291,
+      "diamonds": 4,
+      "primePoints": 120651,
+      "bundles": 260,
+      "tops": 422,
+      "pants": 328,
+      "weaponSkins": 481,
+      "artifacts": 11,
+      "maxEvo": 2,
+      "emotes": 101
+    }
   },
   {
     "id": "q8vtz4",
     "code": "2532049452",
     "level": 74,
-    "priceInr": 799,
-    "tier": "Collector",
+    "priceInr": 2799,
+    "tier": "Prime 6",
     "highlights": [
-      "Female character outfit collection",
-      "Prime 6, close to prime 7",
+      "Female outfits",
       "Heart emote",
-      "4 evos gun skin",
-      "Lightno bundle",
-      "85+ emotes"
-    ]
+      "4 Evo gun skins",
+      "Lightno bundle"
+    ],
+    "stats": {
+      "likes": 18740,
+      "diamonds": 0,
+      "primePoints": 75655,
+      "bundles": 137,
+      "tops": 327,
+      "pants": 213,
+      "weaponSkins": 473,
+      "artifacts": 4,
+      "maxEvo": 0,
+      "emotes": 80
+    }
   },
   {
     "id": "tpbm8j",
-    "code": "9863890372…",
+    "code": "9863890372",
     "level": 47,
-    "priceInr": 799,
-    "tier": "Starter",
+    "priceInr": 1499,
+    "tier": "Prime 4",
     "highlights": [
       "Yellow criminal",
-      "Prime 4",
-      "Near 5",
       "6 jersey"
-    ]
+    ],
+    "stats": {
+      "likes": 658,
+      "diamonds": 9,
+      "primePoints": 14169,
+      "bundles": 21,
+      "tops": 44,
+      "pants": 39,
+      "weaponSkins": 86,
+      "artifacts": 0,
+      "maxEvo": 0,
+      "emotes": 15
+    }
   },
   {
     "id": "5cffe2",
     "code": "2009330478",
     "level": 74,
-    "priceInr": 1499,
-    "tier": "Collector",
+    "priceInr": 3899,
+    "tier": "Prime 7",
     "highlights": [
-      "2 maxed Evo weapons",
       "Top joker bundle",
       "Tropical parrot skin",
       "Yellow poker",
-      "Female character outfit collection",
+      "Female outfits",
       "White T-shirt"
-    ]
+    ],
+    "stats": {
+      "likes": 28747,
+      "diamonds": 1,
+      "primePoints": 129851,
+      "bundles": 235,
+      "tops": 460,
+      "pants": 319,
+      "weaponSkins": 521,
+      "artifacts": 9,
+      "maxEvo": 2
+    }
   },
   {
     "id": "772e7d",
-    "code": "1238634743…",
+    "code": "1238634743",
     "level": 85,
-    "priceInr": 3499,
-    "tier": "Rare",
+    "priceInr": 5499,
+    "tier": "Prime 8",
     "highlights": [
-      "910+ vault items",
       "Rai hair",
       "Season 2",
       "Red jacket",
       "Crossbow skin",
-      "11 maxed Evo weapons",
       "Villain bundle",
-      "Fully loaded account",
-      "869+ vault items about 900 vault items",
-      "196 emotes",
-      "521 bundle",
-      "All dino bundle"
-    ]
+      "Dino bundles"
+    ],
+    "stats": {
+      "likes": 52314,
+      "diamonds": 89,
+      "bundles": 556,
+      "tops": 911,
+      "pants": 683,
+      "emotes": 196,
+      "weaponSkins": 979,
+      "artifacts": 12,
+      "maxEvo": 11
+    }
   },
   {
     "id": "7df9bb",
     "code": "1108599185",
     "level": 73,
-    "priceInr": 3499,
-    "tier": "Rare",
+    "priceInr": 5399,
+    "tier": "Prime 8",
     "highlights": [
-      "600+ vault items",
       "Rai hair",
       "Golden shaded",
       "Doctor hair",
       "Break dancer bundle",
       "White braid",
-      "All criminal",
-      "132 emotes. 11 entry emotes",
-      "3 look changer",
-      "12 maxed Evo weapons"
-    ]
+      "Criminal bundles",
+      "3 transforming outfits"
+    ],
+    "stats": {
+      "likes": 34218,
+      "diamonds": 7,
+      "primePoints": 780011,
+      "bundles": 343,
+      "tops": 603,
+      "pants": 430,
+      "emotes": 132,
+      "weaponSkins": 653,
+      "artifacts": 12,
+      "maxEvo": 12
+    }
   },
   {
     "id": "6bbf95",
     "code": "8316222491",
     "level": 62,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 4999,
+    "tier": "Prime 8",
     "highlights": [
-      "9 maxed Evo weapons",
       "Blue jacket",
       "Old samurai",
-      "9 entry",
-      "70 emotes",
-      "Prime 8",
-      "300,000 diamonds spent (reported)"
-    ]
+      "9 entry emotes"
+    ],
+    "stats": {
+      "likes": 7548,
+      "diamonds": 5,
+      "bundles": 101,
+      "tops": 203,
+      "pants": 144,
+      "emotes": 71,
+      "weaponSkins": 298,
+      "artifacts": 11,
+      "maxEvo": 9
+    }
   },
   {
     "id": "9279e8",
     "code": "1354913406",
     "level": 88,
-    "priceInr": 3499,
-    "tier": "Rare",
+    "priceInr": 5499,
+    "tier": "Prime 8",
     "highlights": [
-      "All maxed Evo",
       "Black bunny",
       "S1",
       "3 Rai hair",
       "Black braid",
-      "88 high level",
-      "Female character outfit collection",
+      "Female outfits",
       "White T-shirt",
-      "Joker and bunny",
-      "Fully loaded and ssexy account",
-      "900 vault items (reported)"
-    ]
+      "Joker and bunny"
+    ],
+    "stats": {
+      "likes": "109k",
+      "diamonds": 14,
+      "primePoints": 640167,
+      "bundles": 500,
+      "tops": 863,
+      "pants": 634,
+      "weaponSkins": 863,
+      "artifacts": 20,
+      "maxEvo": 18
+    }
   },
   {
     "id": "22e7de",
     "code": null,
     "level": null,
     "priceInr": 3499,
-    "tier": "Stock lot",
-    "highlights": []
+    "tier": "Multiple profiles",
+    "highlights": [
+      "44 profile photos",
+      "Levels 47–88",
+      "Multiple UIDs"
+    ]
   },
   {
     "id": "3b4ea8",
     "code": "622228657",
     "level": 81,
-    "priceInr": 3499,
-    "tier": "Rare",
+    "priceInr": 5299,
+    "tier": "Prime 8",
     "highlights": [
       "Season 1 and 2",
       "Golden shaded",
       "Bloodmoon",
       "Black bunny",
-      "About 810 vault items",
       "Crossbow skin",
       "Doctor hair",
-      "Electric hair",
-      "More many items"
-    ]
+      "Electric hair"
+    ],
+    "stats": {
+      "likes": 51495,
+      "diamonds": 1022,
+      "primePoints": 350461,
+      "bundles": 423,
+      "tops": 809,
+      "pants": 553,
+      "weaponSkins": 745,
+      "artifacts": 12,
+      "maxEvo": 3,
+      "emotes": 124
+    }
   },
   {
     "id": "68da1f",
-    "code": "3008723006…",
+    "code": "3008723006",
     "level": 72,
-    "priceInr": 1799,
-    "tier": "Collector",
+    "priceInr": 3799,
+    "tier": "Prime 7",
     "highlights": [
       "Rai hair",
-      "Prime 7, close to prime 8",
-      "100 monthly available",
       "Blue lock bundle",
-      "3 criminal",
-      "2 maxed Evo weapons",
-      "1 partially upgraded Evo weapon",
+      "3 Criminal bundles",
       "Paper UMP",
       "AWM skin"
-    ]
+    ],
+    "stats": {
+      "likes": 13817,
+      "diamonds": 51,
+      "primePoints": 153829,
+      "bundles": 142,
+      "tops": 314,
+      "pants": 209,
+      "weaponSkins": 438,
+      "artifacts": 13,
+      "maxEvo": 2
+    }
   },
   {
     "id": "090d39",
     "code": "1353012365",
     "level": 80,
-    "priceInr": 2199,
-    "tier": "Rare",
+    "priceInr": 3999,
+    "tier": "Prime 7",
     "highlights": [
       "Season 2",
       "Rai hair",
       "Black braid",
       "S5",
-      "3 maxed Evo weapons",
-      "Entry emote",
-      "90 days weekly fully loaded account"
-    ]
+      "Entry emote"
+    ],
+    "stats": {
+      "likes": 84021,
+      "diamonds": 54,
+      "primePoints": 136979,
+      "bundles": 247,
+      "tops": 518,
+      "pants": 314,
+      "weaponSkins": 589,
+      "artifacts": 12,
+      "maxEvo": 3
+    }
   }
 ]

@@ -122,8 +122,8 @@
 .pair {justify-content:space-between;gap:6px}
 .listing h3 {font-size:22px;font-weight:750;letter-spacing:-.03em;line-height:1.2}
 .tier {font-size:12px;gap:5px;padding:4px 9px;border-radius:6px;background:#edf1ff;color:#345fc8;font-weight:750}
-.tier[data-tier=Collector] {background:#fff4d9;color:#975c01}
-.tier[data-tier=Rare] {background:#f2eaff;color:#7740cb}
+.tier[data-tier="Prime 8"] {background:#fff4d9;color:#975c01}
+.tier[data-tier="Prime 7"] {background:#f2eaff;color:#7740cb}
 .tier svg {stroke-width:2.4}
 .uid {font-size:13px;color:var(--color-subtle);font-weight:550;letter-spacing:.02em;margin-top:3px}
 .traits {gap:6px;margin:14px 0}
@@ -141,7 +141,7 @@
 .checkout-back {color:var(--color-muted); font-weight:650; font-size:14px;gap:8px;margin-bottom:20px;width:fit-content}
 .detail-grid {display:grid;grid-template-columns:1.7fr 1fr;gap:24px;align-items:start}
 .panel {padding:24px}
-.detail-grid section + .panel {margin-top:20px}
+.purchase {grid-column:2;grid-row:1 / 3}
 .highlights {display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
 .highlights li {background:#f2f4f8; padding:6px 12px; font-size:14px; border-radius:6px;font-weight:550}
 .panel p {color:var(--color-muted);font-size:14px;line-height:1.65;overflow-wrap:anywhere}
@@ -161,6 +161,12 @@
 .faq-page summary {cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700}
 .faq-page summary svg {flex:none}
 .faq-page details[open] svg {transform:rotate(180deg)}
+@media(max-width:1200px) {
+  .banner:before {background-image:url(/assets/store/hero-1280.webp)}
+}
+@media(max-width:560px) {
+  .banner:before {background-image:url(/assets/store/hero-760.webp)}
+}
 @media(max-width:1140px){
   .listings {grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}
   .top-inner {gap:25px}
@@ -189,7 +195,8 @@
 }
 @media(max-width:800px){
   .listings {grid-template-columns:repeat(2,minmax(0,1fr))}
-  .detail-grid {grid-template-columns:1fr}
+  .detail-grid {grid-template-columns:minmax(0,1fr)}
+  .purchase {grid-area:auto}
   .toolbar {flex-wrap:wrap; padding:20px 0 16px}
   .search {order:2;width:100%}
   .banner p {max-width:45ch;font-size:14px}
@@ -269,4 +276,33 @@
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}
   .listing {transition:none}
+}
+.watch {display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;min-height:48px;background:#191f30;color:white;border-radius:10px;font-weight:700}
+.watch:hover {background:#30394d}
+.watch.video-only {aspect-ratio:16/9;margin:0;flex-direction:column;border-radius:16px}
+.video-only svg:first-child {width:50px;height:50px}
+.metrics {display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:16px 0}
+.metrics div {background:#f5f7fb;border:1px solid #eceff4;border-radius:10px;padding:12px}
+.metrics dt {font-size:12px;color:#50596b;font-weight:600}
+.metrics dd {font:750 23px/1.2 var(--font-display);margin-top:4px}
+.inventory details {padding:12px 0;border-top:1px solid var(--color-line)}
+.inventory summary {cursor:pointer;font-weight:650;font-size:15px}
+.inventory details p {margin-top:8px}
+.highlights li {overflow-wrap:anywhere;max-width:100%}
+.order {width:100%;height:48px;font-size:16px}
+.buyer {width:min(94%,530px);max-height:94dvh;overscroll-behavior:contain}
+.buyer form {display:grid;gap:14px}
+.buyer .summary {padding:12px;background:#f3f5f9;border-radius:8px;font-size:14px;font-weight:650}
+.buyer .summary b {font-size:19px}
+.buyer label {margin:0;min-width:0}
+.contacts {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px}
+.buyer input {background:#fff;display:block;border:1px solid #ced3dd;border-radius:8px;padding:10px;margin-top:5px;width:100%;font-size:16px;font-weight:400}
+.buyer input:focus-visible {outline:2px solid var(--color-action);outline-offset:1px}
+.buyer p {font-size:13px;line-height:1.5}
+body:has(dialog[open]) {overflow:hidden}
+@media(max-width:500px) {
+  .buyer {padding:16px}
+  .buyer form,.contacts {gap:10px}
+  .buyer .contact-fields {grid-template-columns:1fr}
+  .metrics {grid-template-columns:repeat(2,1fr)}
 }

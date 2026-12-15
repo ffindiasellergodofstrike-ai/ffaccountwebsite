@@ -40,11 +40,11 @@ test('additional listings have unique IDs, valid media and no duplicate UIDs', (
     assert.ok(!entry.code || /^\d{6,14}$/.test(entry.code));
     assert.ok(entry.priceInr > 0 && entry.level > 0);
     assert.ok(entry.images.length || entry.videoUrl);
-    if (entry.videoUrl?.startsWith('/')) {
+    if (entry.videoUrl) {
       assert.equal(entry.videoUrl, '/assets/store/account-videos/' + entry.id + '.mp4');
       assert.ok(entry.videoFile && !/[\\/]/.test(entry.videoFile));
       assert.ok(existsSync('Data/Video/' + entry.videoFile));
-    } else if (entry.videoUrl) assert.match(entry.videoUrl, /^https:\/\/media\.idsell\.store\//);
+    }
     for (const file of entry.images) assert.match(file, /^\d+\.(?:jpg|png)$/);
   }
 });
@@ -65,7 +65,34 @@ test('uploaded clips have unique sources and survive the build byte for byte', {
   for (const entry of videos) {
     assert.equal(hash('Data/Video/' + entry.videoFile), hash('dist' + entry.videoUrl));
     const html = readFileSync('dist/product/free-fire-' + entry.id + '/index.html', 'utf8');
-    assert.ok(html.includes('<video') && html.includes(entry.videoUrl));
+    assert.ok(html.includes('href="/watch.html?id=' + entry.id + '" target="_blank"'));
     assert.ok(!html.includes('youtu.be/'));
+  }
+});
+
+test('individual listings show inventory and use Prime-based prices', () => {
+  for (const item of [...inventory, ...additions]) {
+    assert.ok(item.priceInr >= 699 && item.priceInr <= 5499, item.id);
+    if (!item.level) {
+      assert.equal(item.tier, 'Multiple profiles');
+      continue;
+    }
+    assert.match(item.tier, /^Prime [1-8]$/);
+    if (item.tier === 'Prime 8') assert.ok(item.priceInr >= 4499);
+    else assert.ok(item.priceInr < 4499);
+    for (const key of ['tops', 'pants', 'bundles']) assert.ok(Number.isInteger(item.stats[key]), item.id + ' ' + key);
+  }
+});
+
+test('every listing includes the purchase form, with video only on a separate page', {skip: !existsSync('dist/index.html')}, () => {
+  const player = readFileSync('dist/watch.html', 'utf8');
+  assert.match(player, /<video controls autoplay muted playsinline/);
+  for (const item of [...inventory, ...additions]) {
+    const html = readFileSync('dist/product/free-fire-' + item.id + '/index.html','utf8');
+    assert.doesNotMatch(html, /<video|\.mp4|Check availability/i);
+    assert.equal(html.includes('Watch Video'), !!item.videoUrl);
+    assert.match(html, /Inventory Highlights/);
+    assert.match(html, /Buy Now/);
+    for (const field of ['name','email','mobile','address','city','pin']) assert.ok(html.includes('name="' + field + '"'));
   }
 });
