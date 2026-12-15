@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Headset, Heart, LayoutGrid, CircleHelp } from 'lucide-react';
 import { HomeView } from './components/HomeView';
+import { BuyForm } from './components/BuyForm';
 import { ProductDetailView } from './components/ProductDetailView';
 import { PolicyPageView } from './components/PolicyPageView';
 import { FaqPage } from './components/FaqPage';
@@ -19,6 +20,7 @@ function readSaved(): string[] {
 
 export default function App({ pathname, search = '' }: { pathname: string; search?: string }) {
   const product = ACCOUNT_ITEMS.find(item => pathname === '/product/' + item.id);
+  const purchase = ACCOUNT_ITEMS.find(item => pathname === '/buy/' + item.id);
   const policy = POLICY_DOCUMENTS.find(item => pathname === '/policy/' + item.id);
   const faq = pathname === FAQ_PATH;
   const home = pathname === '/';
@@ -37,9 +39,9 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
     };
   }, []);
   useEffect(() => {
-    syncRouteSeo({ pathname, product, policy });
+    syncRouteSeo({ pathname, product, purchase, policy });
     if (savedOnly) document.title = 'Saved accounts | Free Fire Account Market';
-  }, [pathname, product, policy, savedOnly]);
+  }, [pathname, product, purchase, policy, savedOnly]);
 
   function toggle(id: string) {
     const next = saved.includes(id) ? saved.filter(value => value !== id) : [...saved, id];
@@ -67,6 +69,7 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
       {storageError && <p role="alert" className="p-3 text-center">Browser storage is disabled. Saved accounts will reset when you leave this page.</p>}
       {home ? <HomeView saved={saved} savedOnly={savedOnly} toggle={toggle} search={search}/>
         : product ? <ProductDetailView item={product} saved={saved.includes(product.id)} toggle={toggle}/>
+        : purchase ? <BuyForm item={purchase}/>
         : policy ? <PolicyPageView policy={policy}/>
         : faq ? <FaqPage/>
         : <main className="empty"><h1>Listing not found</h1><a className="action" href="/">All accounts</a></main>}

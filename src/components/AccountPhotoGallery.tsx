@@ -11,6 +11,7 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
   const [index, setIndex] = useState(0);
   const [failedUrls, setFailedUrls] = useState<Record<string, true>>({});
   const touch = useRef<[number, number] | null>(null);
+  const strip = useRef<HTMLDivElement>(null);
   const total = photos.length;
   const current = photos[index];
   const number = index + 1;
@@ -41,7 +42,17 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
     return () => window.clearTimeout(timer);
   }, [index, photos, total, failedUrls]);
 
-  return (
+  useEffect(() => {
+    const row = strip.current;
+    const button = row?.children[index] as HTMLElement | undefined;
+    if (!row || !button) return;
+    const offset = button.getBoundingClientRect().left - row.getBoundingClientRect().left;
+    if (offset < 0 || offset + button.offsetWidth > row.clientWidth) {
+      row.scrollLeft += offset - (row.clientWidth - button.offsetWidth) / 2;
+    }
+  }, [index]);
+
+  return <>
     <section
       aria-label={labels ? `${name} artwork` : "Account photo gallery"}
       tabIndex={total > 1 ? 0 : undefined}
@@ -127,5 +138,11 @@ export function AccountPhotoGallery({ photos, name, labels }: AccountPhotoGaller
         </>
       )}
     </section>
-  );
+    {total > 1 && <div ref={strip} className="gallery-strip" role="group" aria-label="Photo thumbnails">
+      {photos.map((src, i) => <button type="button" key={src} aria-label={'Show photo ' + (i + 1)}
+        aria-current={i === index || undefined} onClick={() => setIndex(i)}>
+        <img src={src} alt="" loading="lazy" decoding="async" fetchPriority="low"/>
+      </button>)}
+    </div>}
+  </>;
 }

@@ -1,8 +1,7 @@
-import { ArrowLeft, CirclePlay, ExternalLink, ShieldAlert } from 'lucide-react';
+import { ArrowLeft, CirclePlay, ExternalLink, ShoppingBag } from 'lucide-react';
 import { AccountPhotoGallery } from './AccountPhotoGallery';
 import { price, SaveButton, Tier } from './HomeView';
 import type { Account } from '../data/accountItems';
-import { BuyForm } from './BuyForm';
 
 interface Props { item: Account; saved: boolean; toggle: (id: string) => void }
 
@@ -31,16 +30,34 @@ export function ProductDetailView({item, saved, toggle}: Props) {
         <dl>
           {item.specs.map(({label,value})=><div key={label} className="pair"><dt>{label}</dt><dd>{value}</dd></div>)}
         </dl>
+        {item.profileNote && <p>{item.profileNote}</p>}
         <div className="pair"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
-        <BuyForm item={item}/>
+        <a className="action order" href={'/buy/' + item.id}><ShoppingBag size={19}/>Buy Now</a>
         <p>Send your purchase request on WhatsApp. Confirm the account and price before paying.</p>
-        <p className="notice"><ShieldAlert size={18}/>Garena prohibits account trading. You could lose access to the account or face a ban.</p>
       </section>
       <section className="panel inventory">
-        <h2>Inventory Highlights</h2>
+        <h2>{item.profiles ? 'Profiles in this lot' : 'Inventory Highlights'}</h2>
+        {item.profiles && <>
+          <p>Each row matches a gallery photo. Some UIDs appear more than once. These photos do not show clothing or bundle totals.</p>
+          <div className="profile-scroll" tabIndex={0} role="region" aria-label="Stock lot profiles">
+            <table>
+              <thead><tr><th>Photo</th><th>UID</th><th>Level</th><th>Likes</th></tr></thead>
+              <tbody>{item.profiles.map((profile, index) => <tr key={index}>
+                <td><a href={item.imageGallery[index]} target="_blank" rel="noreferrer">#{index + 1}</a></td>
+                <td>{profile.code ?? 'Unclear'}</td>
+                <td>{profile.level}</td>
+                <td>{profile.likes.toLocaleString('en-IN')}</td>
+              </tr>)}</tbody>
+            </table>
+          </div>
+        </>}
         {item.inventory.length > 0 && <dl className="metrics">
           {item.inventory.map(({label,value}) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
         </dl>}
+        {(item.profilePhoto || item.wardrobePhoto) && <div className="source-photos">
+          {item.profilePhoto && <a href={item.profilePhoto} target="_blank" rel="noreferrer">Profile photo <ExternalLink size={14}/></a>}
+          {item.wardrobePhoto && <a href={item.wardrobePhoto} target="_blank" rel="noreferrer">Wardrobe photo <ExternalLink size={14}/></a>}
+        </div>}
         {item.highlights.length > 0 && <ul className="highlights">
           {item.highlights.map((value,i) => <li key={i}>{value}</li>)}
         </ul>}

@@ -6,6 +6,10 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/buy/:id",
+      "destination": "/buy/:id/index.html"
+    },
+    {
       "source": "/product/:id",
       "destination": "/product/:id/index.html"
     },

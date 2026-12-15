@@ -77,6 +77,14 @@ test('individual listings show inventory and use Prime-based prices', () => {
   assert.equal(Math.min(...prices), 2100);
   assert.equal(Math.max(...prices), 12000);
   for (const item of listings) {
+    const files = item.images ?? ACCOUNT_PHOTO_FILES[item.id];
+    for (const source of [item.profilePhoto, item.wardrobePhoto]) {
+      if (source) assert.ok(files.includes(source), item.id + ' ' + source);
+    }
+    if (item.level) {
+      assert.ok(item.profilePhoto || item.videoUrl || item.profileNote, item.id);
+      assert.ok(item.wardrobePhoto || item.videoUrl, item.id);
+    }
     assert.ok(Number.isInteger(item.priceInr), item.id);
     if (!item.level) {
       assert.equal(item.tier, 'Multiple profiles');
@@ -89,18 +97,50 @@ test('individual listings show inventory and use Prime-based prices', () => {
   }
 });
 
-test('every listing includes the purchase form, with video only on a separate page', {skip: !existsSync('dist/index.html')}, () => {
+test('stock profiles match their gallery and known transcription errors stay fixed', () => {
+  const stock = inventory.find(i => i.profiles);
+  assert.equal(stock.profiles.length, ACCOUNT_PHOTO_FILES[stock.id].length);
+  for (const {code, level, likes} of stock.profiles) {
+    if (code !== null) assert.match(code, /^\d+$/);
+    assert.ok(Number.isInteger(level) && level > 0);
+    assert.match(String(likes), /^\d+k?$/);
+  }
+  assert.equal(inventory.find(i => i.id === '7df9bb').code, '1108599158');
+  assert.equal(inventory.find(i => i.id === '3b4ea8').stats.tops, 807);
+  assert.equal(additions.find(i => i.id === 'x6fpvx').stats.likes, 34234);
+});
+
+test('every listing has a dedicated purchase page and a separate video player', {skip: !existsSync('dist/index.html')}, () => {
+  assert.doesNotMatch(readFileSync('dist/sitemap.xml', 'utf8'), /\/buy\//);
   const player = readFileSync('dist/watch.html', 'utf8');
   assert.match(player, /<video controls autoplay muted playsinline/);
   for (const item of [...inventory, ...additions]) {
     const html = readFileSync('dist/product/free-fire-' + item.id + '/index.html','utf8');
     assert.doesNotMatch(html, /<video|\.mp4|Check availability/i);
     assert.equal(html.includes('Watch Video'), !!item.videoUrl);
-    assert.match(html, /Inventory Highlights/);
+    if (item.profiles) {
+      assert.match(html, /Profiles in this lot/);
+      assert.equal(html.match(/<tr>/g).length, item.profiles.length + 1);
+    } else {
+      assert.match(html, /Inventory Highlights/);
+      for (const [key, label] of [['tops','Tops / T-shirts'], ['pants','Pants'], ['bundles','Bundles'], ['likes','Likes']]) {
+        const value = item.stats[key]?.toLocaleString('en-IN') ?? 'Not shown';
+        assert.ok(html.includes('<dt>' + label + '</dt><dd>' + value + '</dd>'), item.id + ' ' + key);
+      }
+    }
+    const id = 'free-fire-' + item.id;
+    const buy = readFileSync('dist/buy/' + id + '/index.html', 'utf8');
+    assert.ok(html.includes('href="/buy/' + id + '"'));
+    assert.doesNotMatch(html, /<dialog|<form|Garena prohibits account trading/);
+    assert.doesNotMatch(buy, /<dialog|security deposit|escrow|payment gateway|24-hour refund/i);
+    assert.match(buy, /noindex, nofollow/);
+    assert.match(buy, /Continue to WhatsApp/);
+    assert.ok(buy.includes('href="/product/' + id + '"'));
+    assert.equal(buy.match(/<input /g).length, 6);
     assert.match(html, /Buy Now/);
     assert.doesNotMatch(html, /security deposit|escrow|payment gateway|24-hour refund/i);
     assert.ok(html.includes('<b>₹' + item.priceInr.toLocaleString('en-IN') + '</b>'), item.id);
-    for (const field of ['name','email','mobile','address','city','pin']) assert.ok(html.includes('name="' + field + '"'));
+    for (const field of ['name','email','mobile','address','city','pin']) assert.ok(buy.includes('name="' + field + '"'));
   }
 });
 

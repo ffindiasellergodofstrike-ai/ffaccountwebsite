@@ -11,10 +11,11 @@ const DEFAULT_IMAGE_ALT = 'Free Fire Account Market';
 type RouteOptions = {
   pathname: string;
   product?: ShopItem | false;
+  purchase?: ShopItem | false;
   policy?: PolicyDocument | false;
 };
 
-export function getRouteSeo({ pathname, product, policy }: RouteOptions) {
+export function getRouteSeo({ pathname, product, purchase, policy }: RouteOptions) {
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
   const canonicalUrl = STORE_URL + cleanPath;
   const indexable = cleanPath === '/' || cleanPath === FAQ_PATH || Boolean(
@@ -28,7 +29,10 @@ export function getRouteSeo({ pathname, product, policy }: RouteOptions) {
   let schema: Record<string, unknown> | null = null;
   const schemaContext = { '@context': 'https://schema.org', url: canonicalUrl };
 
-  if (cleanPath === FAQ_PATH) {
+  if (purchase) {
+    title = 'Buy ' + purchase.name + ' | Free Fire Account Market';
+    description = 'Review this account and prepare a purchase request for WhatsApp.';
+  } else if (cleanPath === FAQ_PATH) {
     title = `${FAQ_TITLE} | Free Fire Account Market`;
     description = FAQ_DESCRIPTION;
     schema = {

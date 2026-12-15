@@ -1,16 +1,28 @@
-import { useRef } from 'react';
-import { ArrowRight, MessageCircle, ShoppingBag, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, MessageCircle, ShoppingBag } from 'lucide-react';
 import type { Account } from '../data/accountItems';
-import { price } from './HomeView';
+import { price, Tier } from './HomeView';
 
 export function BuyForm({item}: {item: Account}) {
-  const dialog = useRef<HTMLDialogElement>(null);
   const ref = item.code ? 'UID ' + item.code : 'Ref ' + item.reference.toUpperCase();
-  return <>
-    <button className="action order" type="button" aria-haspopup="dialog"
-      onClick={() => dialog.current?.showModal()}><ShoppingBag size={19}/>Buy Now</button>
-    <dialog className="filters buyer" ref={dialog} aria-labelledby="buyer-title">
-      <form method="dialog" onSubmit={event => {
+  const productPath = '/product/' + item.id;
+
+  return <main className="store-shell detail buy-page">
+    <a className="checkout-back" href={productPath}><ArrowLeft size={17}/>Back to account</a>
+    <h1>Purchase request</h1>
+    <div className="buy-grid">
+      <section className="panel order-review" aria-label="Selected account">
+        {item.thumbnailUrl && <img src={item.thumbnailUrl} alt="" width="360" height="203"/>}
+        <div className="review-body">
+          <div className="pair">
+            <span className="review-label"><ShoppingBag size={16}/>Your selection</span>
+            <Tier name={item.rarityLabel}/>
+          </div>
+          <h2>{item.level ? 'Level ' + item.level + ' account' : 'Account stock lot'}</h2>
+          <p>{ref} · {item.region}</p>
+          <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
+        </div>
+      </section>
+      <form className="panel buyer" method="post" onSubmit={event => {
         event.preventDefault();
         const form = event.currentTarget;
         const fields = new FormData(form);
@@ -18,7 +30,7 @@ export function BuyForm({item}: {item: Account}) {
         const text = [
           'Hello sir, I want to purchase this account.',
           [ref, item.subtitle, price(item.priceInr)].join(' · '),
-          new URL('/product/' + item.id, window.location.origin).href,
+          new URL(productPath, window.location.origin).href,
           '', 'Here are my details.',
           'Name: ' + get('name'), 'Email: ' + get('email'), 'Mobile: ' + get('mobile'),
           'Address: ' + get('address'), 'City / locality: ' + get('city'),
@@ -28,11 +40,7 @@ export function BuyForm({item}: {item: Account}) {
         url.searchParams.set('text', text);
         window.location.assign(url.href);
       }}>
-        <div className="pair">
-          <h2 id="buyer-title">Your details</h2>
-          <button type="button" aria-label="Close form" onClick={() => dialog.current?.close()}><X/></button>
-        </div>
-        <div className="pair summary"><span>{ref}</span><b>{price(item.priceInr)}</b></div>
+        <h2>Your details</h2>
         <label>Full name<input name="name" autoComplete="name" required maxLength={80} pattern=".*\S.*"/></label>
         <div className="contacts contact-fields">
           <label>Email address<input name="email" type="email" autoComplete="email" maxLength={120} required/></label>
@@ -44,9 +52,9 @@ export function BuyForm({item}: {item: Account}) {
           <label>City / locality<input name="city" autoComplete="address-level2" required maxLength={70} pattern=".*\S.*"/></label>
           <label>PIN code<input name="pin" inputMode="numeric" autoComplete="postal-code" required maxLength={6} pattern="[1-9][0-9]{5}" title="Enter a six-digit Indian PIN code"/></label>
         </div>
-        <p>Buy Now opens WhatsApp with these details. Review the message and tap Send to share it with the seller. No payment is taken here.</p>
-        <button type="submit" className="action order"><MessageCircle size={19}/>Buy Now <ArrowRight size={16}/></button>
+        <p>Review the message in WhatsApp and tap Send to share your details with the seller. No payment is taken here.</p>
+        <button type="submit" className="action order"><MessageCircle size={19}/>Continue to WhatsApp <ArrowRight size={16}/></button>
       </form>
-    </dialog>
-  </>;
+    </div>
+  </main>;
 }

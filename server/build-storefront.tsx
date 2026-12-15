@@ -43,6 +43,10 @@ export async function buildStorefront() {
       const pathname = '/product/' + product.id;
       return { pathname, seo: getRouteSeo({ pathname, product }) };
     }),
+    ...ACCOUNT_ITEMS.map(purchase => {
+      const pathname = '/buy/' + purchase.id;
+      return { pathname, seo: getRouteSeo({ pathname, purchase }) };
+    }),
     ...POLICY_DOCUMENTS.map(policy => {
       const pathname = '/policy/' + policy.id;
       return { pathname, seo: getRouteSeo({ pathname, policy }) };

@@ -2,7 +2,7 @@
 
 [Desktop preview](docs/desktop.png) · [Mobile preview](docs/mobile.png)
 
-The homepage lists India-server accounts directly. Search by UID, level or item. Saved listings use browser storage. Buy Now opens a form and prepares a WhatsApp message. The customer reviews it and taps Send. The storefront does not store form data. The storefront does not take payments.
+The homepage lists India-server accounts directly. Search by UID, level or item. Saved listings use browser storage. Buy Now opens a dedicated /buy/<listing-id> page with an account summary and contact form. Continue to WhatsApp prepares a message. The customer reviews it and taps Send. The storefront does not store form data. The storefront does not take payments.
 
 ## Run locally
 
