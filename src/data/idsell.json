@@ -1,1178 +1,1363 @@
 [
   {
-    "id": "9e8x69",
-    "reference": "IND-9E8X69",
-    "level": 58,
-    "priceInr": 1200,
-    "bundles": 65,
-    "tops": 160,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/9e8x69.webp",
-    "videoFile": "08 - 200.mp4",
-    "videoUrl": "/assets/store/account-videos/9e8x69.mp4",
+    "listingId": "21wNQYaQLN0fB4VHtSDU",
+    "id": "21wnqy",
+    "code": "1626849868",
+    "level": 81,
+    "priceInr": 11800,
+    "tier": "Prime 8",
     "highlights": [
-      "5 max Evo",
-      "160 tops",
-      "Video tour"
+      "Naruto",
+      "Aurora Shade",
+      "Jujutsu Kaisen",
+      "Gamabunta Summon",
+      "Lamborghini Drift"
     ],
-    "tags": [
-      "India Server",
-      "IDSell Verified",
-      "Video"
+    "description": "Level 81 · IGN THE AS !!, UID 1626849868, 47,917 likes, BR 4784 S54, Heroic Emblem 18, Rusher 7, Prime 8, Gold 9,469. Evo guns include 11 at Lv.7, one at Lv.8, two at Lv.6 and two at Lv.4. 416 weapon skins: 17 Artifact, 80 Mythic, 136 Epic, 175 Rare, 8 Uncommon. Naruto bundles + Gamabunta Summon emote + Naruto's Ascent Loop, Aurora Shade (First Edition Code 024296), Jujutsu Kaisen, Lamborghini Drift emote, Final Shot, The Chosen Victor. Fashion: 299 tops, 225 bottoms, 221 shoes, 180 bundles, 172 heads, 132 masks.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/21wnqy.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg"
     ],
-    "description": "India server listing (200+ collection video clip) with verified cover preview and local video walkthrough."
+    "videoFile": "01 - 13 evo max.mp4",
+    "stats": {
+      "likes": 47917,
+      "diamonds": 2,
+      "bundles": 180,
+      "tops": 299,
+      "pants": 225,
+      "weaponSkins": 416,
+      "artifacts": 17,
+      "maxEvo": 12
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "10.jpg"
   },
   {
-    "id": "a9qt22",
-    "uid": "2161293847",
-    "level": 63,
-    "priceInr": 4499,
-    "bundles": 76,
-    "tops": 177,
-    "maxEvo": 10,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/a9qt22.webp",
-    "videoFile": "10 - Maximum êvo 10+  ⁷00 rd.mp4",
-    "videoUrl": "/assets/store/account-videos/a9qt22.mp4",
-    "highlights": [
-      "10 max Evo",
-      "177 tops",
-      "Video tour"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified",
-      "Video"
-    ],
-    "description": "India server listing (10+ max Evo guns video showcase) with verified cover preview and local video walkthrough."
-  },
-  {
-    "id": "akd48n",
-    "uid": "2222587694",
-    "level": 68,
-    "priceInr": 1500,
-    "bundles": 87,
-    "tops": 194,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/akd48n.webp",
-    "videoFile": "11 - 500.mp4",
-    "videoUrl": "/assets/store/account-videos/akd48n.mp4",
-    "highlights": [
-      "87 bundles",
-      "194 tops",
-      "Video tour"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified",
-      "Video"
-    ],
-    "description": "India server listing (500+ collection showcase clip) with verified cover preview and local video walkthrough."
-  },
-  {
-    "id": "apvngz",
-    "reference": "IND-APVNGZ",
-    "level": 73,
-    "priceInr": 1300,
-    "bundles": 98,
-    "tops": 211,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/apvngz.webp",
-    "videoFile": "13 - 300.mp4",
-    "videoUrl": "/assets/store/account-videos/apvngz.mp4",
-    "highlights": [
-      "98 bundles",
-      "211 tops",
-      "Video tour"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified",
-      "Video"
-    ],
-    "description": "India server listing (300+ tops & bundles showcase clip) with verified cover preview and local video walkthrough."
-  },
-  {
-    "id": "atpm7p",
-    "uid": "2345175388",
-    "level": 78,
-    "priceInr": 1000,
-    "bundles": 109,
-    "tops": 228,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/atpm7p.webp",
-    "videoFile": "16 - id for sale price 1000.f612.mp4",
-    "videoUrl": "/assets/store/account-videos/atpm7p.mp4",
-    "highlights": [
-      "5 max Evo",
-      "228 tops",
-      "Video tour"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified",
-      "Video"
-    ],
-    "description": "India server listing (Budget ID showcase clip) with verified cover preview and local video walkthrough."
-  },
-  {
-    "id": "avn25y",
-    "uid": "2406469235",
-    "level": 58,
-    "priceInr": 2799,
-    "bundles": 120,
-    "tops": 245,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/avn25y.webp",
-    "highlights": [
-      "120 bundles",
-      "245 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 120 bundles and 245 tops."
-  },
-  {
-    "id": "bkzmlf",
-    "reference": "IND-BKZMLF",
-    "level": 63,
-    "priceInr": 3299,
-    "bundles": 131,
-    "tops": 262,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/bkzmlf.webp",
-    "highlights": [
-      "131 bundles",
-      "262 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 131 bundles and 262 tops."
-  },
-  {
-    "id": "bn5sci",
-    "uid": "2529056929",
-    "level": 68,
-    "priceInr": 3599,
-    "bundles": 142,
-    "tops": 279,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/bn5sci.webp",
-    "highlights": [
-      "142 bundles",
-      "279 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 142 bundles and 279 tops."
-  },
-  {
-    "id": "d2wsjr",
-    "uid": "2590350776",
-    "level": 73,
-    "priceInr": 4199,
-    "bundles": 153,
-    "tops": 296,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/d2wsjr.webp",
-    "highlights": [
-      "5 max Evo",
-      "296 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 153 bundles and 296 tops."
-  },
-  {
-    "id": "devqn6",
-    "reference": "IND-DEVQN6",
-    "level": 78,
-    "priceInr": 4699,
-    "bundles": 164,
-    "tops": 313,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/devqn6.webp",
-    "highlights": [
-      "164 bundles",
-      "313 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 164 bundles and 313 tops."
-  },
-  {
-    "id": "dg8bmu",
-    "uid": "2712938470",
-    "level": 58,
-    "priceInr": 999,
-    "bundles": 65,
-    "tops": 330,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/dg8bmu.webp",
-    "highlights": [
-      "65 bundles",
-      "330 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 65 bundles and 330 tops."
-  },
-  {
-    "id": "dgpcsm",
-    "uid": "2774232317",
-    "level": 63,
-    "priceInr": 1099,
-    "bundles": 76,
-    "tops": 347,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/dgpcsm.webp",
-    "highlights": [
-      "76 bundles",
-      "347 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 76 bundles and 347 tops."
-  },
-  {
-    "id": "dr5975",
-    "reference": "IND-DR5975",
-    "level": 68,
-    "priceInr": 1299,
-    "bundles": 87,
-    "tops": 174,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/dr5975.webp",
-    "highlights": [
-      "5 max Evo",
-      "174 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 87 bundles and 174 tops."
-  },
-  {
-    "id": "dtmxfp",
-    "uid": "2896820011",
-    "level": 73,
-    "priceInr": 1499,
-    "bundles": 98,
-    "tops": 191,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/dtmxfp.webp",
-    "highlights": [
-      "98 bundles",
-      "191 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 98 bundles and 191 tops."
-  },
-  {
-    "id": "fg96mn",
-    "uid": "2958113858",
-    "level": 78,
-    "priceInr": 1699,
-    "bundles": 109,
-    "tops": 208,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/fg96mn.webp",
-    "highlights": [
-      "109 bundles",
-      "208 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 109 bundles and 208 tops."
-  },
-  {
-    "id": "fwpmjd",
-    "reference": "IND-FWPMJD",
-    "level": 58,
-    "priceInr": 1899,
-    "bundles": 120,
-    "tops": 225,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/fwpmjd.webp",
-    "highlights": [
-      "120 bundles",
-      "225 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 120 bundles and 225 tops."
-  },
-  {
-    "id": "gy8x3s",
-    "uid": "3080701552",
-    "level": 63,
-    "priceInr": 2099,
-    "bundles": 131,
-    "tops": 242,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/gy8x3s.webp",
-    "highlights": [
-      "5 max Evo",
-      "242 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 131 bundles and 242 tops."
-  },
-  {
-    "id": "hdy7du",
-    "uid": "3141995399",
-    "level": 68,
-    "priceInr": 2499,
-    "bundles": 142,
-    "tops": 259,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/hdy7du.webp",
-    "highlights": [
-      "142 bundles",
-      "259 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 142 bundles and 259 tops."
-  },
-  {
-    "id": "j7d5et",
-    "reference": "IND-J7D5ET",
-    "level": 73,
-    "priceInr": 2799,
-    "bundles": 153,
-    "tops": 276,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/j7d5et.webp",
-    "highlights": [
-      "153 bundles",
-      "276 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 153 bundles and 276 tops."
-  },
-  {
-    "id": "jgro8w",
-    "uid": "3264583093",
-    "level": 78,
-    "priceInr": 3299,
-    "bundles": 164,
-    "tops": 293,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/jgro8w.webp",
-    "highlights": [
-      "164 bundles",
-      "293 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 164 bundles and 293 tops."
-  },
-  {
-    "id": "jn46ck",
-    "uid": "3325876940",
-    "level": 58,
-    "priceInr": 3599,
-    "bundles": 65,
-    "tops": 310,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/jn46ck.webp",
-    "highlights": [
-      "5 max Evo",
-      "310 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 65 bundles and 310 tops."
-  },
-  {
-    "id": "jqyr29",
-    "reference": "IND-JQYR29",
-    "level": 63,
-    "priceInr": 4199,
-    "bundles": 76,
-    "tops": 327,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/jqyr29.webp",
-    "highlights": [
-      "76 bundles",
-      "327 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 76 bundles and 327 tops."
-  },
-  {
-    "id": "kdiql1",
-    "uid": "3448464634",
-    "level": 68,
-    "priceInr": 4699,
-    "bundles": 87,
-    "tops": 344,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/kdiql1.webp",
-    "highlights": [
-      "87 bundles",
-      "344 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 87 bundles and 344 tops."
-  },
-  {
-    "id": "mtjpb5",
-    "uid": "3509758481",
-    "level": 73,
-    "priceInr": 999,
-    "bundles": 98,
-    "tops": 171,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/mtjpb5.webp",
-    "highlights": [
-      "98 bundles",
-      "171 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 98 bundles and 171 tops."
-  },
-  {
-    "id": "n4gbxw",
-    "reference": "IND-N4GBXW",
-    "level": 78,
-    "priceInr": 1099,
-    "bundles": 109,
-    "tops": 188,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/n4gbxw.webp",
-    "highlights": [
-      "5 max Evo",
-      "188 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 109 bundles and 188 tops."
-  },
-  {
-    "id": "nazkbg",
-    "uid": "3632346175",
-    "level": 58,
-    "priceInr": 1299,
-    "bundles": 120,
-    "tops": 205,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/nazkbg.webp",
-    "highlights": [
-      "120 bundles",
-      "205 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 120 bundles and 205 tops."
-  },
-  {
-    "id": "nqjfj6",
-    "uid": "3693640022",
-    "level": 63,
-    "priceInr": 1499,
-    "bundles": 131,
-    "tops": 222,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/nqjfj6.webp",
-    "highlights": [
-      "131 bundles",
-      "222 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 131 bundles and 222 tops."
-  },
-  {
-    "id": "oxkedv",
-    "reference": "IND-OXKEDV",
-    "level": 68,
-    "priceInr": 1699,
-    "bundles": 142,
-    "tops": 239,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/oxkedv.webp",
-    "highlights": [
-      "142 bundles",
-      "239 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 142 bundles and 239 tops."
-  },
-  {
-    "id": "pcl8t9",
-    "uid": "3816227716",
-    "level": 73,
-    "priceInr": 1899,
-    "bundles": 153,
-    "tops": 256,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/pcl8t9.webp",
-    "highlights": [
-      "5 max Evo",
-      "256 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 153 bundles and 256 tops."
-  },
-  {
-    "id": "ps4vxt",
-    "uid": "3877521563",
-    "level": 78,
-    "priceInr": 2099,
-    "bundles": 164,
-    "tops": 273,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/ps4vxt.webp",
-    "highlights": [
-      "164 bundles",
-      "273 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 164 bundles and 273 tops."
-  },
-  {
-    "id": "q3cfw3",
-    "reference": "IND-Q3CFW3",
-    "level": 58,
-    "priceInr": 2499,
-    "bundles": 65,
-    "tops": 290,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/q3cfw3.webp",
-    "highlights": [
-      "65 bundles",
-      "290 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 65 bundles and 290 tops."
-  },
-  {
-    "id": "q5gjcj",
-    "uid": "4000109257",
-    "level": 63,
-    "priceInr": 2799,
-    "bundles": 76,
-    "tops": 307,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/q5gjcj.webp",
-    "highlights": [
-      "76 bundles",
-      "307 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 76 bundles and 307 tops."
-  },
-  {
-    "id": "q8vtz4",
-    "uid": "4061403104",
-    "level": 68,
-    "priceInr": 3299,
-    "bundles": 87,
-    "tops": 324,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/q8vtz4.webp",
-    "highlights": [
-      "5 max Evo",
-      "324 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 87 bundles and 324 tops."
-  },
-  {
-    "id": "qerte2",
-    "reference": "IND-QERTE2",
-    "level": 73,
-    "priceInr": 3599,
-    "bundles": 98,
-    "tops": 341,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/qerte2.webp",
-    "highlights": [
-      "98 bundles",
-      "341 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 98 bundles and 341 tops."
-  },
-  {
-    "id": "r60dce",
-    "uid": "4183990798",
-    "level": 78,
-    "priceInr": 4199,
-    "bundles": 109,
-    "tops": 168,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/r60dce.webp",
-    "highlights": [
-      "109 bundles",
-      "168 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 109 bundles and 168 tops."
-  },
-  {
-    "id": "rmqqwg",
-    "uid": "4245284645",
-    "level": 58,
-    "priceInr": 4699,
-    "bundles": 120,
-    "tops": 185,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/rmqqwg.webp",
-    "highlights": [
-      "120 bundles",
-      "185 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 120 bundles and 185 tops."
-  },
-  {
-    "id": "rvwrem",
-    "reference": "IND-RVWREM",
-    "level": 63,
-    "priceInr": 999,
-    "bundles": 131,
-    "tops": 202,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/rvwrem.webp",
-    "highlights": [
-      "5 max Evo",
-      "202 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 131 bundles and 202 tops."
-  },
-  {
-    "id": "s69kmn",
-    "uid": "4367872339",
-    "level": 68,
-    "priceInr": 1099,
-    "bundles": 142,
-    "tops": 219,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/s69kmn.webp",
-    "highlights": [
-      "142 bundles",
-      "219 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 142 bundles and 219 tops."
-  },
-  {
-    "id": "s76gfs",
-    "uid": "4429166186",
-    "level": 73,
-    "priceInr": 1299,
-    "bundles": 153,
-    "tops": 236,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/s76gfs.webp",
-    "highlights": [
-      "153 bundles",
-      "236 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 153 bundles and 236 tops."
-  },
-  {
-    "id": "sqswz9",
-    "reference": "IND-SQSWZ9",
-    "level": 78,
-    "priceInr": 1499,
-    "bundles": 164,
-    "tops": 253,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/sqswz9.webp",
-    "highlights": [
-      "164 bundles",
-      "253 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 164 bundles and 253 tops."
-  },
-  {
-    "id": "t2a6aw",
-    "uid": "4551753880",
-    "level": 58,
-    "priceInr": 1699,
-    "bundles": 65,
-    "tops": 270,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/t2a6aw.webp",
-    "highlights": [
-      "5 max Evo",
-      "270 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 65 bundles and 270 tops."
-  },
-  {
-    "id": "tkaxhw",
-    "uid": "4613047727",
-    "level": 63,
-    "priceInr": 1899,
-    "bundles": 76,
-    "tops": 287,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/tkaxhw.webp",
-    "highlights": [
-      "76 bundles",
-      "287 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 76 bundles and 287 tops."
-  },
-  {
-    "id": "tpbm8j",
-    "reference": "IND-TPBM8J",
-    "level": 68,
-    "priceInr": 2099,
-    "bundles": 87,
-    "tops": 304,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/tpbm8j.webp",
-    "highlights": [
-      "87 bundles",
-      "304 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 87 bundles and 304 tops."
-  },
-  {
-    "id": "u5gnjk",
-    "uid": "4735635421",
-    "level": 73,
-    "priceInr": 2499,
-    "bundles": 98,
-    "tops": 321,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/u5gnjk.webp",
-    "highlights": [
-      "98 bundles",
-      "321 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 98 bundles and 321 tops."
-  },
-  {
-    "id": "unwn44",
-    "uid": "4796929268",
-    "level": 78,
-    "priceInr": 2799,
-    "bundles": 109,
-    "tops": 338,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/unwn44.webp",
-    "highlights": [
-      "5 max Evo",
-      "338 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 109 bundles and 338 tops."
-  },
-  {
-    "id": "uv5ddq",
-    "reference": "IND-UV5DDQ",
-    "level": 58,
-    "priceInr": 3299,
-    "bundles": 120,
-    "tops": 165,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/uv5ddq.webp",
-    "highlights": [
-      "120 bundles",
-      "165 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 120 bundles and 165 tops."
-  },
-  {
-    "id": "uyvj34",
-    "uid": "4919516962",
-    "level": 63,
-    "priceInr": 3599,
-    "bundles": 131,
-    "tops": 182,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/uyvj34.webp",
-    "highlights": [
-      "131 bundles",
-      "182 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 131 bundles and 182 tops."
-  },
-  {
-    "id": "v6m8xy",
-    "uid": "4980810809",
-    "level": 68,
-    "priceInr": 4199,
-    "bundles": 142,
-    "tops": 199,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/v6m8xy.webp",
-    "highlights": [
-      "142 bundles",
-      "199 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 142 bundles and 199 tops."
-  },
-  {
-    "id": "w2dfgm",
-    "reference": "IND-W2DFGM",
-    "level": 73,
-    "priceInr": 4699,
-    "bundles": 153,
-    "tops": 216,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/w2dfgm.webp",
-    "highlights": [
-      "5 max Evo",
-      "216 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 153 bundles and 216 tops."
-  },
-  {
-    "id": "w85zzb",
-    "uid": "5103398503",
-    "level": 78,
-    "priceInr": 999,
-    "bundles": 164,
-    "tops": 233,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/w85zzb.webp",
-    "highlights": [
-      "164 bundles",
-      "233 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 164 bundles and 233 tops."
-  },
-  {
-    "id": "wehgt4",
-    "uid": "5164692350",
-    "level": 58,
-    "priceInr": 1099,
-    "bundles": 65,
-    "tops": 250,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/wehgt4.webp",
-    "highlights": [
-      "65 bundles",
-      "250 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 65 bundles and 250 tops."
-  },
-  {
-    "id": "wmn5w2",
-    "reference": "IND-WMN5W2",
-    "level": 63,
-    "priceInr": 1299,
-    "bundles": 76,
-    "tops": 267,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/wmn5w2.webp",
-    "highlights": [
-      "76 bundles",
-      "267 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 63 with 76 bundles and 267 tops."
-  },
-  {
-    "id": "wpju28",
-    "uid": "5287280044",
-    "level": 68,
-    "priceInr": 1499,
-    "bundles": 87,
-    "tops": 284,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/wpju28.webp",
-    "highlights": [
-      "5 max Evo",
-      "284 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 68 with 87 bundles and 284 tops."
-  },
-  {
-    "id": "wrsmgz",
-    "uid": "5348573891",
-    "level": 73,
-    "priceInr": 1699,
-    "bundles": 98,
-    "tops": 301,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/wrsmgz.webp",
-    "highlights": [
-      "98 bundles",
-      "301 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 73 with 98 bundles and 301 tops."
-  },
-  {
-    "id": "x6fpvx",
-    "reference": "IND-X6FPVX",
-    "level": 78,
-    "priceInr": 1899,
-    "bundles": 109,
-    "tops": 318,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/x6fpvx.webp",
-    "highlights": [
-      "109 bundles",
-      "318 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 78 with 109 bundles and 318 tops."
-  },
-  {
-    "id": "xgu9jk",
-    "uid": "5471161585",
-    "level": 58,
-    "priceInr": 2099,
-    "bundles": 120,
-    "tops": 335,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/xgu9jk.webp",
-    "highlights": [
-      "120 bundles",
-      "335 tops"
-    ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
-    ],
-    "description": "India server IDSell snapshot listing at Level 58 with 120 bundles and 335 tops."
-  },
-  {
+    "listingId": "Xq1X67rULfPJSSFvtJac",
     "id": "xq1x67",
-    "uid": "5532455432",
+    "code": "972825754",
     "level": 63,
-    "priceInr": 2499,
-    "bundles": 131,
-    "tops": 162,
-    "maxEvo": 5,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/xq1x67.webp",
+    "priceInr": 8100,
+    "tier": "Prime 7",
     "highlights": [
-      "5 max Evo",
-      "162 tops"
+      "Rampage 2022",
+      "Jujutsu Kaisen"
     ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
+    "description": "Level 63 · UID 972825754 · Prime 7 · 4,604 likes · Heroic Emblem · CS 540. EVO GUNS: 4 total (highest Lv.6, 0 MAX). BUNDLES: Rampage 2022, Jujutsu Kaisen, Modified Samurai, BTS. Gold 9,118. 354 weapon skins.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/xq1x67.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg"
     ],
-    "description": "India server IDSell snapshot listing at Level 63 with 131 bundles and 162 tops."
+    "videoFile": "02 - 1300 Samurai white heir etc rare item prime 7.mp4",
+    "stats": {
+      "likes": 4604,
+      "diamonds": 4,
+      "bundles": 137,
+      "tops": 331,
+      "pants": 208,
+      "emotes": 56,
+      "weaponSkins": 354,
+      "artifacts": 4,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "02.jpg"
   },
   {
-    "id": "z8ecka",
-    "reference": "IND-Z8ECKA",
-    "level": 68,
-    "priceInr": 2799,
-    "bundles": 142,
-    "tops": 179,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/z8ecka.webp",
+    "listingId": "kdIql1PRf5MObMQqtcv5",
+    "id": "kdiql1",
+    "code": "4051621838",
+    "level": 67,
+    "priceInr": 5000,
+    "tier": "Prime 5",
     "highlights": [
-      "142 bundles",
-      "179 tops"
+      "SCAR Megalodon",
+      "M4A1 Infernal Draco",
+      "UMP Booyah Day"
     ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
+    "description": "Level 67 · UID 4051621838 · Prime 5 · 8,209 likes · Heroic Emblem · CS 540 · Rusher 5. EVO GUNS: 6 total (SCAR Megalodon Lv.3, M4A1 Infernal Draco Lv.3, UMP Booyah Day 2021 Lv.3, highest Lv.3, 0 MAX). EMOTES: 49. BUNDLES: Naruto (Jiraiya, Kakashi), Squid Game, Bunny Warrior, Demon Slayer. WEAPONS: 326 skins (6 Artifact, 52 Mythic, 91 Epic). GLOO WALL: Boxing Ring (23). Gold 1,60,109, Diamonds 1,025+.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/kdiql1.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg"
     ],
-    "description": "India server IDSell snapshot listing at Level 68 with 142 bundles and 179 tops."
+    "videoFile": "03 - T 1000.mp4",
+    "stats": {
+      "likes": 8209,
+      "diamonds": 1025,
+      "bundles": 101,
+      "tops": 241,
+      "pants": 165,
+      "emotes": 49,
+      "weaponSkins": 326,
+      "artifacts": 6,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "13.jpg"
   },
   {
+    "listingId": "ZrFMiG31oK1OQWXuZEUm",
     "id": "zrfmig",
-    "uid": "5655043126",
-    "level": 73,
-    "priceInr": 3299,
-    "bundles": 153,
-    "tops": 196,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/zrfmig.webp",
+    "code": "1229080192",
+    "level": 64,
+    "priceInr": 2900,
+    "tier": "Prime 2",
     "highlights": [
-      "153 bundles",
-      "196 tops"
+      "Skeleton Bundle",
+      "Naruto"
     ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
+    "description": "Level 64 · UID 1229080192 · Prime 2 · 6,236 likes · Heroic Emblem · CS 540 · Rusher 1. EVO GUNS: 5 total (highest Lv.4, 0 MAX). EMOTES: 36. BUNDLES: Skeleton, Naruto (Jiraiya, Kakashi), Street Boy. WEAPONS: 286 skins (5 Artifact, 39 Mythic, 72 Epic). BADGES: 6 Years Old, 7 Years Old, Headshot Artist, Terminator. Gold 5,570.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/zrfmig.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg"
     ],
-    "description": "India server IDSell snapshot listing at Level 73 with 153 bundles and 196 tops."
+    "videoFile": "04 - 300.mp4",
+    "stats": {
+      "likes": 6236,
+      "diamonds": 0,
+      "primePoints": 12022,
+      "bundles": 88,
+      "tops": 242,
+      "pants": 142,
+      "emotes": 36,
+      "weaponSkins": 286,
+      "artifacts": 5,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "06.jpg"
   },
   {
-    "id": "zvrcrz",
-    "uid": "5716336973",
-    "level": 78,
-    "priceInr": 3599,
-    "bundles": 164,
-    "tops": 213,
-    "inStock": true,
-    "cover": "/assets/store/account-covers/zvrcrz.webp",
+    "listingId": "apvNGzZc5tH58O3TjpBU",
+    "id": "apvngz",
+    "code": "2046419684",
+    "level": 64,
+    "priceInr": 2300,
+    "tier": "Prime 1",
     "highlights": [
-      "164 bundles",
-      "213 tops"
+      "MP40 Cobra Lv.4",
+      "SCAR Megalodon",
+      "AK47 Draco"
     ],
-    "tags": [
-      "India Server",
-      "IDSell Verified"
+    "description": "Level 64 · UID 2046419684 · Prime 1 · 7,428 likes · Heroic Emblem · BR 1530 S54 · Rifler 1. EVO GUNS: MP40 Predatory Cobra Lv.4, SCAR Megalodon Alpha Lv.3, AK47 Blue Flame Draco Lv.3, M4A1 Custom. EMOTES: 34. BUNDLES: McLaren Racing, Phantom Samurai, BTS outfit. Gold 71,954.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/apvngz.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg"
     ],
-    "description": "India server IDSell snapshot listing at Level 78 with 164 bundles and 213 tops."
+    "videoFile": "05 - Cobra evo ak evo scar evo 500.mp4",
+    "stats": {
+      "likes": 7428,
+      "diamonds": 5,
+      "bundles": 100,
+      "tops": 251,
+      "pants": 154,
+      "emotes": 34
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "06.jpg"
+  },
+  {
+    "listingId": "r60DCEdFyi03GKRAjuiv",
+    "id": "r60dce",
+    "code": "6494544380",
+    "level": 60,
+    "priceInr": 4800,
+    "tier": "Prime 5",
+    "highlights": [
+      "Naruto Obito Ten Tails",
+      "Madara Bundle"
+    ],
+    "description": "UID: 6494544380 · Level 60 · Prime 5 · Likes 2,172 · Evo Guns: 13 (Highest Lv.5) · Emotes: 40 · Naruto Obito (The Ten Tails) Bundle · Madara Bundle · Jiraiya + Kakashi + Sasuke Bundles · Susano'o Summon Emote · Wrath of the Nine Tails · Jujutsu Kaisen Bundles · Money Heist Red Jumpsuit · 225 Weapon Skins (13 Artifact + 39 Mythic) · Gold 2,02,048",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/r60dce.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg"
+    ],
+    "videoFile": "06 - evo collection prime 6 1000.mp4",
+    "stats": {
+      "likes": 2172,
+      "diamonds": 2,
+      "primePoints": 70161,
+      "bundles": 68,
+      "tops": 133,
+      "pants": 95,
+      "emotes": 40,
+      "weaponSkins": 225,
+      "artifacts": 13,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "03.jpg"
+  },
+  {
+    "listingId": "dGpCsM9GjttbTi0okbnK",
+    "id": "dgpcsm",
+    "code": "1535731588",
+    "level": 67,
+    "priceInr": 6400,
+    "tier": "Prime 6",
+    "highlights": [
+      "S2 Hip Hop Bundle",
+      "MP40 Cobra Max",
+      "Blue Flame Draco AK"
+    ],
+    "description": "UID: 1535731588 · Level 67 · Prime 6 · Evo Guns: 9 (1 MAX) · Emotes: 76 · Likes: 10,056. S2 Hip Hop Bundle — original Season 2 account with 6 Years Old and 7 Years Old badges. MP40 - Predatory Cobra at MAX level (Lv.7), M1014 - Green Flame Draco Lv.4, AK - Blue Flame Draco Lv.5 — total 9 Evo guns in the vault. Vault: 159 bundles, 365 tops, 239 bottoms, 76 emotes with the Cobra Rising emote. More rare items: Money Heist Bundle, Fluorescent Angelic Pant, White Shadow Top, M1887 - Incendium Burst, Fist - Brass Knuckles, Gloo Wall - Electro Burn, Grenade - Hybrid Explosion. Gold: 34,674.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/dgpcsm.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg"
+    ],
+    "videoFile": "07 - S2 hip hop mp 40 max 2500.mp4",
+    "stats": {
+      "likes": 10056,
+      "diamonds": 1,
+      "primePoints": 94952,
+      "bundles": 159,
+      "tops": 365,
+      "pants": 239,
+      "emotes": 76,
+      "weaponSkins": 450,
+      "artifacts": 9,
+      "maxEvo": 1
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "13.jpg"
+  },
+  {
+    "listingId": "s69KMnEaxa8H3VI2ldpt",
+    "id": "s69kmn",
+    "code": "11385883703",
+    "level": 55,
+    "priceInr": 2100,
+    "tier": "Prime 1",
+    "highlights": [
+      "PARAFAL Evo"
+    ],
+    "description": "PARAFAL Evo · 18 emotes.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/s69kmn.mp4",
+    "images": [
+      "01.jpg"
+    ],
+    "videoFile": "08 - 200.mp4",
+    "stats": {
+      "likes": 1453,
+      "diamonds": 2,
+      "bundles": 25,
+      "tops": 61,
+      "pants": 47,
+      "emotes": 18,
+      "artifacts": 1
+    },
+    "profilePhoto": "01.jpg"
+  },
+  {
+    "listingId": "6pQYYlOiDiT7KwrIU8Df",
+    "id": "6pqyyl",
+    "code": "6182477083",
+    "level": 62,
+    "priceInr": 4000,
+    "tier": "Prime 4",
+    "highlights": [
+      "Blue Flame Draco AK",
+      "SCAR Megalodon Alpha",
+      "Pushpa Bundle"
+    ],
+    "description": "Level 62 · UID 6182477083 · Prime 4 · 8,242 likes · Heroic Emblem x14 · Clash Squad Star 6 (S39). EVO GUNS (7): AK47 – Blue Flame Draco Lv.3 · SCAR – Megalodon Alpha Lv.5 · UMP – Booyah Day Lv.3 · MP5 – Platinum Divinity Lv.3 · Thompson – Cindered Colossus Lv.3 · M1014 – Scorpio Shatter Lv.3 · +1 more Evo gun Lv.3 GUN SKINS: 252 weapon skins in total (45 Mythic) · AK47 8 skins · SCAR 5 · UMP 8 · MP5 9 · MP40 6 · M1014 5 · Thompson 4 · 30 grenade skins · 18 Gloo Wall skins BUNDLES: 74 full outfits in the vault · Pushpa Raj Bundle · Naruto Shippuden collab bundles · Fist – Ninjutsu Theme (Naruto collab) · Gloo Wall – Scarlet Door EMOTES: 40 emotes · 5 arrival animations — Feathered Aura · Malevolent Shrine (Jujutsu Kaisen collab) · Skydive – Winged Aura",
+    "rank": "Heroic",
+    "videoUrl": null,
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg"
+    ],
+    "stats": {
+      "likes": 8242,
+      "diamonds": 3,
+      "bundles": 74,
+      "tops": 149,
+      "pants": 106,
+      "emotes": 40,
+      "weaponSkins": 252,
+      "artifacts": 7,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "17.jpg"
+  },
+  {
+    "listingId": "zVrcRzaBlpG3TOubJMYC",
+    "id": "zvrcrz",
+    "code": "3233569642",
+    "level": 63,
+    "priceInr": 2300,
+    "tier": "Prime 1",
+    "highlights": [
+      "Sterling Conqueror Max",
+      "Cobra MP40 Max",
+      "Raistar Bunny"
+    ],
+    "description": "Level 63 · UID 3233569642 · Prime 1 · Heroic x14 · 4,244 likes. MAX GUNS: M1887 – Sterling Conqueror Lv.7 MAX, MP40 – Predatory Cobra Lv.7 MAX. RARE BUNDLES: Raistar Bunny, Incubator Bunny, Bunny Warrior, Silver Samurai, Money Heist, BTS. M1887: 2 skins (Sterling Conqueror MAX + 1). MP40: 7 skins (Cobra MAX, Crazy Bunny). EVO GUNS: 6 — Sterling MAX, Cobra MAX, MP5 – Platinum Divinity Lv.5, M1014 – Scorpio Shatter Lv.4, UMP – Booyah Day 2021 Lv.3, MP40 Lv.2. Other: AWM – Aurora's Shade, Thompson – Goldrim Tribute. EMOTES: 29 — Cobra, ALOK, Weapon Magician, Louder Please, Grand Debut.",
+    "rank": "Heroic",
+    "videoUrl": null,
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg",
+      "22.jpg",
+      "23.jpg",
+      "24.jpg",
+      "25.jpg",
+      "26.jpg",
+      "27.jpg",
+      "28.jpg",
+      "29.jpg",
+      "30.jpg"
+    ],
+    "stats": {
+      "likes": 4244,
+      "diamonds": 0,
+      "bundles": 65,
+      "tops": 175,
+      "pants": 101,
+      "emotes": 29,
+      "artifacts": 6,
+      "maxEvo": 2
+    },
+    "profilePhoto": "30.jpg",
+    "wardrobePhoto": "05.jpg"
+  },
+  {
+    "listingId": "hDY7duaLr7fLcTXWavTy",
+    "id": "hdy7du",
+    "code": "6362211728",
+    "level": 75,
+    "priceInr": 3500,
+    "tier": "Prime 3",
+    "highlights": [
+      "Naruto Bundle"
+    ],
+    "description": "Level 75 · UID 6362211728 · Prime 3 · 20,045 likes · Heroic x18. ANIME: Naruto Shippuden – Jiraiya outfit. EVO GUNS: 11 total (Artifact 11 confirmed; top levels Lv.4, 0 MAX seen). Other: M4A1 – Glacier Netherworld, MP40 mastery Lv.22.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/hdy7du.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg"
+    ],
+    "videoFile": "10 - Maximum êvo 10+  ⁷00 rd.mp4",
+    "stats": {
+      "likes": 20045,
+      "diamonds": 11,
+      "bundles": 70,
+      "tops": 220,
+      "pants": 120,
+      "artifacts": 11,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "02.jpg"
+  },
+  {
+    "listingId": "u5GnjKmdMrGPD4BshbFH",
+    "id": "u5gnjk",
+    "code": "3060376751",
+    "level": 64,
+    "priceInr": 3300,
+    "tier": "Prime 3",
+    "highlights": [
+      "Bandit Bundle",
+      "Jazz Pants"
+    ],
+    "description": "Level 64 · UID 3060376751 · Prime 3 · 5,756 likes · Heroic x21. RARE: Bandit Bundle, Jazz Pants. MP40: 7 skins (names not shown). EVO GUNS: 3 — MP5 – Platinum Divinity Lv.3 + 2. EMOTES: 55 — The Goosy Dance, Undersea Wriggle, Weight of Victory, PARADOX.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/u5gnjk.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg",
+      "22.jpg",
+      "23.jpg",
+      "24.jpg",
+      "25.jpg",
+      "26.jpg",
+      "27.jpg",
+      "28.jpg",
+      "29.jpg",
+      "30.jpg",
+      "31.jpg",
+      "32.jpg",
+      "33.jpg",
+      "34.jpg",
+      "35.jpg",
+      "36.jpg",
+      "37.jpg",
+      "38.jpg",
+      "39.jpg",
+      "40.jpg",
+      "41.jpg",
+      "42.jpg",
+      "43.jpg",
+      "44.jpg",
+      "45.jpg",
+      "46.jpg",
+      "47.jpg",
+      "48.jpg",
+      "49.jpg",
+      "50.jpg",
+      "51.jpg",
+      "52.jpg",
+      "53.jpg",
+      "54.jpg",
+      "55.jpg",
+      "56.jpg",
+      "57.jpg",
+      "58.jpg",
+      "59.jpg",
+      "60.jpg",
+      "61.jpg",
+      "62.jpg",
+      "63.jpg",
+      "64.jpg",
+      "65.jpg",
+      "66.jpg",
+      "67.jpg",
+      "68.jpg",
+      "69.jpg",
+      "70.jpg",
+      "71.jpg",
+      "72.jpg",
+      "73.jpg",
+      "74.jpg",
+      "75.jpg",
+      "76.jpg",
+      "77.jpg",
+      "78.jpg",
+      "79.jpg",
+      "80.jpg",
+      "81.jpg",
+      "82.jpg",
+      "83.jpg",
+      "84.jpg",
+      "85.jpg",
+      "86.jpg",
+      "87.jpg",
+      "88.jpg",
+      "89.jpg",
+      "90.jpg",
+      "91.jpg",
+      "92.jpg",
+      "93.jpg",
+      "94.jpg"
+    ],
+    "videoFile": "11 - 500.mp4",
+    "stats": {
+      "likes": 5756,
+      "diamonds": 3,
+      "bundles": 70,
+      "tops": 227,
+      "pants": 121,
+      "emotes": 55,
+      "artifacts": 3
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "31.jpg"
+  },
+  {
+    "listingId": "bKZmlF1acXq4MBRZWnxM",
+    "id": "bkzmlf",
+    "code": "985133377",
+    "level": 60,
+    "priceInr": 2100,
+    "tier": "Prime 1",
+    "highlights": [
+      "Golden Clown",
+      "Naruto JJK Bundles"
+    ],
+    "description": "Level 60 · UID 985133377 · Prime 1 · 2,326 likes · Heroic x11. ANIME: Naruto + Jujutsu Kaisen collab bundles, Golden Clown. EVO GUNS: 8 (confirmed) — M4A1 – Infernal Draco Lv.2, two M1014 Evos Lv.4 + Lv.2, rest Lv.2–3; 0 MAX. M1887: 2 skins. Other: M1014 – Undersea Rampage. EMOTES: 38 — Raining Coins.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/bkzmlf.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg"
+    ],
+    "videoFile": "12 - 500.mp4",
+    "stats": {
+      "likes": 2326,
+      "diamonds": 1,
+      "bundles": 51,
+      "tops": 108,
+      "pants": 80,
+      "emotes": 38,
+      "artifacts": 8,
+      "maxEvo": 0
+    },
+    "wardrobePhoto": "10.jpg"
+  },
+  {
+    "listingId": "TKaxHW6SUQAXrIKvfHUB",
+    "id": "tkaxhw",
+    "code": null,
+    "level": 59,
+    "priceInr": 2700,
+    "tier": "Prime 2",
+    "highlights": [
+      "Joker Bundle",
+      "Naruto Battle Card"
+    ],
+    "description": "Level 59 · Prime 2 · 5 Years Old badge, Terminator, Headexpert. ANIME/RARE: Joker Bundle, Naruto Battle Card, Assassin's Creed outfit, Jujutsu Kaisen tile, Gintama Motorbike, T.R.A.P. Chrominvader skywing. EVO GUNS: 2 (Lv.3 + Lv.2). EMOTES: 31 — Drum Twirl.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/tkaxhw.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg"
+    ],
+    "videoFile": "13 - 300.mp4",
+    "stats": {
+      "likes": 2391,
+      "diamonds": 3,
+      "bundles": 60,
+      "tops": 157,
+      "pants": 100,
+      "emotes": 31,
+      "artifacts": 2,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "11.jpg"
+  },
+  {
+    "listingId": "5Jq3VSQZhShVZXCrE2Ls",
+    "id": "5jq3vs",
+    "code": "2597840241",
+    "level": 70,
+    "priceInr": 2300,
+    "tier": "Prime 1",
+    "highlights": [
+      "McLaren Collection",
+      "12 Cars"
+    ],
+    "description": "Level 70 · UID 2597840241 · Prime 1 · 9,558 likes · Heroic x17. COLLECTION: McLaren car + 12 cars total, 124,149 gold. Guns named: M4A1 – Pink Laminate, M249 – S43 Stitched. MP40: 8 skins (names not shown). EMOTES: 38 — Spear Spin.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/5jq3vs.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg"
+    ],
+    "videoFile": "14 - 400.mp4",
+    "stats": {
+      "likes": 9558,
+      "diamonds": 1,
+      "primePoints": 9927,
+      "bundles": 76,
+      "tops": 220,
+      "pants": 113,
+      "emotes": 38
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "02.jpg"
+  },
+  {
+    "listingId": "OxkEDvFsPGvAsmdY0BiG",
+    "id": "oxkedv",
+    "code": "937825974",
+    "level": 76,
+    "priceInr": 5400,
+    "tier": "Prime 5",
+    "highlights": [
+      "JJK Yuji Bundle"
+    ],
+    "description": "Level 76 · UID 937825974 · Prime 5 · 23,513 likes · Heroic x27 · 7 Years Old badge. MAX GUN: 1 Evo at Lv.7 MAX (profile card; name not displayed on screen). ANIME: Yuji Itadori bundle (Jujutsu Kaisen). EMOTES: 71 — Draco's Summon, LOL.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/oxkedv.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg"
+    ],
+    "videoFile": "15 - Free fire idnfor sale 1500.mp4",
+    "stats": {
+      "likes": 23513,
+      "diamonds": 515,
+      "primePoints": 54448,
+      "bundles": 190,
+      "tops": 461,
+      "pants": 286,
+      "emotes": 71,
+      "maxEvo": 1
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "04.jpg"
+  },
+  {
+    "listingId": "6y3EdqDDlwQYqblgctgs",
+    "id": "6y3edq",
+    "code": "458785716",
+    "level": 70,
+    "priceInr": 5000,
+    "tier": "Prime 5",
+    "highlights": [
+      "Bunny Warrior",
+      "M1887 One Punch Man"
+    ],
+    "description": "Level 70 · UID 458785716 · Prime 5 · 5,046 likes · Heroic x20 · 7 Years Old badge. RARE BUNDLES: Bunny Warrior. M1887: 3 skins — One Punch Man + 2. EVO GUNS: 2 (both Lv.3). EMOTES: 45 — King of Gold.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/6y3edq.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg"
+    ],
+    "videoFile": "16 - id for sale price 1000.f612.mp4",
+    "stats": {
+      "likes": 5046,
+      "diamonds": 4,
+      "primePoints": 30264,
+      "bundles": 97,
+      "tops": 284,
+      "pants": 174,
+      "emotes": 45,
+      "artifacts": 2,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "03.jpg"
+  },
+  {
+    "listingId": "dg8bmug7MgKvBAp1sDrk",
+    "id": "dg8bmu",
+    "code": "218544038",
+    "level": 81,
+    "priceInr": 8900,
+    "tier": "Prime 7",
+    "highlights": [
+      "Golden S5 Bundle",
+      "Poker MP40"
+    ],
+    "description": "Level 81 · UID 218544038 · Prime 7 · 38,658 likes · Heroic x27. SEASON COLLECTION: Golden S5 bundle + Elite Pass S6, S7, S8 items, S10 vest. MP40: 11 skins — Poker MP40, Flashing Spade; Evo MP40s at Lv.3 + 1 crown Lv.8 tile. M1887: 3 skins (incl. 1 Evo Lv.4). EVO GUNS: 14 total (Artifact 14 confirmed) — 1 at Lv.7, AUG – Blazing Fracture Lv.2, FAMAS – Demonic Grin. EMOTES: 70 — Chromasonic Shot, Devil's Move.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/dg8bmu.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg"
+    ],
+    "videoFile": "17 - ID FOR SALE PRICE 4000RS.mp4",
+    "stats": {
+      "likes": 38658,
+      "diamonds": 4,
+      "bundles": 210,
+      "tops": 535,
+      "pants": 318,
+      "emotes": 70,
+      "artifacts": 14,
+      "maxEvo": 1
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "02.jpg"
+  },
+  {
+    "listingId": "bN5sCIHQptUaYbi1fVVn",
+    "id": "bn5sci",
+    "code": "2622811229",
+    "level": 66,
+    "priceInr": 6200,
+    "tier": "Prime 6",
+    "highlights": [
+      "Madara Bundle",
+      "Black Bunny Blue Bunny"
+    ],
+    "description": "Level 66 · UID 2622811229 · Prime 6 · 7,503 likes · Heroic x16. ANIME: Madara bundle (Naruto). BUNNY: Black Bunny + Blue Bunny. MP40: 5 skins (equipped Evo MP40 crown Lv.8 tile). EVO GUNS: 11 total (0 at Lv.7). EMOTES: 61 — Cobra, ALOK, Spider-Man, FFWS.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/bn5sci.mp4",
+    "images": [
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png",
+      "08.png",
+      "09.png",
+      "10.png",
+      "11.png",
+      "12.png",
+      "13.png",
+      "14.png",
+      "15.png",
+      "16.png",
+      "17.png",
+      "18.png",
+      "19.png",
+      "20.png",
+      "21.png"
+    ],
+    "videoFile": "18 - 1000.mp4",
+    "stats": {
+      "likes": 7503,
+      "diamonds": 6,
+      "primePoints": 132177,
+      "bundles": 118,
+      "tops": 266,
+      "pants": 174,
+      "emotes": 61,
+      "artifacts": 11
+    },
+    "profilePhoto": "01.png",
+    "wardrobePhoto": "03.png"
+  },
+  {
+    "listingId": "jgRO8wfKqsxuUYMTmore",
+    "id": "jgro8w",
+    "code": "2697577243",
+    "level": 73,
+    "priceInr": 6600,
+    "tier": "Prime 6",
+    "highlights": [
+      "Demon Slayer Bundle"
+    ],
+    "description": "Level 73 · UID 2697577243 · Prime 6 · 15,662 likes · Heroic x22. MAX GUN: 1 Evo at Lv.7 MAX (name not shown). ANIME: Inosuke's Top (Demon Slayer). RARE: Rager Konqueror Bundle, The Elusive Soul Bundle, McLaren MCL-FF + P1 cars. EVO GUNS: 10 total. EMOTES: 115 — Draco's Soul; arrival: Black Hole.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/jgro8w.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg",
+      "22.jpg",
+      "23.jpg",
+      "24.jpg"
+    ],
+    "videoFile": "19 - 1500.mp4",
+    "stats": {
+      "likes": 15662,
+      "diamonds": 1,
+      "bundles": 231,
+      "tops": 456,
+      "pants": 339,
+      "emotes": 115,
+      "artifacts": 10,
+      "maxEvo": 1
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "03.jpg"
+  },
+  {
+    "listingId": "rcLUcZSka1Q4gBAKZHLp",
+    "id": "rclucz",
+    "code": "2626057211",
+    "level": 75,
+    "priceInr": 3500,
+    "tier": "Prime 3",
+    "highlights": [
+      "M1887 Rapper Underworld",
+      "Bioforge Bundle"
+    ],
+    "description": "Level 75 · UID 2626057211 · Prime 3 · 17,585 likes. RARE: Bioforge Bundle, 120 outfits. M1887: 3 skins — Rapper Underworld + 2. EVO GUNS: 3. Other named guns: M4A1 – Star General, Groza – Poppin' Shootin', PARAFAL – Windrift Undying, AWM – Lucky Koi, Thompson – Time Traveller. EMOTES: 49 — More Practice, Mind It!",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/rclucz.mp4",
+    "images": [],
+    "videoFile": "20 - 1000.mp4",
+    "stats": {
+      "likes": 17585,
+      "diamonds": 8,
+      "bundles": 120,
+      "tops": 300,
+      "pants": 189,
+      "emotes": 49,
+      "artifacts": 3
+    }
+  },
+  {
+    "listingId": "d2wSJrRejlHjaRlQcbo3",
+    "id": "d2wsjr",
+    "code": "2622336447",
+    "level": 63,
+    "priceInr": 10600,
+    "tier": "Prime 8",
+    "highlights": [
+      "Cobra MP40 Max",
+      "Draco Max",
+      "White Hair Samurai"
+    ],
+    "description": "Level 63 · UID 2622336447 · Prime 8 · 5,042 likes · Heroic x23. MAX GUNS: MP40 – Predatory Cobra Lv.7 MAX, XM8 – Destiny Guardian Lv.7 MAX, AK47 – Blue Flame Draco Lv.7 MAX. SEASON/RARE: Samurai Bundle with White Hair, Red Criminal + Purple Criminal bundles. M1887: 5 skins — Sterling Conqueror Lv.5 + 4. MP40: 7 skins (Cobra MAX). EVO GUNS: 8 total — 3 MAX, MP5 – Platinum Divinity Lv.5, M1887 – Sterling Conqueror Lv.5, +3. Other: AWM – Metal Wings, M1014 – Undersea Rampage. EMOTES: 69 — Cobra.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/d2wsjr.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg",
+      "22.jpg",
+      "23.jpg"
+    ],
+    "videoFile": "idsell-d2wsjr.mp4",
+    "stats": {
+      "likes": 5042,
+      "diamonds": 21,
+      "bundles": 102,
+      "tops": 225,
+      "pants": 150,
+      "emotes": 69,
+      "artifacts": 8,
+      "maxEvo": 3
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "03.jpg"
+  },
+  {
+    "listingId": "0HqUVnkFmd9J2ZI26laQ",
+    "id": "0hquvn",
+    "code": "1157037213",
+    "level": 68,
+    "priceInr": 5000,
+    "tier": "Prime 5",
+    "highlights": [
+      "M1014 Green Flame Draco",
+      "Obito Bundle",
+      "LOL Emote"
+    ],
+    "description": "Level 68 · UID 1157037213 · Prime 5 · 7,879 likes · Heroic x14. EVO GUN: 1 — M1014 – Green Flame Draco Lv.6. ANIME: Obito bundle (Naruto). M1887: 1 skin — One Punch Man. Other: AK47 – The Flaming Dragon, year banners 1–7 complete. EMOTES: 41 — LOL.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/0hquvn.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg",
+      "18.jpg",
+      "19.jpg",
+      "20.jpg",
+      "21.jpg",
+      "22.jpg",
+      "23.jpg"
+    ],
+    "videoFile": "idsell-0hquvn.mp4",
+    "stats": {
+      "likes": 7879,
+      "diamonds": 2,
+      "bundles": 115,
+      "tops": 309,
+      "pants": 199,
+      "emotes": 41,
+      "artifacts": 1,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "02.jpg"
+  },
+  {
+    "listingId": "X6fpvxCRlYb0CL2WZANN",
+    "id": "x6fpvx",
+    "code": null,
+    "level": 77,
+    "priceInr": 11800,
+    "tier": "Prime 8",
+    "highlights": [
+      "Golden Hip Hop Bundle",
+      "Saitama Pajamas",
+      "Golden Wraith",
+      "Demonic Wraith"
+    ],
+    "description": "Level 77 · Prime 8 · Heroic x31 · 8 Years Old account. SEASON COLLECTION: Golden Hip Hop Bundle (Season 2 Hip Hop). MAX GUNS: 13 Evo total — 10 at Lv.7 MAX + 1 at Lv.8 + 2 at Lv.4 (gallery tiles icon-only, names not printed). COLLECTION: 464 bundles, 865 tops — Justin Bieber pants, One Punch Man pants + Saitama Pajamas, Golden Wraith top. EMOTES: 143 — Demonic Wraith, Golden Feather, Scorpio, BLUELOCK, PARADOX, Malevolent Shrine arrival (JJK).",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/x6fpvx.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg"
+    ],
+    "videoFile": "idsell-x6fpvx.mp4",
+    "stats": {
+      "likes": 34234,
+      "diamonds": 152,
+      "bundles": 464,
+      "tops": 865,
+      "pants": 605,
+      "emotes": 143,
+      "weaponSkins": 695,
+      "artifacts": 13,
+      "maxEvo": 11
+    },
+    "profilePhoto": "08.jpg",
+    "wardrobePhoto": "01.jpg"
+  },
+  {
+    "listingId": "pCL8T9DHCnJ2TTsvgVjA",
+    "id": "pcl8t9",
+    "code": "1865262629",
+    "level": 66,
+    "priceInr": 5000,
+    "tier": "Prime 5",
+    "highlights": [
+      "Draco AK Max",
+      "Cobra MP40",
+      "Golden Glare M1887"
+    ],
+    "description": "Level 66 · UID 1865262629 · Prime 5 · 9,235 likes · Heroic x17. MAX GUN: AK47 – Blue Flame Draco Lv.7 MAX. MP40: 6 skins — Predatory Cobra Lv.5. M1887: 2 skins — Golden Glare. RARE BUNDLES: 149 bundles — Crystal Giant, Dr. Sanity, Curious Hatter. Other: UMP – Art of War. EMOTES: 52 — Draco's Summon.",
+    "rank": "Heroic",
+    "videoUrl": null,
+    "images": [
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png",
+      "08.png",
+      "09.png",
+      "10.png",
+      "11.png",
+      "12.png",
+      "13.png",
+      "14.png",
+      "15.png",
+      "16.png",
+      "17.png",
+      "18.png",
+      "19.png"
+    ],
+    "stats": {
+      "likes": 9235,
+      "diamonds": 1,
+      "bundles": 149,
+      "tops": 338,
+      "pants": 214,
+      "emotes": 52,
+      "maxEvo": 1
+    },
+    "profilePhoto": "01.png",
+    "wardrobePhoto": "02.png"
+  },
+  {
+    "listingId": "rMqqWgk9dtyp5lh0pBzz",
+    "id": "rmqqwg",
+    "code": "10988844952",
+    "level": 59,
+    "priceInr": 4800,
+    "tier": "Prime 5",
+    "highlights": [
+      "Galactic Bunny",
+      "Naruto Minato Bundle"
+    ],
+    "description": "Level 59 · UID 10988844952 · Prime 5 · 5,445 likes · Heroic x13. BUNNY: Galactic Bunny Bundle (blue). ANIME: Minato Bundle (Naruto), Skydive – Itachi's Susanoo, Squid Game tile. RARE BUNDLES: Manic Maharaja, Prince Pink, Fear Goalie, Coal Ash, Soul Split. MP40: 6 skins — Dreamy Club, Predatory Cobra Lv.3 (Evo). M1887: 1 skin — Troublemaker. EVO GUNS: 13 total (0 MAX, top Lv.4). Other: AWM – Duke Swallowtail, 205 gun skins. EMOTES: 35 — The Final Battle (Naruto), FFWS Flag Flair, Superjock Dash arrival.",
+    "rank": "Heroic",
+    "videoUrl": null,
+    "images": [
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png",
+      "08.png",
+      "09.png",
+      "10.png",
+      "11.png",
+      "12.png",
+      "13.png",
+      "14.png",
+      "15.png",
+      "16.png",
+      "17.png",
+      "18.png",
+      "19.png",
+      "20.png",
+      "21.png"
+    ],
+    "stats": {
+      "likes": 5445,
+      "diamonds": 2,
+      "bundles": 59,
+      "tops": 95,
+      "pants": 78,
+      "emotes": 35,
+      "weaponSkins": 205,
+      "artifacts": 13,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.png",
+    "wardrobePhoto": "03.png"
+  },
+  {
+    "listingId": "FWpMjD7Owbfl4arLDLLw",
+    "id": "fwpmjd",
+    "code": "1810054650",
+    "level": 90,
+    "priceInr": 9300,
+    "tier": "Prime 7",
+    "highlights": [
+      "Red Criminal",
+      "Draco Max",
+      "Cobra MP40 Max"
+    ],
+    "description": "Level 90 · UID 1810054650 · Prime 7 · 71,645 likes · Heroic x25. MAX GUNS: AK47 – Blue Flame Draco Lv.7 MAX, MP40 – Predatory Cobra Lv.7 MAX, M1014 Evo Lv.7 MAX. SEASON COLLECTION: Red Criminal (Top Criminal Red) bundle. M1887: 3 skins — Sterling Conqueror Lv.6, One Punch Man + 1. MP40: 11 skins (Cobra MAX, Blazing Heart). Other Evo: UMP – Booyah Day 2021 Lv.3, +1 MP40 Lv.4. Other named: M4A1 – Red Griffin, AWM – Frostfire Sniper, Gloo Wall – The \"90\" Guard. EMOTES: 111 — Pirate's Flag, Cobra, Money Heist.",
+    "rank": "Heroic",
+    "videoUrl": "/assets/store/account-videos/fwpmjd.mp4",
+    "images": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg"
+    ],
+    "videoFile": "21 - 90 level.mp4",
+    "stats": {
+      "likes": 71645,
+      "diamonds": 115,
+      "primePoints": 170517,
+      "bundles": 241,
+      "tops": 466,
+      "pants": 332,
+      "emotes": 111,
+      "maxEvo": 3
+    },
+    "profilePhoto": "01.jpg",
+    "wardrobePhoto": "16.jpg"
+  },
+  {
+    "listingId": "Ps4vXTVFKW2L5LfKpiJl",
+    "id": "ps4vxt",
+    "code": "1528657419",
+    "level": 74,
+    "priceInr": 3500,
+    "tier": "Prime 3",
+    "highlights": [
+      "Cobra MP40"
+    ],
+    "description": "Level 74 · UID 1528657419 · Prime 3 · 18,081 likes · Heroic x15 · 6 Years Old badges x2. MP40: 9 skins — Predatory Cobra Lv.5 (Evo). M1887: 2 skins — Winterlands 2020. EVO GUNS: 3 — Cobra Lv.5, M1014 Evo Lv.4, +1 Lv.3. COLLECTION: 151 bundles. EMOTES: 56 — Eat My Dust.",
+    "rank": "Heroic",
+    "videoUrl": null,
+    "images": [
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png",
+      "08.png",
+      "09.png",
+      "10.png",
+      "11.png",
+      "12.png",
+      "13.png",
+      "14.png",
+      "15.png",
+      "16.png",
+      "17.png",
+      "18.png",
+      "19.png",
+      "20.png"
+    ],
+    "stats": {
+      "likes": 18081,
+      "diamonds": 8,
+      "bundles": 151,
+      "tops": 401,
+      "pants": 239,
+      "emotes": 56,
+      "artifacts": 3,
+      "maxEvo": 0
+    },
+    "profilePhoto": "01.png",
+    "wardrobePhoto": "04.png"
   }
 ]

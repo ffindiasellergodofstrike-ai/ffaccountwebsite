@@ -1,86 +1,83 @@
+import { isIP } from 'node:net';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 
-export type ApiRequest = IncomingMessage & {
-  ip?: string;
-};
+export type ApiRequest = IncomingMessage & { body?: unknown };
 
 export class HttpError extends Error {
-  status: number;
-
+  readonly status: number;
   constructor(status: number, message: string) {
     super(message);
     this.status = status;
   }
 }
 
-export function clientIp(req: ApiRequest): string | undefined {
-  if (req.ip) return req.ip;
-  const forwarded = req.headers['x-forwarded-for'];
-  if (typeof forwarded === 'string' && forwarded.trim()) {
-    return forwarded.split(',')[0].trim();
+export function clientIp(req: ApiRequest) {
+  const vercelAddress = req.headers['x-vercel-forwarded-for'];
+  if (typeof vercelAddress === 'string') {
+    const address = vercelAddress.split(',')[0].trim();
+    if (isIP(address)) return address;
   }
-  return req.socket?.remoteAddress;
+
+  if (process.env.K_SERVICE) {
+    const cloudRunAddress = req.headers['x-forwarded-for'];
+    if (typeof cloudRunAddress === 'string') {
+      const address = cloudRunAddress.split(',')[0].trim();
+      if (isIP(address)) return address;
+    }
+  }
+
+  const remoteAddress = req.socket.remoteAddress;
+  return remoteAddress && isIP(remoteAddress) ? remoteAddress : undefined;
 }
 
-export function sameOrigin(req: ApiRequest): void {
+export async function jsonBody(req: ApiRequest): Promise<Record<string, unknown>> {
+  if (!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type'] ?? '')) {
+    throw new HttpError(415, 'Use a JSON request.');
+  }
+  let value = req.body;
+  try {
+    if (value === undefined || typeof value === 'string' || Buffer.isBuffer(value)) {
+      let raw = value === undefined ? '' : String(value);
+      if (value === undefined) {
+        for await (const chunk of req) {
+          raw += chunk.toString();
+          if (Buffer.byteLength(raw) > 8192) throw new HttpError(413, 'Request is too large.');
+        }
+      }
+      value = JSON.parse(raw);
+    }
+  } catch (error) {
+    if (error instanceof HttpError) throw error;
+    throw new HttpError(400, 'Invalid JSON request.');
+  }
+  if (!value || typeof value !== 'object' || Array.isArray(value) || Buffer.byteLength(JSON.stringify(value)) > 8192) {
+    throw new HttpError(400, 'Invalid request body.');
+  }
+  return value as Record<string, unknown>;
+}
+
+export function sameOrigin(req: ApiRequest) {
   const origin = req.headers.origin;
   const host = req.headers.host;
-  if (!origin || !host) return;
-  try {
-    const parsed = new URL(origin);
-    if (parsed.host !== host) {
-      throw new HttpError(403, 'Cross-origin request blocked.');
-    }
-  } catch (error) {
-    if (error instanceof HttpError) throw error;
-    throw new HttpError(403, 'Invalid request origin.');
+  if (req.headers['sec-fetch-site'] === 'cross-site' ||
+      (origin && origin !== `https://${host}` && !(process.env.NODE_ENV === 'development' && origin === `http://${host}`))) {
+    throw new HttpError(403, 'Open checkout from Free Fire Account Market.');
   }
 }
 
-export async function jsonBody(req: ApiRequest, maxBytes = 64_000): Promise<Record<string, unknown>> {
-  const chunks: Buffer[] = [];
-  let total = 0;
-  for await (const chunk of req) {
-    const buf = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
-    total += buf.byteLength;
-    if (total > maxBytes) {
-      throw new HttpError(413, 'Request payload too large.');
-    }
-    chunks.push(buf);
-  }
-  const raw = Buffer.concat(chunks).toString('utf8').trim();
-  if (!raw) return {};
-  try {
-    const parsed: unknown = JSON.parse(raw);
-    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-      throw new HttpError(400, 'Expected JSON object.');
-    }
-    return parsed as Record<string, unknown>;
-  } catch (error) {
-    if (error instanceof HttpError) throw error;
-    throw new HttpError(400, 'Invalid JSON body.');
-  }
-}
-
-export function api(
-  handler: (req: ApiRequest, res: ServerResponse) => Promise<unknown> | unknown,
-) {
-  return async (req: ApiRequest, res: ServerResponse): Promise<void> => {
+export function api(handler: (req: ApiRequest, res: ServerResponse) => Promise<unknown>) {
+  return async (req: ApiRequest, res: ServerResponse) => {
     res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.setHeader('X-Content-Type-Options', 'nosniff');
     try {
+      sameOrigin(req);
       const result = await handler(req, res);
-      if (res.writableEnded) return;
-      res.statusCode = 200;
-      res.setHeader('Content-Type', 'application/json; charset=utf-8');
-      res.end(JSON.stringify(result ?? {}));
+      res.end(JSON.stringify(result));
     } catch (error) {
-      if (res.writableEnded) return;
-      const status = error instanceof HttpError ? error.status : 500;
-      const message = error instanceof HttpError ? error.message : 'Internal server error.';
-      res.statusCode = status;
-      res.setHeader('Content-Type', 'application/json; charset=utf-8');
-      res.end(JSON.stringify({ error: message }));
+      if (!(error instanceof HttpError)) console.error('Store API request failed', error instanceof Error ? error.name : 'UnknownError');
+      res.statusCode = error instanceof HttpError ? error.status : 500;
+      res.end(JSON.stringify({ error: error instanceof HttpError ? error.message : 'The store service could not complete this request.' }));
     }
   };
 }

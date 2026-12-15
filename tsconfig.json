@@ -15,7 +15,7 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "types": ["node", "vite/client"]
+    "types": ["node"]
   },
   "include": ["src", "api", "server", "accountVideos.ts", "vite.config.ts"]
 }

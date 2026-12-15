@@ -1,4 +1,5 @@
 import { ArrowLeft, ArrowRight, MessageCircle, ShoppingBag } from 'lucide-react';
+import { STORE_SUPPORT_PHONE } from '../data/policies';
 import type { Account } from '../data/accountItems';
 import { price, Tier } from './HomeView';
 
@@ -36,7 +37,7 @@ export function BuyForm({item}: {item: Account}) {
           'Address: ' + get('address'), 'City / locality: ' + get('city'),
           'PIN code: ' + get('pin'), '', 'I am ready for payment.',
         ].join('\n');
-        const url = new URL('https://wa.me/919793970031');
+        const url = new URL('https://wa.me/' + STORE_SUPPORT_PHONE.replace(/\D/g, ''));
         url.searchParams.set('text', text);
         window.location.assign(url.href);
       }}>

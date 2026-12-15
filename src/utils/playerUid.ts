@@ -1,5 +1,3 @@
-export const wrongUidMessage = 'Enter a valid Free Fire India Player UID (8–12 digits).';
+export const wrongUidMessage = 'Wrong UID. Check your Free Fire Player UID and try again.';
 
-export function isPlayerUid(value: string): boolean {
-  return /^\d{8,12}$/.test(value.trim());
-}
+export const isPlayerUid = (uid: string) => /^\d{5,15}$/.test(uid) && /[1-9]/.test(uid);

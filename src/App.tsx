@@ -1,393 +1,87 @@
-import { useEffect, useMemo, useState } from 'react';
-import { ArrowUpDown, Heart, Search, SlidersHorizontal, X } from 'lucide-react';
-import { allAccounts, getListingById } from './data/catalog.ts';
-import { useSavedIds } from './hooks/useSavedIds.ts';
-import { Header, type ActiveTab } from './components/Header.tsx';
-import { HeroBanner } from './components/HeroBanner.tsx';
-import { AccountCard } from './components/AccountCard.tsx';
-import { AccountDetailModal } from './components/AccountDetailModal.tsx';
-import { Footer } from './components/Footer.tsx';
-import { BuyPage } from './pages/BuyPage.tsx';
-import { WatchPage } from './pages/WatchPage.tsx';
-import { HowToBuyPage } from './pages/HowToBuyPage.tsx';
-import { PoliciesSupportPage } from './pages/PoliciesSupportPage.tsx';
-import type { AccountListing } from './types.ts';
+import { useEffect, useState } from 'react';
+import { Headset, Heart, LayoutGrid, CircleHelp } from 'lucide-react';
+import { HomeView } from './components/HomeView';
+import { BuyForm } from './components/BuyForm';
+import { ProductDetailView } from './components/ProductDetailView';
+import { PolicyPageView } from './components/PolicyPageView';
+import { FaqPage } from './components/FaqPage';
+import { ACCOUNT_ITEMS } from './data/accountItems';
+import { POLICY_DOCUMENTS, STORE_SUPPORT_EMAIL } from './data/policies';
+import { FAQ_PATH } from './data/faq';
+import { syncRouteSeo } from './utils/seo';
 
-type SortOption = 'featured' | 'price-asc' | 'price-desc' | 'level-desc';
-
-function readPathname(): string {
-  if (typeof window === 'undefined') return '/';
-  return window.location.pathname || '/';
+const key = 'ffam:saved';
+function readSaved(): string[] {
+  try {
+    const data = JSON.parse(localStorage.getItem(key) ?? '[]');
+    return Array.isArray(data) ? ACCOUNT_ITEMS.filter(item => data.includes(item.id)).map(item => item.id) : [];
+  } catch { return []; }
 }
 
-export function App() {
-  const [pathname, setPathname] = useState<string>(() => readPathname());
-  const [searchQuery, setSearchQuery] = useState('');
-  const [sortBy, setSortBy] = useState<SortOption>('featured');
-  const [filtersOpen, setFiltersOpen] = useState(false);
-  const [maxPrice, setMaxPrice] = useState<number>(0);
-  const [minLevel, setMinLevel] = useState<number>(0);
-  const [onlyVideo, setOnlyVideo] = useState(false);
-  const [onlyEvo, setOnlyEvo] = useState(false);
-  const [selectedListing, setSelectedListing] = useState<AccountListing | null>(null);
-
-  const { savedIds, toggleSave, isSaved } = useSavedIds();
+export default function App({ pathname, search = '' }: { pathname: string; search?: string }) {
+  const product = ACCOUNT_ITEMS.find(item => pathname === '/product/' + item.id);
+  const purchase = ACCOUNT_ITEMS.find(item => pathname === '/buy/' + item.id);
+  const policy = POLICY_DOCUMENTS.find(item => pathname === '/policy/' + item.id);
+  const faq = pathname === FAQ_PATH;
+  const home = pathname === '/';
+  const savedOnly = home && new URLSearchParams(search).has('saved');
+  const [saved, setSaved] = useState<string[]>([]);
+  const [storageError, setStorageError] = useState(false);
 
   useEffect(() => {
-    const onPopState = () => {
-      setPathname(readPathname());
-      setSelectedListing(null);
+    const load = () => setSaved(readSaved());
+    load();
+    window.addEventListener('pageshow', load);
+    window.addEventListener('storage', load);
+    return () => {
+      window.removeEventListener('pageshow', load);
+      window.removeEventListener('storage', load);
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
   }, []);
-
-  const navigate = (path: string) => {
-    if (path === pathname) {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
-    }
-    window.history.pushState({}, '', path);
-    setPathname(path);
-    setSelectedListing(null);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   useEffect(() => {
-    if (pathname.startsWith('/buy/')) {
-      const id = pathname.slice('/buy/'.length).split('/')[0];
-      const item = getListingById(id);
-      document.title = item
-        ? `Buy ${item.level ? `Level ${item.level}` : item.id.toUpperCase()} | Free Fire Account Market`
-        : 'Buy Account | Free Fire Account Market';
-    } else if (pathname.startsWith('/watch/')) {
-      document.title = 'Watch Account Video | Free Fire Account Market';
-    } else if (pathname === '/saved') {
-      document.title = 'Saved Accounts | Free Fire Account Market';
-    } else if (pathname === '/how-to-buy') {
-      document.title = 'How to Buy | Free Fire Account Market';
-    } else if (pathname === '/support' || pathname === '/policies') {
-      document.title = 'Support & Store Policies | Free Fire Account Market';
-    } else {
-      document.title = 'Free Fire Account Market | India Server Listings';
-    }
-  }, [pathname]);
+    syncRouteSeo({ pathname, product, purchase, policy });
+    if (savedOnly) document.title = 'Saved accounts | Free Fire Account Market';
+  }, [pathname, product, purchase, policy, savedOnly]);
 
-  const activeTab: ActiveTab = useMemo(() => {
-    if (pathname === '/saved') return 'saved';
-    if (pathname === '/how-to-buy') return 'how-to-buy';
-    if (pathname === '/support' || pathname === '/policies') return 'support';
-    return 'accounts';
-  }, [pathname]);
-
-  const isSavedView = pathname === '/saved';
-
-  const filteredAccounts = useMemo(() => {
-    const query = searchQuery.trim().toLowerCase();
-    let list = isSavedView ? allAccounts.filter(item => savedIds.includes(item.id)) : [...allAccounts];
-
-    if (query) {
-      list = list.filter(item => {
-        const haystack = [
-          item.id,
-          item.uid ?? '',
-          item.reference ?? '',
-          item.level !== undefined ? `level ${item.level} lv.${item.level} ${item.level}` : '',
-          item.primeLevel !== undefined ? `prime ${item.primeLevel}` : '',
-          ...item.highlights,
-          ...item.tags,
-          item.description ?? '',
-        ]
-          .join(' ')
-          .toLowerCase();
-        return haystack.includes(query);
-      });
-    }
-
-    if (maxPrice > 0) {
-      list = list.filter(item => item.priceInr <= maxPrice);
-    }
-    if (minLevel > 0) {
-      list = list.filter(item => (item.level ?? 0) >= minLevel);
-    }
-    if (onlyVideo) {
-      list = list.filter(item => Boolean(item.videoUrl));
-    }
-    if (onlyEvo) {
-      list = list.filter(item => (item.maxEvo ?? 0) > 0);
-    }
-
-    list.sort((a, b) => {
-      if (sortBy === 'price-asc') return a.priceInr - b.priceInr;
-      if (sortBy === 'price-desc') return b.priceInr - a.priceInr;
-      if (sortBy === 'level-desc') return (b.level ?? 0) - (a.level ?? 0);
-      if (a.featured !== b.featured) return a.featured ? -1 : 1;
-      return 0;
-    });
-
-    return list;
-  }, [isSavedView, savedIds, searchQuery, maxPrice, minLevel, onlyVideo, onlyEvo, sortBy]);
-
-  const activeFilterCount =
-    (maxPrice > 0 ? 1 : 0) + (minLevel > 0 ? 1 : 0) + (onlyVideo ? 1 : 0) + (onlyEvo ? 1 : 0);
-
-  const clearFilters = () => {
-    setSearchQuery('');
-    setMaxPrice(0);
-    setMinLevel(0);
-    setOnlyVideo(false);
-    setOnlyEvo(false);
-  };
-
-  const renderPage = () => {
-    if (pathname.startsWith('/buy/')) {
-      const id = pathname.slice('/buy/'.length).split('/')[0];
-      return <BuyPage listingId={id} onNavigate={navigate} />;
-    }
-    if (pathname.startsWith('/watch/')) {
-      const id = pathname.slice('/watch/'.length).split('/')[0];
-      return <WatchPage listingId={id} onNavigate={navigate} />;
-    }
-    if (pathname === '/how-to-buy') {
-      return <HowToBuyPage onNavigate={navigate} />;
-    }
-    if (pathname === '/support' || pathname === '/policies') {
-      return <PoliciesSupportPage onNavigate={navigate} />;
-    }
-
-    return (
-      <>
-        {!isSavedView && <HeroBanner />}
-
-        <main className="mx-auto max-w-[1320px] px-4 py-6 sm:px-6 sm:py-8">
-          {/* Toolbar matching docs/desktop.png and docs/mobile.png */}
-          <div className="flex flex-col gap-3 sm:gap-4 lg:flex-row lg:items-center lg:justify-between">
-            <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span className="h-5 w-1.5 -skew-x-12 rounded-xs bg-rose-600" aria-hidden="true" />
-                <h2 className="font-display-condensed text-2xl font-extrabold italic tracking-tight uppercase text-slate-900 sm:text-3xl">
-                  {isSavedView ? 'SAVED ACCOUNTS' : 'ALL ACCOUNTS'}
-                </h2>
-                <span className="rounded-md bg-rose-50 px-2 py-0.5 text-xs font-bold text-rose-600 tabular-nums">
-                  {filteredAccounts.length}
-                </span>
-              </div>
-
-              {/* Mobile compact Filter + Sort controls matching docs/mobile.png */}
-              <div className="flex items-center gap-2 lg:hidden">
-                <button
-                  type="button"
-                  onClick={() => setFiltersOpen(prev => !prev)}
-                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition ${
-                    filtersOpen || activeFilterCount > 0
-                      ? 'border-rose-200 bg-rose-50 text-rose-600'
-                      : 'border-slate-200 bg-white text-slate-700'
-                  }`}
-                >
-                  <SlidersHorizontal className="h-3.5 w-3.5" />
-                  <span>Filters</span>
-                </button>
-                <div className="relative">
-                  <select
-                    aria-label="Sort listings"
-                    value={sortBy}
-                    onChange={e => setSortBy(e.target.value as SortOption)}
-                    className="appearance-none rounded-xl border border-slate-200 bg-white py-2 pr-7 pl-2.5 text-xs font-semibold text-slate-700 focus:border-rose-500 focus:outline-none"
-                  >
-                    <option value="featured">Featured</option>
-                    <option value="price-asc">Price: Low-High</option>
-                    <option value="price-desc">Price: High-Low</option>
-                    <option value="level-desc">Level: High-Low</option>
-                  </select>
-                  <ArrowUpDown className="pointer-events-none absolute top-1/2 right-2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
-              <div className="relative flex-1 sm:w-72 lg:w-80">
-                <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
-                <input
-                  type="search"
-                  value={searchQuery}
-                  onChange={e => setSearchQuery(e.target.value)}
-                  placeholder="Search UID, level or item"
-                  className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pr-3.5 pl-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-rose-500 focus:ring-2 focus:ring-rose-500/15 focus:outline-none"
-                />
-              </div>
-
-              <div className="hidden items-center gap-2.5 lg:flex">
-                <button
-                  type="button"
-                  onClick={() => setFiltersOpen(prev => !prev)}
-                  className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-2.5 text-sm font-semibold transition ${
-                    filtersOpen || activeFilterCount > 0
-                      ? 'border-rose-200 bg-rose-50 text-rose-600'
-                      : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
-                  }`}
-                >
-                  <SlidersHorizontal className="h-4 w-4" />
-                  <span>Filters</span>
-                  {activeFilterCount > 0 && (
-                    <span className="rounded-full bg-rose-600 px-1.5 py-0.2 text-[11px] text-white">
-                      {activeFilterCount}
-                    </span>
-                  )}
-                </button>
-
-                <div className="relative">
-                  <ArrowUpDown className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-500" />
-                  <select
-                    aria-label="Sort listings"
-                    value={sortBy}
-                    onChange={e => setSortBy(e.target.value as SortOption)}
-                    className="rounded-xl border border-slate-200 bg-white py-2.5 pr-8 pl-9 text-sm font-semibold text-slate-700 focus:border-rose-500 focus:outline-none"
-                  >
-                    <option value="featured">Featured</option>
-                    <option value="price-asc">Price: Low to High</option>
-                    <option value="price-desc">Price: High to Low</option>
-                    <option value="level-desc">Level: High to Low</option>
-                  </select>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Expandable Filters Panel */}
-          {filtersOpen && (
-            <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                <div>
-                  <label htmlFor="filter-price" className="block text-xs font-semibold text-slate-600">
-                    Max Budget (INR)
-                  </label>
-                  <select
-                    id="filter-price"
-                    value={maxPrice}
-                    onChange={e => setMaxPrice(Number(e.target.value))}
-                    className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800"
-                  >
-                    <option value={0}>Any price</option>
-                    <option value={1500}>Up to ₹1,500</option>
-                    <option value={2500}>Up to ₹2,500</option>
-                    <option value={4000}>Up to ₹4,000</option>
-                    <option value={6000}>Up to ₹6,000</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label htmlFor="filter-level" className="block text-xs font-semibold text-slate-600">
-                    Minimum Account Level
-                  </label>
-                  <select
-                    id="filter-level"
-                    value={minLevel}
-                    onChange={e => setMinLevel(Number(e.target.value))}
-                    className="mt-1.5 w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800"
-                  >
-                    <option value={0}>Any level</option>
-                    <option value={60}>Level 60+</option>
-                    <option value={70}>Level 70+</option>
-                    <option value={80}>Level 80+</option>
-                  </select>
-                </div>
-
-                <div className="flex items-end gap-4 sm:col-span-2 lg:justify-between">
-                  <div className="flex flex-wrap items-center gap-4 py-1.5">
-                    <label className="inline-flex cursor-pointer items-center gap-2 text-sm font-medium text-slate-700">
-                      <input
-                        type="checkbox"
-                        checked={onlyEvo}
-                        onChange={e => setOnlyEvo(e.target.checked)}
-                        className="h-4 w-4 rounded border-slate-300 text-rose-600 focus:ring-rose-500"
-                      />
-                      <span>Max Evo guns only</span>
-                    </label>
-
-                    <label className="inline-flex cursor-pointer items-center gap-2 text-sm font-medium text-slate-700">
-                      <input
-                        type="checkbox"
-                        checked={onlyVideo}
-                        onChange={e => setOnlyVideo(e.target.checked)}
-                        className="h-4 w-4 rounded border-slate-300 text-rose-600 focus:ring-rose-500"
-                      />
-                      <span>With video tour</span>
-                    </label>
-                  </div>
-
-                  {activeFilterCount > 0 && (
-                    <button
-                      type="button"
-                      onClick={clearFilters}
-                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50"
-                    >
-                      <X className="h-3.5 w-3.5" />
-                      <span>Reset</span>
-                    </button>
-                  )}
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* Account Grid */}
-          {filteredAccounts.length === 0 ? (
-            <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-10 text-center">
-              <Heart className="mx-auto h-8 w-8 text-slate-300" />
-              <h3 className="font-heading mt-3 text-lg font-bold text-slate-900">
-                {isSavedView ? 'No saved accounts yet' : 'No matching accounts found'}
-              </h3>
-              <p className="mt-1 text-sm text-slate-500">
-                {isSavedView
-                  ? 'Tap the heart icon on any listing to save it in this browser.'
-                  : 'Try clearing your search query or adjusting the level and price filters.'}
-              </p>
-              <button
-                type="button"
-                onClick={() => (isSavedView ? navigate('/') : clearFilters())}
-                className="mt-5 rounded-xl bg-rose-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-rose-700"
-              >
-                {isSavedView ? 'Browse all accounts' : 'Reset filters'}
-              </button>
-            </div>
-          ) : (
-            <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-              {filteredAccounts.map(listing => (
-                <AccountCard
-                  key={listing.id}
-                  listing={listing}
-                  saved={isSaved(listing.id)}
-                  onToggleSave={toggleSave}
-                  onSelect={item => setSelectedListing(item)}
-                />
-              ))}
-            </div>
-          )}
-        </main>
-      </>
-    );
-  };
+  function toggle(id: string) {
+    const next = saved.includes(id) ? saved.filter(value => value !== id) : [...saved, id];
+    setSaved(next);
+    try { localStorage.setItem(key, JSON.stringify(next)); }
+    catch { setStorageError(true); }
+  }
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
-      <Header activeTab={activeTab} savedCount={savedIds.length} onNavigate={navigate} />
-      <div className="flex-1">{renderPage()}</div>
-      <Footer onNavigate={navigate} />
-
-      {selectedListing && (
-        <AccountDetailModal
-          listing={selectedListing}
-          saved={isSaved(selectedListing.id)}
-          onToggleSave={toggleSave}
-          onClose={() => setSelectedListing(null)}
-          onBuyNow={id => {
-            setSelectedListing(null);
-            navigate(`/buy/${id}`);
-          }}
-        />
-      )}
-    </div>
+    <>
+      <header className="topbar">
+        <div className="store-shell top-inner">
+          <a className="wordmark" href="/">
+            <img src="/favicon.svg" width="45" height="45" alt=""/>
+            <span>Free Fire <b>Account Market</b></span>
+          </a>
+          <nav aria-label="Main">
+            <a href="/" aria-current={home && !savedOnly ? 'page' : undefined}><LayoutGrid/>Accounts</a>
+            <a href="/?saved=1" aria-current={savedOnly ? 'page' : undefined}><Heart/>Saved{saved.length > 0 && <small>{saved.length}</small>}</a>
+            <a href={FAQ_PATH} aria-current={faq ? 'page' : undefined}><CircleHelp/>How to buy</a>
+          </nav>
+          <a className="action" href="/policy/contact-support"><Headset size={18}/>Support</a>
+        </div>
+      </header>
+      {storageError && <p role="alert" className="p-3 text-center">Browser storage is disabled. Saved accounts will reset when you leave this page.</p>}
+      {home ? <HomeView saved={saved} savedOnly={savedOnly} toggle={toggle} search={search}/>
+        : product ? <ProductDetailView item={product} saved={saved.includes(product.id)} toggle={toggle}/>
+        : purchase ? <BuyForm item={purchase}/>
+        : policy ? <PolicyPageView policy={policy}/>
+        : faq ? <FaqPage/>
+        : <main className="empty"><h1>Listing not found</h1><a className="action" href="/">All accounts</a></main>}
+      <footer className="bottom">
+        <div className="store-shell">
+          <div className="flex flex-wrap gap-x-6 gap-y-3">
+            {POLICY_DOCUMENTS.map(p => <a key={p.id} href={'/policy/' + p.id}>{p.title}</a>)}
+            <a href={'mailto:' + STORE_SUPPORT_EMAIL}>{STORE_SUPPORT_EMAIL}</a>
+          </div>
+          <p>© {new Date().getFullYear()} Free Fire Account Market · Independent marketplace, unaffiliated with Garena. Account trading violates Garena’s rules and may lead to a ban.</p>
+        </div>
+      </footer>
+    </>
   );
 }
-
-export default App;

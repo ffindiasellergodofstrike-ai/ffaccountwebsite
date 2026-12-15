@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
     "start": "node server/runtime.ts",
-    "build": "vite build && node scripts/build-storefront.mjs && npm test",
+    "build": "npm run lint && vite build && node scripts/build-storefront.mjs && npm test",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs"

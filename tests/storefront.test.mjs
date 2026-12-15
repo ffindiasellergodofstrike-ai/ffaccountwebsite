@@ -18,8 +18,12 @@ test('all storefront listings have unique 6-char IDs and existing cover files', 
     seen.add(item.id);
     assert.equal(typeof item.priceInr, 'number');
     assert.ok(item.priceInr > 0);
-    const coverPath = resolve(root, 'public', item.cover.replace(/^\//, ''));
-    assert.equal(existsSync(coverPath), true, `Missing cover image for ${item.id}: ${item.cover}`);
+    if (item.images?.length === 0) {
+      assert.ok(item.videoFile && item.videoUrl, 'Missing media for ' + item.id);
+      continue;
+    }
+    const coverPath = resolve(root, 'public/assets/store/account-covers', item.id + '.webp');
+    assert.ok(existsSync(coverPath), 'Missing cover image for ' + item.id);
   }
 });
 
@@ -35,14 +39,28 @@ test('all mapped account videos exist in Data/Video and match expected URL patte
   }
 });
 
-test('dist/accounts.json exists after Vite build and omits private contact data', () => {
+test('dist/accounts.json exists after Vite build and omits private contact data', {skip: !existsSync('dist/index.html')}, () => {
   const feedPath = resolve(root, 'dist/accounts.json');
   assert.equal(existsSync(feedPath), true, 'dist/accounts.json must exist');
   const feed = JSON.parse(readFileSync(feedPath, 'utf8'));
-  assert.ok(Array.isArray(feed.accounts) && feed.accounts.length > 0);
-  for (const entry of feed.accounts) {
+  assert.ok(Array.isArray(feed));
+  assert.equal(feed.length, inventory.length + idsell.length);
+  for (const entry of feed) {
     assert.equal('loginType' in entry, false);
     assert.equal('email' in entry, false);
     assert.equal('password' in entry, false);
+  }
+});
+
+test('the video-only listing keeps its own clip and remains purchasable', () => {
+  const item = idsell.find(entry => entry.id === 'rclucz');
+  assert.ok(item);
+  assert.deepEqual(item.images, []);
+  assert.equal(item.videoFile, '20 - 1000.mp4');
+  assert.equal(item.videoUrl, '/assets/store/account-videos/rclucz.mp4');
+  if (existsSync('dist/index.html')) {
+    const page = readFileSync('dist/product/free-fire-rclucz/index.html', 'utf8');
+    assert.ok(page.includes('href="/buy/free-fire-rclucz"'));
+    assert.ok(page.includes('href="/watch.html?id=rclucz"'));
   }
 });

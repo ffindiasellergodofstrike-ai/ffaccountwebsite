@@ -1,59 +1,56 @@
 import { HttpError } from './http.ts';
 import type { VerifiedPlayer } from '../src/paymentTypes.ts';
+import { wrongUidMessage } from '../src/utils/playerUid.ts';
 
-export function privateGateway(): URL {
-  const raw = process.env.PRIVATE_GATEWAY_URL?.trim();
-  if (!raw) {
-    throw new HttpError(503, 'The UID verification service is not configured.');
-  }
+export function privateGateway() {
   try {
-    return new URL(raw);
+    const url = new URL((process.env.PRIVATE_GATEWAY_URL || '').trim());
+    if (url.protocol !== 'https:' || url.username || url.password || url.search || url.hash ||
+        (process.env.GATEWAY_SHARED_SECRET || '').length < 16) throw new Error();
+    if (url.pathname === '/') url.pathname = '/gateway';
+    return url;
   } catch {
-    throw new HttpError(503, 'The UID verification service configuration is invalid.');
+    throw new HttpError(503, 'UID verification is temporarily unavailable.');
   }
 }
 
-export function gatewayHeaders(accept = 'application/json'): Record<string, string> {
-  const headers: Record<string, string> = { Accept: accept };
-  const secret = process.env.GATEWAY_SHARED_SECRET?.trim();
-  if (secret) {
-    headers['X-Gateway-Secret'] = secret;
+export function gatewayHeaders(accept = 'application/json') {
+  return { Accept: accept, 'X-Gateway-Secret': process.env.GATEWAY_SHARED_SECRET || '' };
+}
+
+function boundedText(value: unknown, bytes: number) {
+  if (typeof value !== 'string') return '';
+  let result = '';
+  for (const c of value.trim()) {
+    if (Buffer.byteLength(result + c, 'utf8') > bytes) break;
+    result += c;
   }
-  return headers;
+  return result;
+}
+export function itemId(value: unknown): string | undefined {
+  if (typeof value !== 'string' && typeof value !== 'number') return undefined;
+  const id = String(value);
+  return /^\d{6,12}$/.test(id) ? id : undefined;
 }
 
-export function itemId(value: string | null): string | null {
-  if (!value) return null;
-  const trimmed = value.trim();
-  return /^[A-Za-z0-9_-]{1,64}$/.test(trimmed) ? trimmed : null;
-}
-
-export function normalizeProfile(uid: string, raw: unknown): VerifiedPlayer {
-  const obj = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
-  const basic = (obj.basicInfo && typeof obj.basicInfo === 'object' ? obj.basicInfo : obj) as Record<string, unknown>;
-  const profile = (obj.profileInfo && typeof obj.profileInfo === 'object' ? obj.profileInfo : {}) as Record<string, unknown>;
-  const clan = (obj.clanBasicInfo && typeof obj.clanBasicInfo === 'object' ? obj.clanBasicInfo : {}) as Record<string, unknown>;
-
-  const nickname =
-    typeof basic.nickname === 'string' && basic.nickname.trim()
-      ? basic.nickname.trim()
-      : `Player ${uid}`;
-  const level = typeof basic.level === 'number' && Number.isFinite(basic.level) ? basic.level : 1;
-  const region = typeof basic.region === 'string' && basic.region.trim() ? basic.region.trim() : 'IND';
-  const likes = typeof basic.liked === 'number' && Number.isFinite(basic.liked) ? basic.liked : undefined;
-  const headPic = basic.headPic != null ? String(basic.headPic) : undefined;
-  const clothes = Array.isArray(profile.clothes) ? profile.clothes.map(String) : undefined;
-  const clanName = typeof clan.clanName === 'string' && clan.clanName.trim() ? clan.clanName.trim() : undefined;
-
+export function normalizeProfile(uid: string, data: any): VerifiedPlayer {
+  const info = data?.basicInfo;
+  if (String(info?.region ?? '').toUpperCase() !== 'IND') throw new HttpError(404, wrongUidMessage);
+  const nickname = boundedText(info?.nickname, 160);
+  if (String(info?.accountId) !== uid || !nickname || info.level == null ||
+      !Number.isSafeInteger(Number(info.level)) || Number(info.level) < 1) {
+    throw new HttpError(502, 'The UID service did not return a matching India player profile.');
+  }
+  const headPic = itemId(info.headPic);
+  const signature = boundedText(data?.socialInfo?.signature, 240);
+  const clan = boundedText(data?.clanBasicInfo?.clanName, 120);
+  const clothes = Array.isArray(data?.profileInfo?.clothes)
+    ? [...new Set<string>(data.profileInfo.clothes.map(itemId).filter((id: string | undefined): id is string => Boolean(id)))].slice(0, 16) : [];
+  const likes = info.liked == null ? undefined : Number(info.liked);
   return {
-    uid,
-    nickname,
-    level,
-    region,
-    profileVersion: 2,
-    ...(headPic ? { headPic } : {}),
-    ...(clothes ? { clothes } : {}),
-    ...(clanName ? { clanName } : {}),
-    ...(likes !== undefined ? { likes } : {}),
+    uid, region: 'IND', nickname, level: Number(info.level), profileVersion: 2,
+    ...(likes !== undefined && Number.isSafeInteger(likes) && likes >= 0 ? { likes } : {}),
+    ...(clan ? { clan } : {}), ...(signature ? { signature } : {}),
+    ...(headPic ? { headPic } : {}), clothes,
   };
 }

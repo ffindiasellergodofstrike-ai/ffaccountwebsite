@@ -1,10 +1,7 @@
 import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import {
-  STORE_ADDRESS,
   STORE_DOMAIN,
-  STORE_GSTIN,
-  STORE_LEGAL_NAME,
   STORE_SUPPORT_EMAIL,
   STORE_SUPPORT_PHONE,
 } from '../data/policies';
@@ -77,9 +74,6 @@ export const PolicyPageView: React.FC<PolicyPageViewProps> = ({ policy }) => {
           </div>
 
           <footer className="px-6 py-4 sm:px-8 border-t border-line bg-raised space-y-2 text-xs text-subtle">
-            <p className="font-medium text-ink">{STORE_LEGAL_NAME}</p>
-            <p>{STORE_ADDRESS}</p>
-            <p>GSTIN {STORE_GSTIN}</p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
               <a href={`mailto:${STORE_SUPPORT_EMAIL}`} className="text-accent font-medium hover:underline">
                 {STORE_SUPPORT_EMAIL}
