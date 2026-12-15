@@ -22,4 +22,4 @@ Legacy player and payment service handlers remain separate from browsing. The ac
 
 ## Additional listings
 
-The IDSell import in `src/data/idsell.json` is a snapshot. It includes accounts marked in stock at import time and excludes sold and booked listings. Update availability in this file when stock changes. Each listing has a short ID for its local gallery. A listing without a public numeric UID uses a reference. Videos open on their original hosts. One entry has a video only.
+The IDSell import in `src/data/idsell.json` is a snapshot. It includes accounts marked in stock at import time and excludes sold and booked listings. Update availability in this file when stock changes. Each listing has a short ID for its local gallery. A listing without a public numeric UID uses a reference. An entry with a video only displays its player in place of the gallery. Reviewed local clips use the exact filename in `Data/Video` as `videoFile` and `/assets/store/account-videos/<id>.mp4` as `videoUrl`. Vite copies only mapped videos into the build. External MP4 links continue to use their existing hosts.

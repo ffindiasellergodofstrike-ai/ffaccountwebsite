@@ -21,7 +21,7 @@ export function ProductDetailView({item, saved, toggle}: Props) {
         {item.imageGallery.length > 0 && <AccountPhotoGallery key={item.id} photos={item.imageGallery} name={item.name}/>}
         {item.videoUrl?.startsWith('/assets/store/account-videos/') ? (
           <video
-            controls playsInline preload="none"
+            controls playsInline preload="metadata"
             aria-label={'Account video for ' + item.name}
             className={'aspect-video w-full rounded-2xl bg-black' + (item.imageGallery.length ? ' mt-4' : '')}
             src={item.videoUrl}

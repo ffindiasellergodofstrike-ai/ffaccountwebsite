@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import additions from '../src/data/idsell.json' with { type: 'json' };
 import inventory from '../src/data/accountInventory.json' with { type: 'json' };
@@ -41,8 +42,9 @@ test('additional listings have unique IDs, valid media and no duplicate UIDs', (
     assert.ok(entry.images.length || entry.videoUrl);
     if (entry.videoUrl?.startsWith('/')) {
       assert.equal(entry.videoUrl, '/assets/store/account-videos/' + entry.id + '.mp4');
-      assert.ok(existsSync('public' + entry.videoUrl));
-    } else if (entry.videoUrl) assert.match(entry.videoUrl, /^https:\/\/(?:youtu\.be|media\.idsell\.store)\//);
+      assert.ok(entry.videoFile && !/[\\/]/.test(entry.videoFile));
+      assert.ok(existsSync('Data/Video/' + entry.videoFile));
+    } else if (entry.videoUrl) assert.match(entry.videoUrl, /^https:\/\/media\.idsell\.store\//);
     for (const file of entry.images) assert.match(file, /^\d+\.(?:jpg|png)$/);
   }
 });
@@ -53,5 +55,17 @@ test('all imported photos are present in the repository', () => {
     assert.ok(existsSync('public/assets/store/account-covers/'+entry.id+'.webp'));
     const folder = 'public/assets/store/accounts/'+entry.id;
     assert.deepEqual(readdirSync(folder).sort(), [...entry.images].sort(), entry.id);
+  }
+});
+
+test('uploaded clips have unique sources and survive the build byte for byte', {skip: !existsSync('dist/index.html')}, () => {
+  const videos = additions.filter(item => item.videoFile);
+  assert.equal(new Set(videos.map(item => item.videoFile)).size, videos.length);
+  const hash = path => createHash('sha256').update(readFileSync(path)).digest('hex');
+  for (const entry of videos) {
+    assert.equal(hash('Data/Video/' + entry.videoFile), hash('dist' + entry.videoUrl));
+    const html = readFileSync('dist/product/free-fire-' + entry.id + '/index.html', 'utf8');
+    assert.ok(html.includes('<video') && html.includes(entry.videoUrl));
+    assert.ok(!html.includes('youtu.be/'));
   }
 });
