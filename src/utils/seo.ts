@@ -32,6 +32,9 @@ export function getRouteSeo({ pathname, product, purchase, policy }: RouteOption
   if (purchase) {
     title = 'Buy ' + purchase.name + ' | Free Fire Account Market';
     description = 'Review this account and prepare a purchase request for WhatsApp.';
+  } else if (cleanPath === '/proof') {
+    title = 'Customer proofs | Free Fire Account Market';
+    description = 'Browse customer photos and videos from Free Fire Account Market.';
   } else if (cleanPath === FAQ_PATH) {
     title = `${FAQ_TITLE} | Free Fire Account Market`;
     description = FAQ_DESCRIPTION;

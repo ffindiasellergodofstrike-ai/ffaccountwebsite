@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Headset, Heart, LayoutGrid, CircleHelp } from 'lucide-react';
-import { HomeView } from './components/HomeView';
+import { HomeView, ProofGallery } from './components/HomeView';
 import { BuyForm } from './components/BuyForm';
 import { ProductDetailView } from './components/ProductDetailView';
 import { PolicyPageView } from './components/PolicyPageView';
@@ -71,11 +71,13 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
         : product ? <ProductDetailView item={product} saved={saved.includes(product.id)} toggle={toggle}/>
         : purchase ? <BuyForm item={purchase}/>
         : policy ? <PolicyPageView policy={policy}/>
+        : pathname === '/proof' ? <ProofGallery standalone/>
         : faq ? <FaqPage/>
         : <main className="empty"><h1>Listing not found</h1><a className="action" href="/">All accounts</a></main>}
       <footer className="bottom">
         <div className="store-shell">
           <div className="flex flex-wrap gap-x-6 gap-y-3">
+            <a href="/proof">Customer proofs</a>
             {POLICY_DOCUMENTS.map(p => <a key={p.id} href={'/policy/' + p.id}>{p.title}</a>)}
             <a href={'mailto:' + STORE_SUPPORT_EMAIL}>{STORE_SUPPORT_EMAIL}</a>
           </div>

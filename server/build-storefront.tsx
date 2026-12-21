@@ -38,7 +38,7 @@ export async function buildStorefront() {
   }
 
   const pages: Page[] = [
-    ...['/', FAQ_PATH].map(pathname => ({pathname, seo: getRouteSeo({pathname})})),
+    ...['/', FAQ_PATH, '/proof'].map(pathname => ({pathname, seo: getRouteSeo({pathname})})),
     ...ACCOUNT_ITEMS.map(product => {
       const pathname = '/product/' + product.id;
       return { pathname, seo: getRouteSeo({ pathname, product }) };

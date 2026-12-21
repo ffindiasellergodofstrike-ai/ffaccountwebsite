@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-import { useState, useRef } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { ArrowRight, ArrowUpDown, CirclePlay, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Boxes, ThumbsUp } from 'lucide-react';
 import { ACCOUNT_ITEMS, type Account } from '../data/accountItems';
 
@@ -11,32 +11,25 @@ const paths = Object.keys(proofFiles).sort();
 const photos = paths.filter(path => !path.endsWith('.mp4'));
 const videos = paths.filter(path => path.endsWith('.mp4'));
 
-function ProofGallery() {
+export function ProofGallery({ standalone = false }: { standalone?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [selected, select] = useState<string | null>(null);
+  useEffect(() => {
+    if (standalone) select(paths[0] ?? null);
+  }, [standalone]);
   if (!paths.length) return null;
   const video = selected?.endsWith('.mp4');
   const group = video ? videos : photos;
   const index = selected ? group.indexOf(selected) : 0;
   const label = (video ? 'Video ' : 'Photo ') + (index + 1) + ' of ' + group.length;
 
-  return <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface p-3">
-    <div>
-      <h2 className="font-bold">Customer proofs</h2>
-      <p className="text-sm text-muted">{photos.length} photos · {videos.length} videos</p>
-    </div>
-    <button className="action" onClick={() => {
-      select(paths[0]);
-      dialog.current?.showModal();
-    }}><Images size={18}/>View proofs</button>
-    <dialog ref={dialog} aria-label="Customer proofs" onClose={() => select(null)}
-      className="m-auto w-[94vw] max-w-2xl rounded-2xl bg-surface p-4 text-ink backdrop:bg-black/75">
+  const viewer = <>
       <div className="pair mb-3">
         <div className="flex gap-2">
           {photos.length > 0 && <button className="field aria-pressed:text-accent" aria-pressed={!video} onClick={() => select(photos[0])}><Images size={16}/>Photos</button>}
           {videos.length > 0 && <button className="field aria-pressed:text-accent" aria-pressed={!!video} onClick={() => select(videos[0])}><CirclePlay size={16}/>Videos</button>}
         </div>
-        <button aria-label="Close proofs" className="p-2" onClick={() => dialog.current?.close()}><X/></button>
+        {standalone ? <a href="/" aria-label="Back to accounts"><X/></a> : <button aria-label="Close proofs" className="p-2" onClick={() => dialog.current?.close()}><X/></button>}
       </div>
       {selected && <>
         <div className="overflow-hidden rounded-lg bg-black">
@@ -50,6 +43,24 @@ function ProofGallery() {
           <button className="p-2 text-accent" onClick={() => select(group[(index + 1) % group.length])}>Next</button>
         </div>
       </>}
+  </>;
+  if (standalone) return <main className="mx-auto max-w-2xl p-4">
+    <h1 className="mb-4 text-2xl font-bold">Customer proofs</h1>
+    {viewer}
+  </main>;
+
+  return <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface p-3">
+    <div>
+      <h2 className="font-bold">Customer proofs</h2>
+      <p className="text-sm text-muted">{photos.length} photos · {videos.length} videos</p>
+    </div>
+    <button className="action" onClick={() => {
+      select(paths[0]);
+      dialog.current?.showModal();
+    }}><Images size={18}/>View proofs</button>
+    <dialog ref={dialog} aria-label="Customer proofs" onClose={() => select(null)}
+      className="m-auto w-[94vw] max-w-2xl rounded-2xl bg-surface p-4 text-ink backdrop:bg-black/75">
+      {viewer}
     </dialog>
   </div>;
 }
