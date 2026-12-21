@@ -81,7 +81,7 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
             {POLICY_DOCUMENTS.map(p => <a key={p.id} href={'/policy/' + p.id}>{p.title}</a>)}
             <a href={'mailto:' + STORE_SUPPORT_EMAIL}>{STORE_SUPPORT_EMAIL}</a>
           </div>
-          <p>© {new Date().getFullYear()} Free Fire Account Market · Independent marketplace, unaffiliated with Garena. Account trading violates Garena’s rules and may lead to a ban.</p>
+          <p>© {new Date().getFullYear()} Free Fire Account Market · Independent marketplace.</p>
         </div>
       </footer>
     </>

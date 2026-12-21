@@ -89,7 +89,7 @@ export const PolicyPageView: React.FC<PolicyPageViewProps> = ({ policy }) => {
                 {STORE_GRIEVANCE_EMAIL}
               </a>
             </div>
-            <p>Owner · {STORE_OWNER} · {STORE_DOMAIN} · Not affiliated with Garena</p>
+            <p>Owner · {STORE_OWNER} · {STORE_DOMAIN}</p>
           </footer>
         </article>
       </div>
