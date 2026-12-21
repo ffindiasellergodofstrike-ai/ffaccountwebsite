@@ -8,61 +8,63 @@ const proofFiles = import.meta.glob<string>('/proof/*.{jpg,jpeg,png,webp,mp4}', 
   eager: true, query: '?url', import: 'default',
 });
 const paths = Object.keys(proofFiles).sort();
-const photos = paths.filter(path => !path.endsWith('.mp4'));
-const videos = paths.filter(path => path.endsWith('.mp4'));
+function FeedbackVideo({ src, label }: { src?: string; label: string }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [nearby, setNearby] = useState(false);
+  useEffect(() => {
+    const player = ref.current;
+    if (!player || !('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setNearby(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: '300px' });
+    observer.observe(player);
+    return () => observer.disconnect();
+  }, []);
+  return <video ref={ref} className="aspect-[9/16] max-h-[78dvh] w-full object-contain"
+    aria-label={label} controls playsInline preload={nearby ? 'metadata' : 'none'}
+    src={src && src + '#t=0.1'}/>;
+}
 
 export function ProofGallery({ standalone = false }: { standalone?: boolean }) {
-  const dialog = useRef<HTMLDialogElement>(null);
-  const [selected, select] = useState<string | null>(null);
-  useEffect(() => {
-    if (standalone) select(paths[0] ?? null);
-  }, [standalone]);
+  // The prerender server resolves assets differently from the production client.
+  const [ready, setReady] = useState(false);
+  useEffect(() => { if (standalone) setReady(true); }, [standalone]);
   if (!paths.length) return null;
-  const video = selected?.endsWith('.mp4');
-  const group = video ? videos : photos;
-  const index = selected ? group.indexOf(selected) : 0;
-  const label = (video ? 'Video ' : 'Photo ') + (index + 1) + ' of ' + group.length;
 
-  const viewer = <>
-      <div className="pair mb-3">
-        <div className="flex gap-2">
-          {photos.length > 0 && <button className="field aria-pressed:text-accent" aria-pressed={!video} onClick={() => select(photos[0])}><Images size={16}/>Photos</button>}
-          {videos.length > 0 && <button className="field aria-pressed:text-accent" aria-pressed={!!video} onClick={() => select(videos[0])}><CirclePlay size={16}/>Videos</button>}
-        </div>
-        {standalone ? <a href="/" aria-label="Back to accounts"><X/></a> : <button aria-label="Close proofs" className="p-2" onClick={() => dialog.current?.close()}><X/></button>}
-      </div>
-      {selected && <>
-        <div className="overflow-hidden rounded-lg bg-black">
-          {video
-            ? <video key={selected} className="h-[58dvh] w-full object-contain" aria-label={label} src={proofFiles[selected]} controls playsInline preload="metadata"/>
-            : <a href={proofFiles[selected]} target="_blank" rel="noopener noreferrer"><img className="h-[58dvh] w-full object-contain" src={proofFiles[selected]} alt={'Customer proof · ' + label}/></a>}
-        </div>
-        <div className="pair mt-3 text-sm font-bold">
-          <button className="p-2 text-accent" onClick={() => select(group[(index + group.length - 1) % group.length])}>Previous</button>
-          <span aria-live="polite">{label}</span>
-          <button className="p-2 text-accent" onClick={() => select(group[(index + 1) % group.length])}>Next</button>
-        </div>
-      </>}
-  </>;
-  if (standalone) return <main className="mx-auto max-w-2xl p-4">
-    <h1 className="mb-4 text-2xl font-bold">Customer proofs</h1>
-    {viewer}
-  </main>;
-
-  return <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface p-3">
-    <div>
-      <h2 className="font-bold">Customer proofs</h2>
-      <p className="text-sm text-muted">{photos.length} photos · {videos.length} videos</p>
+  if (!standalone) return (
+    <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4">
+      <h2 className="font-bold">Our Previous Buyer Feedback</h2>
+      <a className="action" href="/proof">Check Proof <ArrowRight size={18}/></a>
     </div>
-    <button className="action" onClick={() => {
-      select(paths[0]);
-      dialog.current?.showModal();
-    }}><Images size={18}/>View proofs</button>
-    <dialog ref={dialog} aria-label="Customer proofs" onClose={() => select(null)}
-      className="m-auto w-[94vw] max-w-2xl rounded-2xl bg-surface p-4 text-ink backdrop:bg-black/75">
-      {viewer}
-    </dialog>
-  </div>;
+  );
+
+  return (
+    <main className="mx-auto max-w-xl px-4 py-6">
+      <h1 className="text-2xl font-bold">Our Previous Buyer Feedback</h1>
+      <p className="mb-5 mt-1 font-bold text-accent">Check Proof</p>
+      <div className="grid gap-5">
+        {paths.map((path, i) => {
+          const src = ready ? proofFiles[path] : undefined;
+          const label = 'Buyer feedback ' + (i + 1);
+          return (
+            <div key={path} className="overflow-hidden rounded-xl border border-line bg-black shadow-sm">
+              {path.endsWith('.mp4') ? (
+                <FeedbackVideo src={src} label={label}/>
+              ) : (
+                <a href={src} target="_blank" rel="noopener noreferrer">
+                  <img className="aspect-[9/16] max-h-[78dvh] w-full object-contain"
+                    src={src} loading={i === 0 ? 'eager' : 'lazy'} alt={label}/>
+                </a>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </main>
+  );
 }
 
 type Props = { saved: string[]; savedOnly: boolean; toggle: (id: string) => void; search: string };
