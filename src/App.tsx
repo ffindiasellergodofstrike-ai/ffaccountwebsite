@@ -6,7 +6,7 @@ import { ProductDetailView } from './components/ProductDetailView';
 import { PolicyPageView } from './components/PolicyPageView';
 import { FaqPage } from './components/FaqPage';
 import { ACCOUNT_ITEMS } from './data/accountItems';
-import { POLICY_DOCUMENTS, STORE_SUPPORT_EMAIL } from './data/policies';
+import { POLICY_DOCUMENTS, STORE_SUPPORT_EMAIL, STORE_WHATSAPP, STORE_OWNER, STORE_GRIEVANCE_EMAIL, GRIEVANCE_LINK } from './data/policies';
 import { FAQ_PATH } from './data/faq';
 import { syncRouteSeo } from './utils/seo';
 
@@ -63,7 +63,7 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
             <a href="/?saved=1" aria-current={savedOnly ? 'page' : undefined}><Heart/>Saved{saved.length > 0 && <small>{saved.length}</small>}</a>
             <a href={FAQ_PATH} aria-current={faq ? 'page' : undefined}><CircleHelp/>How to buy</a>
           </nav>
-          <a className="action" href="/policy/contact-support"><Headset size={18}/>Support</a>
+          <a className="action" href={STORE_WHATSAPP}><Headset size={18}/>Support</a>
         </div>
       </header>
       {storageError && <p role="alert" className="p-3 text-center">Browser storage is disabled. Saved accounts will reset when you leave this page.</p>}
@@ -80,8 +80,9 @@ export default function App({ pathname, search = '' }: { pathname: string; searc
             <a href="/proof">Customer proofs</a>
             {POLICY_DOCUMENTS.map(p => <a key={p.id} href={'/policy/' + p.id}>{p.title}</a>)}
             <a href={'mailto:' + STORE_SUPPORT_EMAIL}>{STORE_SUPPORT_EMAIL}</a>
+            <a href={GRIEVANCE_LINK}>{STORE_GRIEVANCE_EMAIL}</a>
           </div>
-          <p>© {new Date().getFullYear()} Free Fire Account Market · Independent marketplace.</p>
+          <p>© {new Date().getFullYear()} Free Fire Account Market · {STORE_OWNER} · Independent marketplace.</p>
         </div>
       </footer>
     </>

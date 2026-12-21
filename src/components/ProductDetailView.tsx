@@ -74,7 +74,7 @@ export function ProductDetailView({item, saved, toggle}: Props) {
           {item.description !== item.highlights.join(' · ') && <details>
             <summary>More account details</summary><p>{item.description}</p>
           </details>}
-          <p>Check the UID and all shown items at handover. If anything is missing, report it under our <a className="underline" href="/policy/account-guarantee">account guarantee</a>.</p>
+          <p>Check the UID and all shown items at handover. If anything is missing, contact Support with the listing ID.</p>
         </>}
       </section>
     </div>

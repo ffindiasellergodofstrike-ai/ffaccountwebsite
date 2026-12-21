@@ -18,10 +18,6 @@
       "destination": "/product/:id/index.html"
     },
     {
-      "source": "/policy/:id",
-      "destination": "/policy/:id/index.html"
-    },
-    {
       "source": "/faq",
       "destination": "/faq/index.html"
     }

@@ -1,8 +1,22 @@
+import { useEffect } from 'react';
 import { ArrowLeft, ChevronDown } from 'lucide-react';
 import { FAQ_DESCRIPTION, FAQ_GROUPS, FAQ_TITLE } from '../data/faq';
 import { STORE_SUPPORT_EMAIL, STORE_SUPPORT_PHONE, STORE_WHATSAPP } from '../data/policies';
 
 export function FaqPage() {
+  useEffect(() => {
+    const openQuestion = () => {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target instanceof HTMLDetailsElement) {
+        target.open = true;
+        target.scrollIntoView({ block: 'center' });
+      }
+    };
+    openQuestion();
+    window.addEventListener('hashchange', openQuestion);
+    return () => window.removeEventListener('hashchange', openQuestion);
+  }, []);
+
   return (
     <main id="main-content" className="store-shell faq-page">
       <a href="/" className="checkout-back">

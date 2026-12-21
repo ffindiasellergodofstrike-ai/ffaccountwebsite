@@ -23,11 +23,7 @@ export function BuyForm({item}: {item: Account}) {
           <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
           <p className="mt-3 text-sm leading-relaxed text-muted">Separate refundable deposit · <strong>{price(DEPOSIT_INR)}</strong><br/>Due only after you receive the account ID and password. We start the return when the sale is final.</p>
           <p className="mt-2 text-sm">Sales are final for changes of mind.</p>
-          <div className="mt-3 flex flex-wrap gap-x-3 gap-y-2 text-sm text-accent underline">
-            <a href="/policy/terms-conditions" target="_blank" rel="noopener">Account transfer restrictions</a>
-            <a href="/policy/refund-policy" target="_blank" rel="noopener">Refund terms</a>
-            <a href="/policy/account-guarantee" target="_blank" rel="noopener">Account guarantee</a>
-          </div>
+          <a className="mt-2 inline-block text-sm text-accent underline" href="/faq#risk" target="_blank" rel="noopener">Account transfer restrictions</a>
         </div>
       </section>
       <form className="panel buyer" method="post" onSubmit={event => {
