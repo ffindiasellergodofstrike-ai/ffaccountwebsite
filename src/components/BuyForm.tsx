@@ -55,7 +55,7 @@ export function BuyForm({item}: {item: Account}) {
           <label>PIN code<input name="pin" inputMode="numeric" autoComplete="postal-code" required maxLength={6} pattern="[1-9][0-9]{5}" title="Enter a six-digit Indian PIN code"/></label>
         </div>
         <p>Review the message in WhatsApp and tap Send to share your details with the seller. No payment is taken here.</p>
-        <p>Transferring an account can lead to permanent loss of access. Review the <a className="underline" href="/policy/terms-conditions" target="_blank" rel="noopener">transfer terms</a>, <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener">payment and refund terms</a> and <a className="underline" href="/policy/account-guarantee" target="_blank" rel="noopener">account guarantee</a> before paying. Sales are final for changes of mind.</p>
+        <p>Before paying, review the <a className="underline" href="/policy/terms-conditions" target="_blank" rel="noopener">account transfer restrictions</a>, <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener">payment and refund terms</a> and <a className="underline" href="/policy/account-guarantee" target="_blank" rel="noopener">account guarantee</a>. Sales are final for changes of mind.</p>
         <button type="submit" className="action order"><MessageCircle size={19}/>Continue to WhatsApp <ArrowRight size={16}/></button>
       </form>
     </div>
