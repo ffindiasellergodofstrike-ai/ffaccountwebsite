@@ -1,6 +1,6 @@
 import { ArrowLeft, ChevronDown } from 'lucide-react';
 import { FAQ_DESCRIPTION, FAQ_GROUPS, FAQ_TITLE } from '../data/faq';
-import { STORE_SUPPORT_EMAIL, STORE_SUPPORT_PHONE } from '../data/policies';
+import { STORE_SUPPORT_EMAIL, STORE_SUPPORT_PHONE, STORE_WHATSAPP } from '../data/policies';
 
 export function FaqPage() {
   return (
@@ -35,7 +35,7 @@ export function FaqPage() {
       <section className="faq-contact">
         <h2>Need help with an order?</h2>
         <a href={`mailto:${STORE_SUPPORT_EMAIL}`}>{STORE_SUPPORT_EMAIL}</a>
-        <a href={`tel:${STORE_SUPPORT_PHONE.replace(/\s/g, '')}`}>{STORE_SUPPORT_PHONE}</a>
+        <a href={STORE_WHATSAPP}>WhatsApp {STORE_SUPPORT_PHONE}</a>
       </section>
     </main>
   );

@@ -2,6 +2,10 @@ import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import {
   STORE_DOMAIN,
+  STORE_OWNER,
+  STORE_WHATSAPP,
+  GRIEVANCE_LINK,
+  STORE_GRIEVANCE_EMAIL,
   STORE_SUPPORT_EMAIL,
   STORE_SUPPORT_PHONE,
 } from '../data/policies';
@@ -29,7 +33,7 @@ export const PolicyPageView: React.FC<PolicyPageViewProps> = ({ policy }) => {
       </div>
 
       <div className="store-shell pt-8 lg:pt-10">
-        <article className="max-w-4xl mx-auto bg-surface border border-line rounded-2xl overflow-hidden">
+        <article className="max-w-4xl mx-auto bg-surface border border-line rounded-2xl overflow-hidden [overflow-wrap:anywhere]">
           <header className="px-6 py-6 sm:px-8 sm:py-7 border-b border-line">
             <div className="flex flex-wrap items-center gap-2 text-xs text-accent font-medium mb-2">
               <span>{STORE_DOMAIN}</span>
@@ -73,16 +77,19 @@ export const PolicyPageView: React.FC<PolicyPageViewProps> = ({ policy }) => {
             ))}
           </div>
 
-          <footer className="px-6 py-4 sm:px-8 border-t border-line bg-raised space-y-2 text-xs text-subtle">
+          <footer className="px-6 py-4 sm:px-8 border-t border-line bg-raised space-y-3 text-sm text-muted">
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <a href={STORE_WHATSAPP} className="text-accent font-semibold hover:underline">
+                WhatsApp {STORE_SUPPORT_PHONE}
+              </a>
               <a href={`mailto:${STORE_SUPPORT_EMAIL}`} className="text-accent font-medium hover:underline">
                 {STORE_SUPPORT_EMAIL}
               </a>
-              <a href={`tel:${STORE_SUPPORT_PHONE.replace(/\s/g, '')}`} className="text-accent font-medium hover:underline">
-                {STORE_SUPPORT_PHONE}
+              <a href={GRIEVANCE_LINK} className="text-accent font-medium hover:underline">
+                {STORE_GRIEVANCE_EMAIL}
               </a>
             </div>
-            <p>Independent Seller · {STORE_DOMAIN} · Not affiliated with Garena</p>
+            <p>Owner · {STORE_OWNER} · {STORE_DOMAIN} · Not affiliated with Garena</p>
           </footer>
         </article>
       </div>

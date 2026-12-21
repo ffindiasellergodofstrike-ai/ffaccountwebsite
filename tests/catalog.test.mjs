@@ -135,6 +135,8 @@ test('every listing has a dedicated purchase page and a separate video player', 
     assert.doesNotMatch(buy, /<dialog|security deposit|escrow|payment gateway|24-hour refund/i);
     assert.match(buy, /noindex, nofollow/);
     assert.match(buy, /Continue to WhatsApp/);
+    assert.match(buy, /Separate refundable deposit.*₹5,000/);
+    assert.ok(buy.includes('href="/policy/account-guarantee"'));
     assert.ok(buy.includes('href="/product/' + id + '"'));
     assert.equal(buy.match(/<input /g).length, 6);
     assert.match(html, /Buy Now/);
@@ -144,7 +146,7 @@ test('every listing has a dedicated purchase page and a separate video player', 
   }
 });
 
-test('escrow and deposit details appear only in store policies', {skip: !existsSync('dist/index.html')}, () => {
+test('escrow and gateway details stay in policies, with the refundable amount disclosed before payment', {skip: !existsSync('dist/index.html')}, () => {
   for (const path of ['index.html', 'faq/index.html']) {
     const html = readFileSync('dist/' + path, 'utf8');
     assert.doesNotMatch(html, /security deposit|escrow|payment gateway|24-hour refund/i);
@@ -158,4 +160,23 @@ test('escrow and deposit details appear only in store policies', {skip: !existsS
     assert.match(html, /automatically initiate a full refund of the deposit through the payment gateway/);
     assert.match(html, /24 hours after the sale becomes final/);
   }
+});
+
+test('policies use the store domain, explain coverage and route complaints', {skip: !existsSync('dist/index.html')}, () => {
+  const policy = id => readFileSync('dist/policy/' + id + '/index.html', 'utf8');
+  for (const id of ['privacy-policy', 'independent-disclaimer', 'terms-conditions', 'delivery-policy', 'account-guarantee', 'refund-policy', 'contact-support']) {
+    const html = policy(id);
+    assert.ok(html.includes('href="https://www.freefirestores.shop/policy/' + id + '"'));
+    assert.match(html, /Nirmal Chhetri/);
+    assert.ok(html.includes('href="https://wa.me/919793970031"'));
+    assert.ok(html.includes('href="mailto:support@freefirestores.shop"'));
+    assert.ok(html.includes('href="mailto:grievance@freefirestores.shop?subject=Grievance"'));
+    assert.doesNotMatch(html, /kpindiashop|ffaccountwebsite\.vercel\.app|request a refund of the account price within 24 hours/i);
+  }
+  const guarantee = policy('account-guarantee');
+  assert.match(guarantee, /First 24 hours/);
+  assert.match(guarantee, /Lifetime account guarantee/);
+  assert.match(guarantee, /written resolution/);
+  assert.match(guarantee, /shared the account or password/);
+  assert.match(policy('refund-policy'), /cannot be cancelled or refunded for a change of mind/);
 });

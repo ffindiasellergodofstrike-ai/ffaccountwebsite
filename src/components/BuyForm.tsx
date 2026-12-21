@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRight, MessageCircle, ShoppingBag } from 'lucide-react';
-import { STORE_SUPPORT_PHONE } from '../data/policies';
+import { DEPOSIT_INR, STORE_WHATSAPP } from '../data/policies';
 import type { Account } from '../data/accountItems';
 import { price, Tier } from './HomeView';
 
@@ -21,6 +21,7 @@ export function BuyForm({item}: {item: Account}) {
           <h2>{item.level ? 'Level ' + item.level + ' account' : 'Account stock lot'}</h2>
           <p>{ref} · {item.region}</p>
           <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
+          <p className="mt-3 text-sm leading-relaxed text-muted">Separate refundable deposit · <strong>{price(DEPOSIT_INR)}</strong><br/>Due only after you receive the account ID and password. We start the return when the sale is final.</p>
         </div>
       </section>
       <form className="panel buyer" method="post" onSubmit={event => {
@@ -37,7 +38,7 @@ export function BuyForm({item}: {item: Account}) {
           'Address: ' + get('address'), 'City / locality: ' + get('city'),
           'PIN code: ' + get('pin'), '', 'I am ready for payment.',
         ].join('\n');
-        const url = new URL('https://wa.me/' + STORE_SUPPORT_PHONE.replace(/\D/g, ''));
+        const url = new URL(STORE_WHATSAPP);
         url.searchParams.set('text', text);
         window.location.assign(url.href);
       }}>
@@ -54,6 +55,7 @@ export function BuyForm({item}: {item: Account}) {
           <label>PIN code<input name="pin" inputMode="numeric" autoComplete="postal-code" required maxLength={6} pattern="[1-9][0-9]{5}" title="Enter a six-digit Indian PIN code"/></label>
         </div>
         <p>Review the message in WhatsApp and tap Send to share your details with the seller. No payment is taken here.</p>
+        <p>Sales are final for changes of mind. Review the <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener">payment and refund terms</a> and <a className="underline" href="/policy/account-guarantee" target="_blank" rel="noopener">account guarantee</a> before paying. Garena may ban traded accounts.</p>
         <button type="submit" className="action order"><MessageCircle size={19}/>Continue to WhatsApp <ArrowRight size={16}/></button>
       </form>
     </div>
