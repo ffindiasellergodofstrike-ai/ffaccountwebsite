@@ -11,9 +11,9 @@ export const GRIEVANCE_LINK = 'mailto:' + STORE_GRIEVANCE_EMAIL + '?subject=Grie
 export const DEPOSIT_INR = 5000;
 
 const lastUpdated = 'December 2026';
-const risks = {
-  heading: 'Account trading carries a risk',
-  body: 'Garena prohibits buying, selling and transferring accounts. Garena may suspend an account, and a former user may recover access. You could lose both the account and your money. Our store cannot reverse a ban or guarantee uninterrupted access.',
+const transferTerms = {
+  heading: 'Account transfers and access',
+  body: 'Garena’s rules do not allow account transfers. Garena can close a transferred account, and a previous holder may regain access through recovery settings. You could lose access and the money you paid. If this happens, contact us for a review under the account guarantee.',
 };
 const listing = {
   heading: 'What we promise at handover',
@@ -52,8 +52,8 @@ const handover = {
   body: 'We help you update the phone number, password and email or Gmail settings where the provider allows it. Ask for a video call if you need guidance, or make the changes yourself. Enter passwords and verification codes privately on your own device. Keep them off camera and out of chat.',
 };
 const safety = {
-  heading: 'Watch for recovery scams',
-  body: 'Avoid an account tied to someone else’s Gmail. Whoever controls that address may be able to take the account back. Check all linked sign-in methods and recovery contacts. Even without a Gmail link, an account can still be recovered or suspended.',
+  heading: 'Check the recovery settings',
+  body: 'Review every sign-in method and recovery contact before accepting the account. If you see someone else’s Gmail address or phone number, pause the handover and contact us.',
 };
 const claim = {
   heading: 'Report a problem',
@@ -73,8 +73,8 @@ export const POLICY_DOCUMENTS: PolicyDocument[] = [
     id: 'independent-disclaimer', title: 'Disclaimer', lastUpdated,
     summary: 'Free Fire Account Market is an independent store owned by ' + STORE_OWNER + '.',
     sections: [
-      {heading: 'Who operates the store', body: STORE_OWNER + ' operates ' + STORE_DOMAIN + '. The store is independent of Garena. Any guarantee on this site comes from the store. Game names, images and trademarks belong to their respective owners.'},
-      risks, safety,
+      {heading: 'Who operates the store', body: STORE_OWNER + ' operates ' + STORE_DOMAIN + '. The store is independent of Garena. Game names, images and trademarks belong to their respective owners.'},
+      safety,
       {heading: 'Buyer feedback', body: 'Previous feedback describes individual experiences. Check the current UID, inventory and recovery settings for your specific listing before paying.'},
     ],
   },
@@ -82,7 +82,7 @@ export const POLICY_DOCUMENTS: PolicyDocument[] = [
     id: 'terms-conditions', title: 'Terms & conditions', lastUpdated,
     summary: 'Check the account, total amount and delivery terms before paying. Completed sales are final for changes of mind.',
     sections: [
-      risks, listing,
+      transferTerms, listing,
       {heading: 'Before you pay', body: 'Confirm availability, the seller’s payment details and the handover time in writing. For a stock lot, confirm every included UID. Sending the form opens WhatsApp and neither reserves an account nor takes payment.'},
       deposit, depositReturn, finalSale, initial, lifetime, sharing, rights,
     ],
@@ -90,7 +90,7 @@ export const POLICY_DOCUMENTS: PolicyDocument[] = [
   {
     id: 'account-guarantee', title: 'Account guarantee', lastUpdated,
     summary: 'The first 24 hours cover setup and checks. Lifetime coverage continues after that while you keep the account private.',
-    sections: [listing, initial, lifetime, sharing, claim, grievance, risks, rights],
+    sections: [listing, initial, lifetime, sharing, claim, grievance, rights],
   },
   {
     id: 'refund-policy', title: 'Refunds & cancellations', lastUpdated,
