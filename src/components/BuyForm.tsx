@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRight, MessageCircle, ShoppingBag } from 'lucide-react';
-import { STORE_WHATSAPP } from '../data/policies';
+import { DEPOSIT_SUMMARY, DEPOSIT_TIMING, STORE_WHATSAPP } from '../data/policies';
 import type { Account } from '../data/accountItems';
 import { price, Tier } from './HomeView';
 
@@ -21,6 +21,9 @@ export function BuyForm({item}: {item: Account}) {
           <h2>{item.level ? 'Level ' + item.level + ' account' : 'Account stock lot'}</h2>
           <p>{ref} · {item.region}</p>
           <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
+          <p><strong>Separate refundable deposit</strong> · {DEPOSIT_SUMMARY}</p>
+          <p>This deposit is required only after you receive the ID and password. {DEPOSIT_TIMING}</p>
+          <p><a href="/faq#risk">Account transfer risks</a> · <a href="/policy/refund-policy">Refund policy</a></p>
           <p className="mt-2 text-sm">✅ Lifetime guarantee on every account — if it is banned, suspended or hacked while kept private on your own device, we recover it or refund the price.</p>
         </div>
       </section>
