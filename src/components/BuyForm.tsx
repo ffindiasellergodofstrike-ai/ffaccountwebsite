@@ -22,6 +22,12 @@ export function BuyForm({item}: {item: Account}) {
           <p>{ref} · {item.region}</p>
           <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
           <p className="mt-3 text-sm leading-relaxed text-muted">Separate refundable deposit · <strong>{price(DEPOSIT_INR)}</strong><br/>Due only after you receive the account ID and password. We start the return when the sale is final.</p>
+          <p className="mt-2 text-sm">Sales are final for changes of mind.</p>
+          <div className="mt-3 flex flex-wrap gap-x-3 gap-y-2 text-sm text-accent underline">
+            <a href="/policy/terms-conditions" target="_blank" rel="noopener">Account transfer restrictions</a>
+            <a href="/policy/refund-policy" target="_blank" rel="noopener">Refund terms</a>
+            <a href="/policy/account-guarantee" target="_blank" rel="noopener">Account guarantee</a>
+          </div>
         </div>
       </section>
       <form className="panel buyer" method="post" onSubmit={event => {
@@ -54,8 +60,6 @@ export function BuyForm({item}: {item: Account}) {
           <label>City / locality<input name="city" autoComplete="address-level2" required maxLength={70} pattern=".*\S.*"/></label>
           <label>PIN code<input name="pin" inputMode="numeric" autoComplete="postal-code" required maxLength={6} pattern="[1-9][0-9]{5}" title="Enter a six-digit Indian PIN code"/></label>
         </div>
-        <p>Review the message in WhatsApp and tap Send to share your details with the seller. No payment is taken here.</p>
-        <p>Before paying, review the <a className="underline" href="/policy/terms-conditions" target="_blank" rel="noopener">account transfer restrictions</a>, <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener">payment and refund terms</a> and <a className="underline" href="/policy/account-guarantee" target="_blank" rel="noopener">account guarantee</a>. Sales are final for changes of mind.</p>
         <button type="submit" className="action order"><MessageCircle size={19}/>Continue to WhatsApp <ArrowRight size={16}/></button>
       </form>
     </div>

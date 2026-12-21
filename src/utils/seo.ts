@@ -1,4 +1,4 @@
-import { FAQ_DESCRIPTION, FAQ_GROUPS, FAQ_PATH, FAQ_TITLE } from '../data/faq';
+import { FAQ_PATH, FAQ_TITLE } from '../data/faq';
 import { STORE_URL } from '../data/policies';
 import type { PolicyDocument, ShopItem } from '../types';
 
@@ -31,24 +31,13 @@ export function getRouteSeo({ pathname, product, purchase, policy }: RouteOption
 
   if (purchase) {
     title = 'Buy ' + purchase.name + ' | Free Fire Account Market';
-    description = 'Review this account and prepare a purchase request for WhatsApp.';
+    description = '';
   } else if (cleanPath === '/proof') {
     title = 'Customer proofs | Free Fire Account Market';
     description = 'Browse customer photos and videos from Free Fire Account Market.';
   } else if (cleanPath === FAQ_PATH) {
     title = `${FAQ_TITLE} | Free Fire Account Market`;
-    description = FAQ_DESCRIPTION;
-    schema = {
-      ...schemaContext,
-      '@type': 'FAQPage',
-      name: FAQ_TITLE,
-      inLanguage: 'en-IN',
-      mainEntity: FAQ_GROUPS.flatMap(group => group.questions.map(({ question, answer }) => ({
-        '@type': 'Question',
-        name: question,
-        acceptedAnswer: { '@type': 'Answer', text: answer },
-      }))),
-    };
+    description = 'How to browse listings and contact the seller.';
   } else if (product) {
     title = `${product.name} (₹${product.priceInr.toLocaleString('en-IN')}) | Free Fire Account Market`;
     description = `${product.name}. ${product.subtitle}. ${product.description}`.slice(0, 158);
@@ -70,8 +59,7 @@ export function getRouteSeo({ pathname, product, purchase, policy }: RouteOption
     }
   } else if (policy) {
     title = `${policy.title} | Free Fire Account Market`;
-    description = policy.summary.slice(0, 158);
-    schema = { ...schemaContext, '@type': 'WebPage', name: policy.title, description };
+    description = '';
   }
 
   return { title, description, imageUrl, imageAlt, indexable, canonicalUrl, schema };
@@ -93,12 +81,16 @@ export function routeMetaTags(seo: ReturnType<typeof getRouteSeo>) {
     { name: 'twitter:title', content: seo.title },
     { name: 'twitter:description', content: seo.description },
     { name: 'twitter:image', content: seo.imageUrl },
-  ];
+  ].filter(tag => tag.content !== '');
 }
 
 export function syncRouteSeo(options: RouteOptions) {
   const seo = getRouteSeo(options);
   document.title = seo.title;
+  if (!seo.description) {
+    document.head.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')
+      .forEach(tag => tag.remove());
+  }
 
   let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
   if (!seo.indexable) canonical?.remove();
