@@ -12,7 +12,7 @@ export const GRIEVANCE_LINK = 'mailto:' + STORE_GRIEVANCE_EMAIL + '?subject=Grie
 const lastUpdated = '21 December 2025';
 const about = {
   heading: 'About us',
-  body: STORE_OWNER + ' works in the ID selling department of Garena Official. Every account listed on this website is sold personally by ' + STORE_OWNER + ', and every deal is completed on WhatsApp.',
+  body: 'Every account listed on this website is sold personally by ' + STORE_OWNER + ', and every deal is completed on WhatsApp.',
 };
 const office = {
   heading: 'Office visits by appointment',
@@ -61,7 +61,7 @@ const payment = {
 export const POLICY_DOCUMENTS: PolicyDocument[] = [
   {
     id: 'terms-conditions', title: 'Terms and Conditions', lastUpdated,
-    summary: 'Nirmal Chhetri works in the ID selling department of Garena Official and personally sells every account listed on freefirestores.shop. Review these terms before using the website or agreeing to a purchase.',
+    summary: 'Nirmal Chhetri personally sells every account listed on freefirestores.shop. Review these terms before using the website or agreeing to a purchase.',
     sections: [
       about, request, payment, guarantee, deposit, sale, reseller, office,
       {heading: 'Changes to these terms', body: 'We may update these terms. Check the date above and keep the terms and written confirmation for your purchase.'},
