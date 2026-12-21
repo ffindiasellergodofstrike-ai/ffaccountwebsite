@@ -1,6 +1,58 @@
+/// <reference types="vite/client" />
 import { useState, useRef } from 'react';
 import { ArrowRight, ArrowUpDown, CirclePlay, ChevronDown, Heart, Images, Search, SlidersHorizontal, X, Crown, Boxes, ThumbsUp } from 'lucide-react';
 import { ACCOUNT_ITEMS, type Account } from '../data/accountItems';
+
+// Vite emits the media as separate assets and resolves their production URLs.
+const proofFiles = import.meta.glob<string>('/proof/*.{jpg,jpeg,png,webp,mp4}', {
+  eager: true, query: '?url', import: 'default',
+});
+const paths = Object.keys(proofFiles).sort();
+const photos = paths.filter(path => !path.endsWith('.mp4'));
+const videos = paths.filter(path => path.endsWith('.mp4'));
+
+function ProofGallery() {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [selected, select] = useState<string | null>(null);
+  if (!paths.length) return null;
+  const video = selected?.endsWith('.mp4');
+  const group = video ? videos : photos;
+  const index = selected ? group.indexOf(selected) : 0;
+  const label = (video ? 'Video ' : 'Photo ') + (index + 1) + ' of ' + group.length;
+
+  return <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface p-3">
+    <div>
+      <h2 className="font-bold">Customer proofs</h2>
+      <p className="text-sm text-muted">{photos.length} photos · {videos.length} videos</p>
+    </div>
+    <button className="action" onClick={() => {
+      select(paths[0]);
+      dialog.current?.showModal();
+    }}><Images size={18}/>View proofs</button>
+    <dialog ref={dialog} aria-label="Customer proofs" onClose={() => select(null)}
+      className="m-auto w-[94vw] max-w-2xl rounded-2xl bg-surface p-4 text-ink backdrop:bg-black/75">
+      <div className="pair mb-3">
+        <div className="flex gap-2">
+          {photos.length > 0 && <button className="field aria-pressed:text-accent" aria-pressed={!video} onClick={() => select(photos[0])}><Images size={16}/>Photos</button>}
+          {videos.length > 0 && <button className="field aria-pressed:text-accent" aria-pressed={!!video} onClick={() => select(videos[0])}><CirclePlay size={16}/>Videos</button>}
+        </div>
+        <button aria-label="Close proofs" className="p-2" onClick={() => dialog.current?.close()}><X/></button>
+      </div>
+      {selected && <>
+        <div className="overflow-hidden rounded-lg bg-black">
+          {video
+            ? <video key={selected} className="h-[58dvh] w-full object-contain" aria-label={label} src={proofFiles[selected]} controls playsInline preload="metadata"/>
+            : <a href={proofFiles[selected]} target="_blank" rel="noopener noreferrer"><img className="h-[58dvh] w-full object-contain" src={proofFiles[selected]} alt={'Customer proof · ' + label}/></a>}
+        </div>
+        <div className="pair mt-3 text-sm font-bold">
+          <button className="p-2 text-accent" onClick={() => select(group[(index + group.length - 1) % group.length])}>Previous</button>
+          <span aria-live="polite">{label}</span>
+          <button className="p-2 text-accent" onClick={() => select(group[(index + 1) % group.length])}>Next</button>
+        </div>
+      </>}
+    </dialog>
+  </div>;
+}
 
 type Props = { saved: string[]; savedOnly: boolean; toggle: (id: string) => void; search: string };
 const tiers = Array.from(new Set(ACCOUNT_ITEMS.map(i => i.rarityLabel))).sort().reverse();
@@ -91,6 +143,7 @@ export function HomeView({ saved, savedOnly, toggle, search }: Props) {
       </div>
     </section>}
     <section className="store-shell catalog" aria-label="Account listings">
+      {!savedOnly && <ProofGallery/>}
       <div className="toolbar">
         <div className="section-heading">
           {savedOnly ? <h1>Saved accounts</h1> : <h2>All accounts</h2>}
