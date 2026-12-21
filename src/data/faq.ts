@@ -8,7 +8,7 @@ export const FAQ_GROUPS: {title:string; questions: Question[]}[] = [
   { title: 'Finding an account', questions: [
     { id:'search', question:'How do I find an account?', answer:'Search by UID, level or inventory item. Use Filters to set a price limit, minimum level or Prime level. The heart saves a listing in your current browser.' },
     { id:'photos', question:'How can I see the inventory?', answer:'Open View details. Swipe the screenshots or use the arrows to browse them. Tap a photo to open the original in a new tab. Choose Watch Video where available to play the clip in a new tab. Ask on WhatsApp for current proof of anything important to you before buying.' },
-    { id:'who', question:'Who am I buying from?', answer:'Every account on this website is sold personally by Nirmal Chhetri, who works in the ID selling department of Garena Official. You always deal directly with the seller on WhatsApp — never with an unknown third party.' }
+    { id:'who', question:'Who am I buying from?', answer:'Every account on this website is sold personally by Nirmal Chhetri. You always deal directly with the seller on WhatsApp — never with an unknown third party.' }
   ]},
   { title: 'Contacting the seller', questions: [
     { id:'contact', question:'How do I contact the seller?', answer:'Tap Buy Now to open the purchase page. Fill in your name, email, mobile number, address, city and PIN code. Tap Continue to WhatsApp. WhatsApp opens a draft with these details — review the message and tap Send to share it with us. We receive everything only after you tap Send.' },
