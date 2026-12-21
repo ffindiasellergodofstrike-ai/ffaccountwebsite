@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRight, MessageCircle, ShoppingBag } from 'lucide-react';
-import { DEPOSIT_SUMMARY, DEPOSIT_TIMING, STORE_WHATSAPP } from '../data/policies';
+import { STORE_WHATSAPP } from '../data/policies';
 import type { Account } from '../data/accountItems';
 import { price, Tier } from './HomeView';
 
@@ -21,9 +21,7 @@ export function BuyForm({item}: {item: Account}) {
           <h2>{item.level ? 'Level ' + item.level + ' account' : 'Account stock lot'}</h2>
           <p>{ref} · {item.region}</p>
           <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
-          <p className="mt-3 text-sm leading-relaxed text-muted">Separate refundable deposit<br/><strong>{DEPOSIT_SUMMARY}</strong><br/>Due only after you receive the account ID and password. {DEPOSIT_TIMING}</p>
-          <p className="mt-2 text-sm">Sales are final for changes of mind. <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener">Refund Policy</a></p>
-          <a className="mt-2 inline-block text-sm text-accent underline" href="/faq#risk" target="_blank" rel="noopener">Account transfer restrictions</a>
+          <p className="mt-2 text-sm">✅ Lifetime guarantee on every account — if it is banned, suspended or hacked while kept private on your own device, we recover it or refund the price.</p>
         </div>
       </section>
       <form className="panel buyer" method="post" onSubmit={event => {
@@ -49,7 +47,7 @@ export function BuyForm({item}: {item: Account}) {
         <div className="contacts contact-fields">
           <label>Email address<input name="email" type="email" autoComplete="email" maxLength={120} required/></label>
           <label>Mobile number<input name="mobile" type="tel" autoComplete="tel" inputMode="tel" required
-            pattern="(?:\+91[ ]?|0)?[6-9](?:[ ]?[0-9]){9}" title="Enter an Indian mobile number with 10 digits, optionally starting with +91"/></label>
+            pattern="(?:\+91[ ]?|0)?[6-9](?:[ ]?[9-9]){9}" title="Enter an Indian mobile number with 10 digits, optionally starting with +91"/></label>
         </div>
         <label>Address<input name="address" autoComplete="street-address" required maxLength={180} pattern=".*\S.*" placeholder="House, street and area"/></label>
         <div className="contacts">
