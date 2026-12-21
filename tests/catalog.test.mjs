@@ -135,9 +135,10 @@ test('every listing has a dedicated purchase page and a separate video player', 
     assert.doesNotMatch(buy, /<dialog|security deposit|escrow|payment gateway|24-hour refund/i);
     assert.match(buy, /noindex, nofollow/);
     assert.match(buy, /Continue to WhatsApp/);
-    assert.match(buy, /Separate refundable deposit.*₹5,000/);
+    assert.match(buy, /Separate refundable deposit.*Facebook ₹5,000 · Google ₹8,000/);
     assert.ok(buy.includes('href="/faq#risk"'));
-    assert.doesNotMatch(buy + html, /href="\/policy\//);
+    assert.ok(buy.includes('href="/policy/refund-policy"'));
+    assert.match(buy, /after 7 days once the recovery change is complete/);
     assert.ok(buy.includes('href="/product/' + id + '"'));
     assert.equal(buy.match(/<input /g).length, 6);
     assert.match(html, /Buy Now/);
@@ -147,10 +148,25 @@ test('every listing has a dedicated purchase page and a separate video player', 
   }
 });
 
-test('unpublished policies have no pages, navigation links or sitemap entries', {skip: !existsSync('dist/index.html')}, () => {
-  assert.equal(existsSync('dist/policy'), false);
-  for (const path of ['index.html', 'faq/index.html', 'proof/index.html', 'sitemap.xml']) {
-    assert.ok(!readFileSync('dist/' + path, 'utf8').includes('/policy/'));
+test('the four store policies are reachable and listed in the sitemap', {skip: !existsSync('dist/index.html')}, () => {
+  const ids = ['delivery-policy', 'privacy-policy', 'refund-policy', 'terms-conditions'];
+  assert.deepEqual(readdirSync('dist/policy').sort(), ids);
+  const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
+  const home = readFileSync('dist/index.html', 'utf8');
+  for (const id of ids) {
+    const route = '/policy/' + id;
+    const html = readFileSync('dist' + route + '/index.html', 'utf8');
+    assert.ok(home.includes('href="' + route + '"'));
+    assert.ok(sitemap.includes('<loc>https://www.freefirestores.shop' + route + '</loc>'));
+    assert.ok(html.includes('href="https://wa.me/919793970031"'));
+    assert.ok(html.includes('mailto:support@freefirestores.shop'));
+    assert.ok(html.includes('mailto:grievance@freefirestores.shop'));
+    assert.doesNotMatch(html, /\[Insert|automatically sent|Garena Official|liveness video/i);
+    if (id !== 'privacy-policy') {
+      assert.match(html, /Facebook ₹5,000 · Google ₹8,000/);
+      assert.match(html, /we will refund the account price/);
+    }
+    if (id !== 'refund-policy') assert.match(html, /only when you tap Send/);
   }
 });
 
@@ -164,7 +180,7 @@ test('direct support, buyer disclosures and complaint contacts remain available'
   const faq = readFileSync('dist/faq/index.html', 'utf8');
   assert.ok(faq.includes('id="risk"'));
   assert.match(faq, /Garena does not allow account transfers/);
-  assert.match(faq, /₹5,000 refundable deposit/);
-  assert.match(faq, /written resolution/);
-  assert.match(faq, /shared the account or password/);
+  assert.match(faq, /Facebook ₹5,000 · Google ₹8,000/);
+  assert.match(faq, /we refund the account price/);
+  assert.match(faq, /Sharing, reselling/);
 });

@@ -1,3 +1,5 @@
+import { DEPOSIT_SUMMARY, DEPOSIT_TIMING } from './policies';
+
 export const FAQ_PATH = '/faq';
 export const FAQ_TITLE = 'How to buy';
 export const FAQ_DESCRIPTION = 'Check the listing, delivery terms and guarantee before you pay.';
@@ -14,8 +16,9 @@ export const FAQ_GROUPS: {title:string; questions: Question[]}[] = [
   ]},
   { title: 'Delivery and buyer protection', questions: [
     { id:'setup', question:'Can I get help setting up the account?', answer:'Yes. Ask for a video call or update your phone number, password and email yourself where supported. We hand over accounts with no Gmail address linked. Check every recovery method and keep passwords and codes private.' },
-    { id:'sale', question:'Can I change my mind after a sale?', answer:'A completed sale is final for a change of mind. The separate ₹5,000 refundable deposit is due only after you receive the account ID and password. We start its return when the sale is final. Your legal rights still apply.' },
-    { id:'coverage', question:'What happens after the first 24 hours?', answer:'The first 24 hours cover sign-in, setup and inventory checks. Our lifetime guarantee continues while you keep access private. If we establish that you shared the account or password, that guarantee ends. If access cannot be restored, we review your case and give you a written resolution.' },
+    { id:'sale', question:'Can I change my mind after a sale?', answer:'A completed sale is final for a change of mind. Your legal rights still apply.' },
+    { id:'deposit', question:'How much is the refundable deposit?', answer:DEPOSIT_SUMMARY + '. It is separate from the account price and due only after you receive the account ID and password. ' + DEPOSIT_TIMING, link:{ href:'/policy/refund-policy', label:'Refund Policy' } },
+    { id:'coverage', question:'What happens after the first 24 hours?', answer:'The first 24 hours cover sign-in, setup and inventory checks. Our lifetime guarantee covers bans, suspensions and hacks while you use the account privately on your own device. If we cannot recover a covered account, we refund the account price. Sharing, reselling or signing in on someone else’s device ends coverage.' },
     { id:'complaints', question:'What if I am still waiting for help?', answer:'Follow up by email with the listing ID and the date of your message. Use the grievance email at the bottom of this page for complaints.' }
   ]}
 ];

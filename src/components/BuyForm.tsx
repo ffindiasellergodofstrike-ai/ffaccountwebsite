@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRight, MessageCircle, ShoppingBag } from 'lucide-react';
-import { DEPOSIT_INR, STORE_WHATSAPP } from '../data/policies';
+import { DEPOSIT_SUMMARY, DEPOSIT_TIMING, STORE_WHATSAPP } from '../data/policies';
 import type { Account } from '../data/accountItems';
 import { price, Tier } from './HomeView';
 
@@ -21,8 +21,8 @@ export function BuyForm({item}: {item: Account}) {
           <h2>{item.level ? 'Level ' + item.level + ' account' : 'Account stock lot'}</h2>
           <p>{ref} · {item.region}</p>
           <div className="pair review-price"><span>Listed price</span><b>{price(item.priceInr)}</b></div>
-          <p className="mt-3 text-sm leading-relaxed text-muted">Separate refundable deposit · <strong>{price(DEPOSIT_INR)}</strong><br/>Due only after you receive the account ID and password. We start the return when the sale is final.</p>
-          <p className="mt-2 text-sm">Sales are final for changes of mind.</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">Separate refundable deposit<br/><strong>{DEPOSIT_SUMMARY}</strong><br/>Due only after you receive the account ID and password. {DEPOSIT_TIMING}</p>
+          <p className="mt-2 text-sm">Sales are final for changes of mind. <a className="underline" href="/policy/refund-policy" target="_blank" rel="noopener">Refund Policy</a></p>
           <a className="mt-2 inline-block text-sm text-accent underline" href="/faq#risk" target="_blank" rel="noopener">Account transfer restrictions</a>
         </div>
       </section>
